@@ -9,6 +9,8 @@ A planned browser-based Magic: The Gathering research environment for two-player
 
 **Status** — Planning. The first milestone compares Phase and SA-engine on the same two decks and a shared set of tactical positions. There is no playable build yet.
 
+**Long-term goal** — [Simulate a persistent population of AI players](docs/implementation-plan.md#persistent-population-of-ai-players). Each player builds decks from a personal card collection and develops a distinct play style through experience across matches.
+
 ## Project documents
 
 | Start here | What it covers |

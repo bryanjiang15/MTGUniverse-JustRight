@@ -80,6 +80,28 @@ Each milestone ends with a reproducible demonstration. Check in the scenario, ex
 | 5 · Reflection and learning | Add decision replay, scoped lessons, retrieval, a trained value estimator and a versioned evaluation tournament. | One lesson passes supporting and opposing tests. Show a failed promotion and rollback as well as a reproducible comparison to an earlier agent. |
 | 6 · Research dashboard | Compare trajectories, decision overrides, learning curves, forecast calibration and spend per match. | Reproduce an agent comparison from its manifest and trace a reported improvement to the affected moves. |
 
+## Persistent population of AI players
+
+**Long-term goal** — Simulate a large community of AI players across many two-player matches. Each player owns a collection, builds decks from it and develops a recognizable strategy through experience. Track how the field changes as players adapt to opponents and revise their decks. Keep the two curated decks for the first release and as a permanent control.
+
+### What persists between games
+
+- Give each player a stable ID independent of seat, deck and model version. Record owned card counts and versioned deck lists. Check both inventory and supported interactions before each match.
+- Share the rules engine, verified card facts and a base policy. Keep each player's match history, validated strategy lessons, opponent estimates and learned preferences separate. Players can use only information they could observe. Freeze the player snapshot for a match and apply reviewed updates between matches.
+- Record the player, collection, deck and policy versions in the private match manifest. Replaying an earlier match must still work after a player changes decks or learns a new lesson.
+
+### First population experiment
+
+1. Start two copies of the same player with the same deck. Give one more practice against opponents with sweepers and the other more practice against fast creature decks. Keep training budgets equal.
+2. Test both on identical unseen positions with the same visible information and search budget. Measure how often each commits another creature, holds protection or spends removal early when both choices are viable. Compare against their starting versions and repeat across seeds. Swap the learned profiles to check whether the behavior follows the experience.
+3. Give the players different collections and allow deck revisions. Check that they cannot use unowned copies. Report deck choices separately from play decisions and repeat the common-deck test. Track playing strength alongside differences in style.
+
+### Scaling the experiment
+
+Use the native arena for batch games. Test whether a compact local policy can reproduce the [LLM-assisted player's decisions](learning-and-evaluation.md#controlled-comparisons) while using the same player's lessons, plan checks and tactical search. Train on seat-visible examples of accepted moves and plan changes. Sample unfamiliar positions reached by the local policy for later teacher review. Keep batch play runnable with no language model calls.
+
+Before substituting local games for teacher games, compare non-forced decisions, responses on later turns and whole-game patterns against repeated runs of the same teacher on held-out scenarios. Break results down by player and matchup. Report games per hour and total model cost, including offline review. Similar win rates alone cannot establish similar play.
+
 ## Cost and responsiveness
 
 The local baseline and batch self-play must work with zero paid calls. Initial p95 targets for local play on a documented reference laptop are 20 ms for forced actions, 250 ms for routine choices and 1.5 s for complex positions. Set a 2 s local deadline with time reserved to return a legal fallback. These are targets awaiting measurement.
