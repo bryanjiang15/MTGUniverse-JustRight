@@ -84,11 +84,11 @@ Keep each generalization as a new version linked to its parent. Broaden one dime
 
 Keep the same rules engine, legal actions, seat visibility and evaluation harness across variants. Freeze a reference search player. Use Phase's player if it meets the fairness checks and the selected adapter supports it. Otherwise use the project search baseline. Keep cross-engine comparisons in a separate report.
 
+Start with A and D on the same tactical positions. Search selects the move in both configurations. The planner can propose strategies and request bounded calculations. Record whether each proposal changed the accepted move immediately or at a later decision before expanding paid trials.
+
 | Agent | Configuration | Question |
 | --- | --- | --- |
 | A | Frozen conventional search | How strong is the reference? |
-| B | LLM chooses among legal options, no simulation tools | How well does the model choose unaided? |
-| C | B plus bounded calculation tools | Do precise calculations improve B? |
 | D | A plus a persistent typed LLM planner | Does strategic guidance improve search? |
 | E | D plus verified lesson retrieval | Does experience improve the planner? |
 | F | E plus a trained value estimator | Does a learned evaluator improve the combined agent? |
