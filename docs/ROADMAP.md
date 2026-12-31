@@ -12,3 +12,11 @@ Engine qualification is a separate gate in [the protocol](milestone-0.md).
 | 05 | 02–04 | Archive measured results, failed cases, projections and recommendation or pending gates with exact rerun steps. |
 
 Milestones 1–6 remain on hold. See [delivery sequence](implementation-plan.md#delivery-sequence).
+
+## Current checkpoint
+
+00, 01 and 02S have execution evidence. 02P remains build-blocked. 03 and 04
+have SA evidence only. 05 records a [pending decision](decisions/engine-selection.md).
+The next batch is 05R, a Phase build and parity retest on a larger host. Require
+both adapters to pass all mandatory cases before comparing optimized speed.
+See [the handoff](HANDOFF.md) for the exact continuation prompt.

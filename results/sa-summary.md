@@ -64,4 +64,3 @@ Checkpoint reopen and validation in ms 1.48 (1.48–1.48)
 | Profiles / workers / mask / logs | Complete / attempted | Fail / timeout / excluded / mismatch | Games/h | Decisions/s | p50 µs | p95 µs | CPU cores | Peak MiB | End − start MiB | DB B/game |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 100 / 2 / 1 / True | 199 / 200 | 1 0 0 0 | 6,477.35 (6,477.35–6,477.35) | 813.08 (813.08–813.08) | 533.00 (533.00–533.00) | 7,745.00 (7,745.00–7,745.00) | 1.55 (1.55–1.55) | 50.94 (50.94–50.94) | 4.02 (4.02–4.02) | 8,458.24 (8,458.24–8,458.24) |
-
