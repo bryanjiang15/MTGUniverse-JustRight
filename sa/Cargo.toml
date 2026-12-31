@@ -1,0 +1,20 @@
+[workspace]
+
+[package]
+name = "sa-probe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "probe"
+crate-type = ["rlib","cdylib"]
+
+[dependencies]
+common = { path = "../common" }
+mtg-engine = { path = "../vendor/sa/crates/mtg-engine" }
+serde_json = "1"
+
+[profile.release]
+opt-level = 2
+codegen-units = 32

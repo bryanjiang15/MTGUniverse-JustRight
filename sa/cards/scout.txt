@@ -1,0 +1,4 @@
+Name:Cinder Scout
+ManaCost:1 R
+Types:Creature Goblin
+PT:2/2
