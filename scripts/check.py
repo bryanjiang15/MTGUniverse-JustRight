@@ -14,6 +14,18 @@ def rows(path):
 
 def failures(dest, engine):
     reference = None
+    swap = dest / f'{engine}-swap.jsonl'
+    web_swap = dest / f'{engine}-web-swap.jsonl'
+    verified_override = False
+    if swap.exists() and web_swap.exists():
+        a, b = rows(swap)[-1], rows(web_swap)[-1]
+        verified_override = (all(a[k] == b[k] for k in ('seed','mask','decision'))
+                             and a['restored'] and a['simple'] != a['search']
+                             and b['actions'] == [a['simple'],a['search'],a['simple']]
+                             and b['same_evidence'] and b['replayed'])
+        if not verified_override:
+            yield 'supplemental override inconsistent'
+
     for platform in ('native', 'web'):
         runs = rows(dest / f'{engine}-{platform}.jsonl')
         if len(runs) != 3:
@@ -31,7 +43,7 @@ def failures(dest, engine):
             for g in games[1:3]:
                 if not g.get('tested') or not g.get('replies'):
                     yield f'{label}: search coverage for seat mask {g.get("mask")}'
-            if all(g.get('trace') == games[0].get('trace') for g in games[1:3]):
+            if not verified_override and all(g.get('trace') == games[0].get('trace') for g in games[1:3]):
                 yield f'{label}: no policy override on seed 1'
             fixtures = run['fixtures'].get('fixtures', '')
             if not fixtures or fixtures != run['fixture_repeat'].get('fixtures'):

@@ -20,7 +20,7 @@ for target in ['native','web']:
     path = base / f'{engine}-{target}.jsonl'
     if not path.exists(): continue
     runs = rows(path)
-    print('##', target, '\n')
+    print('##', target); print()
     if any('first' not in r for r in runs):
         print('Incomplete. See raw startup errors.\n')
         continue
@@ -55,7 +55,7 @@ for suffix in ['arena','sustained']:
             recovery.append(r['recovery']['restart_ms'])
         else:
             groups[r['pool'],r['workers'],r['mask'],r['durable']].append(r)
-    print('##',suffix,'\n')
+    print('##',suffix); print()
     print('Checkpoint reopen and validation in ms',spread(recovery))
     print('\n| Profiles / workers / mask / logs | Complete / attempted | Fail / timeout / excluded / mismatch | Games/h | Decisions/s | p50 µs | p95 µs | CPU cores | Peak MiB | End − start MiB | DB B/game |\n|---|---|---|---|---|---|---|---|---|---|---|')
     for key,group in groups.items():
