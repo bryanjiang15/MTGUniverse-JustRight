@@ -1,0 +1,5 @@
+    Finished `release` profile [optimized] target(s) in 28m 09s
+checked 4096 offered actions
+test trials::every_offer_on_real_lines ... ok
+test trials::scripts ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.00s
