@@ -1,0 +1,14 @@
+diff --git a/crates/mtg-engine/src/sba.rs b/crates/mtg-engine/src/sba.rs
+--- a/crates/mtg-engine/src/sba.rs
++++ b/crates/mtg-engine/src/sba.rs
+@@ -54,7 +54,9 @@
+                 let marked = if c.has(&Keyword::LethalFromOneSource) { self.single_source_damage(id).min(o.damage) } else { o.damage };
+                 if t <= 0 {
+                     to_graveyard.push(id);
+-                } else if ((marked >= lethal && marked > 0) || (o.deathtouched && o.damage > 0)) && !c.has(&Keyword::Indestructible) {
++                } else if ((marked >= lethal && marked > 0) || o.deathtouched) && !c.has(&Keyword::Indestructible) {
++                    // CR 704.5h checks damage dealt since the last SBA check.
++                    // Wither and infect place counters instead of marking it (120.3d).
+                     to_destroy.push(id);
+                 }
+             }
