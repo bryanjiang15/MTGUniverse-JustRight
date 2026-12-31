@@ -35,9 +35,10 @@ Phase's [evaluation training script](https://github.com/phase-rs/phase/blob/main
 - [ ] Build the smallest native and browser probes that load a position, enumerate choices, fork, apply one action, return the next decision and replay the trace. Run the same legal deck interactions on both engines.
 - [ ] Test casts, costs, legal targets on resolution, stack responses, repeated priority passes, combat, triggered abilities, hidden zones and terminal states. Include rejected inputs, interaction-specific edge cases and browser cancellation.
 - [ ] Record cold load, memory, clones and resolved decisions per second, p50/p95 latency, correctness failures, missing cards and integration effort. Use the same hardware, build mode, scenarios and work budgets. Separate native from browser timings.
-- [ ] Publish the comparison and selected revision in a decision record. List blocking gaps and fixes before expanding the application.
+- [ ] Run the [three hands-on engine trials](milestone-0.md) on both candidates. Swap external AI players, add cards and exercise a persistent population in parallel headless matches. Measure first-time integration and repeated changes separately.
+- [ ] Publish a [decision report](milestone-0.md#decision-and-report) after implementation and testing. Present the recommendation, evidence, remaining gaps and implications for later milestones to the project owner before starting Milestone 1.
 
-**Selection rule.** Both decks must play legally end to end, simulations must leave live state untouched, replay must reproduce decisions, and hidden-information tests must pass. Prefer the qualifying engine with lower integration effort and adequate throughput. If neither qualifies, isolate the smallest missing interactions and re-test before committing to a rewrite. Maintain one production adapter initially.
+**Selection rule.** Both decks must play legally end to end, simulations must leave live state untouched, replay must reproduce decisions, and hidden-information tests must pass. Verify an external AI can control decisions and new cards can be added and tested. Compare sustained throughput, memory and maintenance effort for the intended population. If neither qualifies, isolate the smallest missing interactions and re-test before committing to a rewrite. Maintain one production adapter initially.
 
 ## System boundaries
 

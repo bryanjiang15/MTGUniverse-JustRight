@@ -7,7 +7,7 @@ A planned browser-based Magic: The Gathering research environment for two-player
 1. When does a language model improve on a conventional search player, and how much time and money does each improvement cost?
 2. Can an agent learn from its mistakes, apply a lesson to another deck and recognize when that lesson no longer holds?
 
-**Status** — Planning. The first milestone compares Phase and SA-engine on the same two decks and a shared set of tactical positions. There is no playable build yet.
+**Status** — Planning. Milestone 0 compares Phase and SA-engine on rules correctness, custom AI integration, adding cards and running many matches with persistent players. There is no playable build yet.
 
 **Long-term goal** — [Simulate a persistent population of AI players](docs/implementation-plan.md#persistent-population-of-ai-players). Each player builds decks from a personal card collection and develops a distinct play style through experience across matches.
 
@@ -16,6 +16,7 @@ A planned browser-based Magic: The Gathering research environment for two-player
 | Start here | What it covers |
 | --- | --- |
 | [Implementation plan](docs/implementation-plan.md) | Scope, engine selection, browser architecture, milestones and release criteria |
+| [Milestone 0 trials](docs/milestone-0.md) | Hands-on engine tests, scaling benchmarks and the recommendation after testing |
 | [Strategic planning](docs/strategic-planning.md) | Typed plan proposals, opponent modeling, tactical tools and worked decision tests |
 | [Learning and evaluation](docs/learning-and-evaluation.md) | Postgame replay, card and deck knowledge, generalization, controlled experiments and promotion |
 | [RiftUnbound review](docs/riftunbound-review.md) | Evidence behind the design, including latency, missed defenses and evaluation pitfalls |
