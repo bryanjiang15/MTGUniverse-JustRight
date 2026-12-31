@@ -52,3 +52,8 @@ The [upstream NOTICE](https://github.com/smallchao/SA-engine/blob/367e63b561c61f
 claims MIT licensing for engine and scripts. Preserve upstream notices when
 redistributing code or compiled assets. Check card names, rules text and trademarks
 separately before publication.
+
+A three-Divination sequence exposed an extra LoopRepeat number prompt on seed
+198. The adapter now offers the explicit zero answer (decline shortcut), leaving
+subsequent priority windows under player control. The regression checks prompt
+392, termination and replay. Other number prompts remain unsupported.

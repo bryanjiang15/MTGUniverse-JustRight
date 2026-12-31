@@ -898,3 +898,11 @@ fn every_offer_on_real_lines() {
     }
     println!("checked {offers} offered actions");
 }
+
+#[test]
+fn divination_loop_prompt_198() {
+    let value: serde_json::Value = serde_json::from_str(&crate::execute("audit", 198, 1)).unwrap();
+    assert_eq!(value["trace"][392][2], "PickNumber { n: 0 }");
+    assert_eq!(value["status"], "complete");
+    assert_eq!(value["replay"], true);
+}

@@ -146,6 +146,12 @@ impl Game {
             } if min == max && min > 0 && min <= options.len() => vec![Action::PickCards {
                 cards: options[..min].to_vec(),
             }],
+            // Decline optional loop shortcuts. Keep every future decision explicit.
+            Decision::PickNumber {
+                purpose: mtg_engine::decision::Purpose::LoopRepeat,
+                min: 0,
+                ..
+            } => vec![Action::PickNumber { n: 0 }],
             Decision::Allocate { suggested, .. } => vec![Action::Allocate { amounts: suggested }],
             // Unhandled prompts stop the match. No blind scenario::default_answer fallback.
             _ => vec![],

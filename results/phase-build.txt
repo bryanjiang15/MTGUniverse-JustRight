@@ -1,0 +1,20 @@
+phasebuild
+error: could not compile `phase-engine` (lib)
+(signal: 9, SIGKILL: kill)
+phaseretry
+error: could not compile `phase-engine` (lib)
+(signal: 9, SIGKILL: kill)
+phase-web
+error: could not compile `phase-engine` (lib)
+(signal: 9, SIGKILL: kill)
+real	99m57.673s
+user	41m8.466s
+sys	33m24.771s
+low
+error: could not compile `phase-engine` (lib)
+(signal: 9, SIGKILL: kill)
+real	14m55.045s
+user	5m33.954s
+sys	1m1.744s
+Cgroup after 3 optimized failures: oom_kill 3. After low profile: oom_kill 4.
+scripts/phase-metadata.sh exited 0 (type-check only)

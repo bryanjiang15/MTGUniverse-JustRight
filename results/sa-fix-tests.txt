@@ -1,0 +1,7 @@
+    Finished `release` profile [optimized] target(s) in 2m 06s
+    Finished `release` profile [optimized] target(s) in 1m 44s
+running 3 tests
+test trials::divination_loop_prompt_198 ... ok
+test trials::every_offer_on_real_lines ... ok
+test trials::scripts ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.96s
