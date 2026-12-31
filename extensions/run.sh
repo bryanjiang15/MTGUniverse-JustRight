@@ -26,7 +26,8 @@ if [[ "${2:-}" == patched ]]; then
     [[ $(git -C "$vendor" rev-parse HEAD) == "$revision" ]]
     work=$(mktemp -d "$PWD/out/x1.XXXXXX")
     git -C "$vendor" archive "$revision" crates/mtg-engine | tar -x -C "$work"
-    (cd "$work" && git apply --no-index "$OLDPWD/extensions/nonmarked.patch")
+    (cd "$work" && GIT_CEILING_DIRECTORIES="$OLDPWD/out" git apply --no-index "$OLDPWD/extensions/nonmarked.patch")
+    grep -q "CR 704.5h checks damage dealt" "$work/crates/mtg-engine/src/sba.rs"
     export CARGO_MANIFEST_DIR="$work/crates/mtg-engine"
     for dep in mtg_meter serde serde_json; do
         mapfile -t files < <(find "$target" -name "lib$dep-*.rlib")
