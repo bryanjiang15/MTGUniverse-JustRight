@@ -90,3 +90,8 @@ The paired checker compares decisions, outcomes and digests, ignoring elapsed ti
 To reproduce the Phase diagnostic after a failing native low-memory build, run
 `scripts/phase-metadata.sh` if Cargo left engine metadata in target/release/build.
 It checks the adapter against the emitted types without linking or running a game.
+
+
+## M0.5
+
+Use [MTG Rules Fidelity Evaluation](https://github.com/bryanjiang15/Universe-Within/actions/workflows/rules.yml). Quick runs native, Standard adds M0 browser and new native timings, Full adds retention. Focus accepts one ID or category. On Linux after M0 setup use the workflow build steps including the pinned Oracle download and successful build markers in out/evaluation. Run python scripts/cases.py, python scripts/pool.py then python scripts/fidelity.py quick both combat02. Inspect the compressed traces alongside [the specification](../fidelity/protocol.md). A green process does not certify predicates. Review the ordered choices and prohibited outcomes manually.

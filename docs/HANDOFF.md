@@ -1,3 +1,11 @@
+# Active M0.5 handoff
+
+[Results](decisions/rules-fidelity-comparison.md) supersede the historical prompt below. No final selection.
+
+## Exact next-session prompt
+
+> Continue Universe-Within on latest main, Milestone 0.5 only. Read AGENTS.md, docs/milestone-0.5.md, docs/decisions/rules-fidelity-comparison.md, docs/TESTING.md and docs/BENCHMARKS.md. Preserve runs 53190857612, 53200211302 and 53204626410. Fix and regress SA combat20 menu filtering, investigate Phase hidden05–07 and adjudicate remaining nonmatches against the frozen oracle. Complete expanded behavior validation, matches, differential replay and performance gaps. Commit batches separately, push main and verify via free Actions. No Milestone 1 or final selection before owner review.
+
 # M0 handoff
 
 **Decision pending. Stop before Milestone 1.** Read the [comparison](decisions/engine-selection.md),

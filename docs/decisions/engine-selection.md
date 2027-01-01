@@ -1,3 +1,5 @@
+**M0.5 update** — [Hosted results and provisional recommendation](rules-fidelity-comparison.md). Neither candidate qualified. X1 is now verified on Phase. The M0 text below is historical.
+
 # M0 engine decision • pending
 
 **Do not adopt an engine yet.** SA-engine is the first candidate to retest. It has a working

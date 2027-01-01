@@ -135,3 +135,16 @@ measurements remain the baseline. See [test output](../results/sa-fix-tests.txt)
   2.0 GiB. Neither model is validated. Excludes full private audits and learning.
   Time and storage project inside the declared targets. Sustained memory, larger
   databases, held-out seeds and simultaneous training remain unverified.
+
+
+## M0.5 native position measurements
+
+[Raw runs](../results/fidelity/53190857612/) at 8a6f8a3, same Ubuntu runner and M0 release profiles. Mountain, Shock in hand and 9/24/49 opposing Bears. Three repeats of 30 after a warmup each. Pooled decision times include options, view and bounded proposal. Nearest-rank p99 here is the maximum.
+
+| Permanents | Phase clone median µs | SA clone median µs | Phase decision p50/p95/p99 ms | SA decision p50/p95/p99 ms |
+|---|---:|---:|---|---|
+|10|8.56|9.10|9.37/9.88/10.96|2.07/2.13/2.22|
+|25|9.27|9.79|22.71/24.22/26.94|4.24/4.31/4.37|
+|50|9.82|11.40|51.52/52.74/64.26|9.22/9.37/9.88|
+
+Phase clone savings did not offset other decision work here. No depth crossover established. First repeat at 1,000 fresh M0 game states reached 1,880,564 versus 155,432 KiB RSS. At 10,000 retained clones of the 10-permanent position, 1,873,616 versus 275,104 KiB. Allocator reuse after dropping games confounds branch attribution. Safety checks at 3 GiB process RSS or under 4 GiB available. No CPU or isolated complex browser figures. Trigger storms, large stacks, layer recalculation and pending decisions remain unbenchmarked.

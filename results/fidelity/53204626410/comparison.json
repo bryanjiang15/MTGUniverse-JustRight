@@ -1,0 +1,151 @@
+{
+  "phase": {
+    "combat01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat08": {
+      "status": "INCONCLUSIVE",
+      "error": "step 2 block b a b2 a: missing action at DeclareBlockers",
+      "diff": {
+        "2.bCount": [
+          "2",
+          null
+        ],
+        "3.agCount": [
+          "1",
+          null
+        ],
+        "3.bgCount": [
+          "2",
+          null
+        ]
+      }
+    },
+    "combat09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat16": {
+      "status": "INCONCLUSIVE",
+      "error": "step 2 block none: block declaration already skipped",
+      "diff": {
+        "3.lifeB": [
+          "16",
+          null
+        ],
+        "3.a.tapped": [
+          "false",
+          null
+        ]
+      }
+    },
+    "combat17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat21": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat22": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat23": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat24": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat25": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    }
+  }
+}
