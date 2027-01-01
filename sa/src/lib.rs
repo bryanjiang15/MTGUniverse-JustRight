@@ -229,11 +229,13 @@ impl Engine for Game {
         });
         let mut g = State::new(2, seed.into());
         for player in [RED, UW] {
-            for card in &cards[player.index()] {
+            // Cache by deck identity. Apply this match's seat assignment only
+            // when copying the definitions into the new private state.
+            for card in &cards[common::control_seat(player.index())] {
                 g.create_card(player, card.clone(), Zone::Library);
             }
         }
-        g.start(RED, 7);
+        g.start(PlayerId(common::starter() as u8), 7);
         Self(g)
     }
     fn seat(&self) -> usize {

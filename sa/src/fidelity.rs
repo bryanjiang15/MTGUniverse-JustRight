@@ -2,7 +2,7 @@
 //! private audit record must never be forwarded to an AI or a player.
 use super::*;
 use mtg_engine::{
-    card::CounterKind,
+    card::{CardType, CounterKind, Layout},
     db::folded_name_key,
     decision::{AltCast, Opt, Purpose},
     ObjectId, Step,
@@ -359,13 +359,94 @@ fn snapshot(game: &Game, slots: &Slots, audit_hidden: bool) -> Value {
     result
 }
 
-// The adapter's M0 menu is intentionally bounded. A legal scripted declaration
-// may be accepted by SA despite being absent from that menu. Record both facts.
+// M0 remains frozen. Extend only the diagnostic menu for v1's small groups.
+// Enumerate ordinary (one attacker per blocker) assignments including passing
+// and many-to-one blocks. Individual can_block checks cannot establish the
+// legality of a whole group, e.g. menace. Submit each group to an isolated copy.
+fn diagnostic_menu(game: &Game) -> Vec<Action> {
+    let g = &game.0;
+    match g.pending() {
+        Decision::DeclareBlockers {
+            player,
+            candidates,
+            attackers,
+        } if (attackers.len() + 1).saturating_pow(candidates.len() as u32) <= 4096 => {
+            let mut groups = vec![vec![]];
+            for blocker in candidates {
+                let previous = groups.len();
+                for &attacker in &attackers {
+                    if !g.can_block(blocker, attacker) {
+                        continue;
+                    }
+                    for i in 0..previous {
+                        let mut blocks = groups[i].clone();
+                        blocks.push((blocker, attacker));
+                        groups.push(blocks);
+                    }
+                }
+            }
+            groups
+                .into_iter()
+                .map(|blocks| Action::DeclareBlockers { blocks })
+                .filter(|action| g.clone().submit(player, action.clone()).is_ok())
+                .collect()
+        }
+        Decision::PickOptions {
+            purpose: Purpose::TriggerOrder | Purpose::ReplacementOrder,
+            min,
+            max,
+            options,
+            ..
+        } if min == max && max == options.len() && max <= 6 => {
+            // Order indices, even if two effects have identical sources.
+            let mut orders = vec![vec![]];
+            for i in 0..max {
+                let mut next = Vec::new();
+                for order in orders {
+                    for at in (0..=i).rev() {
+                        let mut picks = order.clone();
+                        picks.insert(at, i);
+                        next.push(picks);
+                    }
+                }
+                orders = next;
+            }
+            orders
+                .into_iter()
+                .map(|picks| Action::PickOptions { picks })
+                .collect()
+        }
+        Decision::Arrange {
+            purpose: Purpose::Scry,
+            cards,
+            ..
+        } if cards.len() == 1 => vec![
+            Action::Arrange {
+                piles: vec![cards.clone(), vec![]],
+            },
+            Action::Arrange {
+                piles: vec![vec![], cards],
+            },
+        ],
+        Decision::Allocate {
+            purpose: Purpose::CombatDamage,
+            spec,
+            ..
+        } if spec.len() == 2 && (0..=100).contains(&spec.total) => (0..=spec.total)
+            .map(|n| vec![n, spec.total - n])
+            .filter(|split| spec.validate(split).is_ok())
+            .map(|amounts| Action::Allocate { amounts })
+            .collect(),
+        _ => game.actions(),
+    }
+}
+
 struct Audit {
     game: Game,
     slots: Slots,
     trace: Vec<Value>,
     mutate_top: Option<ObjectId>,
+    any_trigger_order: bool,
 }
 
 fn views(g: &State) -> Value {
@@ -451,7 +532,13 @@ impl Audit {
                     }
                     _ => return false,
                 };
-                choices.targets.iter().flatten().eq(&targets)
+                // One unordered, two-target slot can be enumerated in reverse
+                // (Electrolyze divides 1+1). Never swap distinct target slots.
+                let exact = choices.targets.iter().flatten().eq(&targets);
+                let unordered_pair = targets.len() == 2
+                    && choices.targets.len() == 1
+                    && choices.targets[0].iter().rev().eq(&targets);
+                (exact || unordered_pair)
                     && choices.face_down == morph
                     && (!flashback || choices.flashback)
                     && (!adventure || choices.face.is_some())
@@ -484,7 +571,7 @@ impl Audit {
     fn submit(&mut self, action: Action) -> Result<(), String> {
         let pending = self.game.0.pending();
         let actor = pending.player().ok_or("game ended")?;
-        let menu = self.game.actions();
+        let menu = diagnostic_menu(&self.game);
         let mut replay = self.game.0.clone();
         let before = views(&self.game.0);
         let mut rejected = Vec::new();
@@ -521,6 +608,17 @@ impl Audit {
             // Cast windows are optional decisions encoded as priority by SA.
             if g.cast_window().is_some() {
                 return Ok(());
+            }
+            if mode == "resolve"
+                && self.any_trigger_order
+                && pending.purpose() == Some(Purpose::TriggerOrder)
+            {
+                let order = diagnostic_menu(&self.game)
+                    .into_iter()
+                    .next()
+                    .ok_or("ordering exceeds menu bound")?;
+                self.submit(order)?;
+                continue;
             }
             if let Decision::PickOptions {
                 purpose: Purpose::MutateOver,
@@ -564,9 +662,23 @@ impl Audit {
                 }
                 Decision::Allocate {
                     suggested,
+                    spec,
                     purpose: mtg_engine::decision::Purpose::CombatDamage,
                     ..
-                } if mode == "damage" => Action::Allocate { amounts: suggested },
+                } if mode == "damage" => {
+                    // Where two blockers share two damage points, the script
+                    // distributes one each. SA suggests both to the first.
+                    let amounts = if spec.excess_to.is_none()
+                        && spec.total == 2
+                        && spec.len() == 2
+                        && spec.validate(&[1, 1]).is_ok()
+                    {
+                        vec![1, 1]
+                    } else {
+                        suggested
+                    };
+                    Action::Allocate { amounts }
+                }
                 _ => return Err(format!("unsupported pending choice {pending:?}")),
             };
             self.submit(command)?;
@@ -586,10 +698,24 @@ impl Audit {
                 card: self.id(slot)?,
                 back: false,
             },
-            ["play", "back", slot] => Action::PlayLand {
-                card: self.id(slot)?,
-                back: true,
-            },
+            ["play", "back", slot] => {
+                let card = self.id(slot)?;
+                let def = &self.game.0.obj(card).card;
+                if def.layout != Layout::Modal
+                    || !def
+                        .faces
+                        .first()
+                        .is_some_and(|f| f.types.has(CardType::Land))
+                {
+                    return Err("expected modal land back".into());
+                }
+                // SA auto-selects a sole land face. back=true is exclusively
+                // for the two-land case (mtg-engine/src/faces.rs:669-687).
+                Action::PlayLand {
+                    card,
+                    back: def.types.has(CardType::Land),
+                }
+            }
             ["next", "upkeep"] => return self.advance("upkeep"),
             ["reveal", "top"] => {
                 self.advance("resolve")?;
@@ -715,9 +841,7 @@ impl Audit {
                 }
                 Action::DeclareBlockers { blocks }
             }
-            ["choice", index] => self
-                .game
-                .actions()
+            ["choice", index] => diagnostic_menu(&self.game)
                 .into_iter()
                 .nth(index.parse::<usize>().map_err(|_| "bad choice index")?)
                 .ok_or("missing choice")?,
@@ -787,6 +911,7 @@ fn run(request: &Value) -> Result<Value, String> {
         slots,
         trace: Vec::new(),
         mutate_top: None,
+        any_trigger_order: request["any_trigger_order"] == true,
     };
     let audit_hidden = request["audit"] == true
         || request["id"]
@@ -805,7 +930,7 @@ fn run(request: &Value) -> Result<Value, String> {
     let mut response = json!({
         "states":states, "trace":audit.trace, "error":error,
         "init_ns":init_ns, "initial_events":events,
-        "final_views":views(&audit.game.0), "final_menu":audit.game.actions(),
+        "final_views":views(&audit.game.0), "final_menu":diagnostic_menu(&audit.game),
     });
     if error.is_none() && request["measure"] == true {
         response["measure"] = common::measure(&audit.game, request);

@@ -1,3 +1,41 @@
+thread_local! {
+    static CONTROL: std::cell::Cell<Option<[usize;3]>> = const { std::cell::Cell::new(None) };
+}
+pub fn control_seat(seat: usize) -> usize {
+    CONTROL.get().map_or(seat, |c| c[seat])
+}
+pub fn starter() -> usize {
+    CONTROL.get().map_or(0, |c| c[2])
+}
+
+struct Reset;
+impl Drop for Reset {
+    fn drop(&mut self) {
+        CONTROL.set(None);
+    }
+}
+
+fn control<G: Engine>(mode: &str, seed: u32, mask: u32, fixtures: fn() -> String) -> String {
+    let bytes = mode.as_bytes();
+    assert_eq!(bytes.len(), 11);
+    let setup = [8, 9, 10].map(|i| match bytes[i] {
+        b'0' => 0,
+        b'1' => 1,
+        _ => panic!("control seat"),
+    });
+    CONTROL.set(Some(setup));
+    let _reset = Reset;
+    trial::run::<G>("audit", seed, mask, fixtures)
+}
+
+pub fn run<G: Engine>(mode: &str, seed: u32, mask: u32, fixtures: fn() -> String) -> String {
+    if mode.starts_with("control-") {
+        control::<G>(mode, seed, mask, fixtures)
+    } else {
+        trial::run::<G>(mode, seed, mask, fixtures)
+    }
+}
+
 pub fn deck(seat: usize) -> Vec<&'static str> {
     include_str!("../../fixtures/decks.tsv")
         .lines()
@@ -36,12 +74,11 @@ pub trait Engine: Clone {
     fn score(&self, seat: usize) -> i32;
 }
 
-pub mod player;
 mod measure;
+pub mod player;
 pub use measure::measure;
 pub use web_time::Instant;
 mod trial;
-pub use trial::run;
 #[cfg(target_arch = "wasm32")]
 pub use wasm_bindgen;
 

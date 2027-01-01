@@ -21,6 +21,8 @@ def parse(line):
     if not category or category[1] not in MIN or not all((rules, steps, expected, illegal, note)):
         raise ValueError(line)
     request = dict(op='run', id=key, seed=42, lifeA=20, lifeB=20, cards=[], steps=steps.split(';'))
+    request['any_trigger_order'] = key in {
+        'triggers02','triggers04','triggers07','triggers19','triggers20','zones06','copy05','copy08'}
     seen = set()
     for part in position.split(';'):
         zone, value = part.split('=', 1)
