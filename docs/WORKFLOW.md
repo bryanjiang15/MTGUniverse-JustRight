@@ -69,8 +69,11 @@ common and the two probe crates. These are single observations. Setup and cache
 transfer count toward workflow time. Both runs used the same source commit.
 
 The workflow restores each engine's Cargo target separately. The key includes
-OS, architecture, compiler identity, manifests, lockfile, setup pins, build script
-and workflow. Web and native scopes can reuse the other scope's native dependencies.
+repository name, physical checkout path, OS, architecture, Rust and Cargo versions,
+manifests, lockfile, setup pins and build script. Both workflows share the v2
+namespace. Bump it in both workflows if build flags change outside the hashed
+files. Workflow-only reporting edits preserve the cache. Check Cargo fingerprint
+logs and build durations to confirm reuse after a restore. Web and native scopes can reuse the other scope's native dependencies.
 Only the pinned vendor sources receive stable checkout timestamps. Cargo checks
 project edits normally. A changed dependency key, cache eviction or the first
 WASM build still requires compilation. Completed builds can be saved even when

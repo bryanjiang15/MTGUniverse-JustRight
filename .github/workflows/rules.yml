@@ -70,7 +70,7 @@ jobs:
       - name: Identify locked compiler and dependencies
         id: rust
         run: |
-          echo "compiler=$(rustc -Vv | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "compiler=$({ pwd -P; rustc -Vv; cargo -V; } | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           echo "scope=$([[ "$MODE" == quick ]] && echo native || echo web)" >> "$GITHUB_OUTPUT"
       - name: Restore phase build cache
         id: phase
@@ -78,17 +78,19 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: phase/target
-          key: m0-v1-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-${{ steps.rust.outputs.scope }}
-          restore-keys: m0-v1-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-
+          key: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
+          restore-keys: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
       - name: Restore sa build cache
         id: sa
         if: env.ENGINE == 'both' || env.ENGINE == 'sa'
         uses: actions/cache/restore@v4
         with:
           path: sa/target
-          key: m0-v1-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-${{ steps.rust.outputs.scope }}
-          restore-keys: m0-v1-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-
+          key: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
+          restore-keys: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
       - name: Evaluate on one machine
+        env:
+          CARGO_LOG: cargo::core::compiler::fingerprint=info
         run: |
           source out/env/bin/activate
           curl -fsSL --retry 3 -A MTGUJR/0.5 https://data.scryfall.io/oracle-cards/oracle-cards-20270101100201.jsonl.gz -o out/oracle.gz
@@ -97,13 +99,19 @@ jobs:
           for e in phase sa; do
             [[ "$ENGINE" == both || "$ENGINE" == "$e" ]] || continue
             if [[ "$e" == phase ]]; then export RUSTC_BOOTSTRAP=1; else unset RUSTC_BOOTSTRAP; fi
+            start=$SECONDS
             if cargo build --release --locked --manifest-path "$e/Cargo.toml" --bins --message-format=json-render-diagnostics > "out/$e.jsonl" 2> "out/evaluation/$e-build.log"; then
+              echo "* $e native build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
               export ACTIVE_ARTIFACTS="$PWD/out/$e.jsonl"
               touch "out/evaluation/$e.built"
               python scripts/smoke.py "$e" > "out/evaluation/$e-smoke.log" || fail=1
               bash extensions/run.sh "$e" > "out/evaluation/$e-x1.log" 2>&1 || fail=1
               if [[ "$MODE" != quick ]]; then
-                scripts/build.sh "$e" web && python scripts/probe.py "$e" web --dest out/evaluation || fail=1
+                start=$SECONDS
+                if scripts/build.sh "$e" web; then
+                  echo "* $e WASM build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
+                  python scripts/probe.py "$e" web --dest out/evaluation || fail=1
+                else fail=1; fi
               fi
             else fail=1; fi
           done
