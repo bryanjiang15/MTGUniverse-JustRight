@@ -36,3 +36,19 @@ scripts/setup.sh. With the virtual environment active, run
 out/evaluation directory. The local driver does not add swap or impose the
 hosted memory gate. Keep the original results folder for the pinned baseline.
 The report is diagnostic. The [selection gates](milestone-0.md) still apply.
+
+## First hosted run
+
+[Quick run 53061011188](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/runs/53061011188)
+at 00ba624 measured 15.33 GiB effective RAM and about 11 GiB configured swap.
+The [report](../results/github-53061011188/report.md) recorded sampled native
+build peaks of 10,240 MiB for Phase and 2,058 MiB for SA. Both completed and
+replayed seed 1. These build peaks do not measure per-game memory. Actual peak
+swap usage was not recorded. WASM capacity remains unverified.
+
+The workflow correctly failed the run. [Phase](../results/github-53061011188/phase-smoke.log)
+passed 16 of 23 cases. Cloudweave was accepted, three Arc and two Shock response
+cases could not find an expected action, and the tax case reported a second land
+available. Check scenario setup and staged actions before assigning upstream blame.
+[SA](../results/github-53061011188/sa-smoke.log) passed 14 of 14 groups. The engines
+group assertions differently. These fractions are not comparative scores.

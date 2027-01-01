@@ -15,8 +15,8 @@ Milestones 1–6 remain on hold. See [delivery sequence](implementation-plan.md#
 
 ## Current checkpoint
 
-00, 01 and 02S have execution evidence. 02P remains build-blocked. 03 and 04
+00, 01 and 02S have execution evidence. 02P built on GitHub with seven unresolved native checks. 03 and 04
 have SA evidence only. 05 records a [pending decision](decisions/engine-selection.md).
-The next batch is 05R, a Phase build and parity retest on a larger host. Require
+The next batch is 05R, a Phase fixture investigation and browser parity retest on a larger host. Require
 both adapters to pass all mandatory cases before comparing optimized speed.
 See [the handoff](HANDOFF.md) for the exact continuation prompt.

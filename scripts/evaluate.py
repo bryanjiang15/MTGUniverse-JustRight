@@ -62,8 +62,8 @@ def evaluate(engine):
 
     if not step('build', 'scripts/build.sh', engine, 'native'):
         return
-    if not step('smoke', py, 'scripts/smoke.py', engine):
-        return
+    # Preserve the failure while collecting independent browser and scaling data.
+    step('smoke', py, 'scripts/smoke.py', engine)
     if args.mode == 'quick':
         return
     dest = ('--dest', str(OUT))

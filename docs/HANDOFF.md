@@ -2,7 +2,7 @@
 
 **Decision pending. Stop before Milestone 1.** Read the [comparison](decisions/engine-selection.md),
 [results](BENCHMARKS.md) and [commands](TESTING.md). Baseline main was af52a02.
-No model calls, no product deployment. Keep the unmodified SA baseline and the isolated patch distinct.
+[Hosted quick results](WORKFLOW.md#first-hosted-run) supersede the native build blocker. No model calls, no product deployment. Keep the unmodified SA baseline and the isolated patch distinct.
 
 | Commit | Batch |
 |---|---|
@@ -24,4 +24,4 @@ No model calls, no product deployment. Keep the unmodified SA baseline and the i
 
 ## Exact next-session prompt
 
-> Continue MTGUniverse-JustRight on latest main, Milestone 0 only. Read AGENTS.md, docs/HANDOFF.md, docs/milestone-0.md, docs/decisions/engine-selection.md, docs/TESTING.md and docs/BENCHMARKS.md. Verify the pinned Phase release build on a larger-memory Rust host, one target at a time. Run the seed 1 native audit first. Fix adapter errors and run the same frozen card, tactical, privacy, replay, policy swap, Chromium and population trials on both engines. Keep the SA deathtouch fix separate, verify it against upstream regressions and retest hidden information after public bounce and at suspended prompts. Use idle matched hardware, three repeats, 1,000 matches per cell and the 10,000-match sustained target. Preserve raw counts, failures, commands and traces. Update the decision, roadmap and handoff, commit each batch separately and push to main. Keep the decision pending if essential tests remain blocked. No paid calls. Do not start Milestone 1 before my review.
+> Continue MTGUniverse-JustRight on latest main, Milestone 0 only. Read AGENTS.md, docs/HANDOFF.md, docs/milestone-0.md, docs/decisions/engine-selection.md, docs/TESTING.md and docs/BENCHMARKS.md. Reproduce the seven Phase fixture failures from GitHub run 53061011188. Both native engines built and replayed seed 1. Fix adapter errors and run the same frozen card, tactical, privacy, replay, policy swap, Chromium and population trials on both engines. Keep the SA deathtouch fix separate, verify it against upstream regressions and retest hidden information after public bounce and at suspended prompts. Use idle matched hardware, three repeats, 1,000 matches per cell and the 10,000-match sustained target. Preserve raw counts, failures, commands and traces. Update the decision, roadmap and handoff, commit each batch separately and push to main. Keep the decision pending if essential tests remain blocked. No paid calls. Do not start Milestone 1 before my review.
