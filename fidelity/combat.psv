@@ -1,0 +1,25 @@
+combat01|702.2 702.19 510.1|a=Khenra Charioteer+Ambush Viper;b=Colossal Dreadmaw|attack a2;block b a2;damage|1.a2.tapped=true 2.lifeB=20 3.lifeB=19 3.bgCount=1 3.agCount=1|assign zero to blocker|maximize trample after one lethal
+combat02|702.90 702.2 704.5h|a=Glistener Elf+Saryth, the Viper's Fang;b=Centaur Courser|attack a;block b a;damage|1.a.tapped=true 3.agCount=1 3.bgCount=1 3.lifeB=20|ignore deathtouch without marks|Tapping grants deathtouch before infect damage
+combat03|702.80 702.2 704.5h|a=Sickle Ripper+Saryth, the Viper's Fang;b=Hill Giant|attack a;block b a;damage|1.a.tapped=true 3.agCount=1 3.bgCount=1|survive as 1/1|Two wither counters leave positive toughness but deathtouch destroys
+combat04|702.12 704.5g|a=Centaur Courser;b=Darksteel Myr|attack a;block b a;damage|2.bCount=1 3.b.damage=3 3.b.zone=b 3.lifeB=20|destroy indestructible|Mark lethal damage
+combat05|702.7 510.4|a=White Knight;b=Grizzly Bears|attack a;block b a;damage|2.agCount=0 3.bgCount=1 3.a.damage=0|dead blocker hits back|First strike kills before regular step
+combat06|702.4 510.4|a=Fencing Ace;b=Wall of Wood|attack a;block b a;damage|2.b.damage=0 3.b.damage=2 3.a.zone=a|skip second allocation|Both hits marked
+combat07|702.4 702.7|a=Fencing Ace;b=Tundra Wolves|attack a;block b a;damage|2.bCount=1 3.agCount=1 3.bgCount=1 3.lifeB=20|second hit by dead attacker|Simultaneous first strike damage
+combat08|510.1c 510.2|a=Hill Giant;b=Grizzly Bears+Memnite|attack a;block b a b2 a;damage|2.bCount=2 3.agCount=1 3.bgCount=2|assign damage to player|Choose two to Bears and one to Memnite
+combat09|702.16 615.1|a=Grizzly Bears;b=Mirran Crusader|attack a;block b a;damage|2.bCount=1 3.b.damage=0 3.agCount=1|deal regular damage after dying|Protected double striker kills first
+combat10|702.16 510.2|a=Hill Giant;b=Silver Knight|attack a;block b a;damage|2.lifeB=20 3.a.damage=2 3.b.damage=0 3.b.zone=b|red damage through protection|First strike fails to kill, protection prevents return damage
+combat11|509.1h 510.1c|a=Grizzly Bears;b=Memnite;ah=Unsummon;manaA=U|attack a;block b a;cast ah b;resolve;damage|4.bhCount=1 5.lifeB=20 5.a.damage=0|become unblocked|Blocker leaves after blocking
+combat12|506.4 510.1|a=Hill Giant;b=Memnite;bh=Unsummon;manaB=U|attack a;block b a;pass;cast bh a;resolve;damage|5.ahCount=1 6.b.damage=0 6.lifeB=20|hit departed attacker|Bounce attacker after blocks
+combat13|702.15 120.3 704.5a|a=Grizzly Bears+Savannah Lions;b=Vampire Nighthawk;lifeB=2|attack a a2;block b a;damage|2.lifeB=2 3.lifeB=2 3.end=none 3.agCount=1|lose before lifelink|Unblocked two offset simultaneously
+combat14|702.19 509.1h|a=Colossal Dreadmaw;b=Memnite;ah=Unsummon;manaA=U|attack a;block b a;cast ah b;resolve;damage|4.bhCount=1 5.lifeB=14|withhold all trample damage|All six assigned through absent blocker
+combat15|702.17 702.9|a=Air Elemental;b=Giant Spider|attack a;block b a;damage|2.lifeB=20 3.a.damage=2 3.bgCount=1 3.lifeB=20|deny reach block|Ground creature reaches flier
+combat16|702.20 508.1|a=Serra Angel;b=Grizzly Bears|attack a;block none;damage|1.a.tapped=false 3.lifeB=16 3.a.tapped=false|tap for attacking|Vigilance and evasion
+combat17|302.6 702.10|ah=Raging Goblin;manaA=R|cast ah;resolve;attack ah;damage|2.aCount=2 3.ah.tapped=true 4.lifeB=19|summoning delay with haste|Hasty attacker
+combat18|302.6 508.1|a=Memnite;ah=Grizzly Bears;manaA=GG|cast ah;resolve;attackers|2.aCount=4 3.a.attackable=true 3.ah.attackable=false|attack with fresh Bears|Only established creature can attack
+combat19|702.3 508.1|a=Wall of Wood+Memnite|attackers;attack a2;damage|1.a.attackable=false 1.a2.attackable=true 3.lifeB=19|attack with defender|Defender alongside legal attacker
+combat20|702.111 509.1|a=Goblin War Drums+Grizzly Bears;b=Memnite+Ornithopter|attack a2;block b a2 b2 a2;damage|2.bCount=2 3.a2.damage=1 3.lifeB=20 3.bgCount=1 3.b2.damage=1|single block|Two blockers meet menace, assign one to each
+combat21|702.90 120.3|a=Glistener Elf|attack a;damage|1.a.tapped=true 2.poisonB=1 2.lifeB=20|also lose life|Infect to player
+combat22|702.164 120.3|a=Bilious Skulldweller|attack a;damage|1.a.tapped=true 2.poisonB=1 2.lifeB=19|replace normal damage with poison|Toxic adds poison
+combat23|615.1 702.15|a=Vampire Nighthawk;bh=Fog;manaB=G|attack a;pass;cast bh;resolve;damage|3.stack=1 5.lifeA=20 5.lifeB=20|gain life from prevented damage|Fog prevents lifelink gain
+combat24|702.80 510.2|a=Sickle Ripper;b=Centaur Courser|attack a;block b a;damage|2.b.power=3 3.b.minus=2 3.b.damage=0 3.b.power=1 3.b.toughness=1|also mark damage|Wither reduces a survivor
+combat25|702.4 510.1c|a=Mirran Crusader;b=Memnite|attack a;block b a;damage|2.bCount=1 3.bgCount=1 3.lifeB=20|hit player in regular step|Blocked double striker lacks trample

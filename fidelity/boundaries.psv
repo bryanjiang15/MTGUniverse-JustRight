@@ -1,0 +1,40 @@
+sba01|704.5a 104.2a|ah=Shock;lifeB=2;manaA=R|cast ah B;resolve|1.end=none 2.end=A|grant priority at zero|Damage makes opponent lose
+sba02|704.5b 121.4|ah=Divination;al=Plains;manaA=UUU|cast ah;resolve|1.alCount=1 2.end=B|stop after one draw safely|Second draw fails
+sba03|704.5c 702.90|a=Glistener Elf;ah=Giant Growth+Giant Growth+Giant Growth;manaA=GGG|cast ah a;resolve;cast ah2 a;resolve;cast ah3 a;resolve;attack a;damage|6.a.power=10 8.end=A|survive ten poison|Ten infect damage
+sba04|704.5f 702.12|b=Darksteel Myr;ah=Disfigure;manaA=B|cast ah b;resolve|1.stack=1 2.bgCount=1 2.bCount=0|prevent zero toughness with indestructible|Negative toughness
+sba05|704.5g 120.6|b=Hill Giant;ah=Shock+Shock;manaA=RR|cast ah b;resolve;cast ah2 b;resolve|2.b.damage=2 4.bgCount=1|clear damage after first spell|Marked damage accumulates
+sba06|704.5h 702.2|a=Pestilent Spirit;ah=Shock;manaA=R;b=Colossal Dreadmaw|cast ah b;resolve|1.stack=1 2.bgCount=1|ignore noncombat deathtouch|Instant has deathtouch
+sba07|704.5i 306.8|ah=Jace Beleren+Lightning Bolt;manaA=UUUR|cast ah;resolve;cast ah2 ah;resolve|2.aCount=5 4.agCount=2 4.aCount=4|keep zero loyalty|Burn own planeswalker
+sba08|704.5j 704.3|a=Isamaru, Hound of Konda;ah=Isamaru, Hound of Konda;manaA=W|cast ah;resolve;choose a|1.stack=1 3.aCount=2 3.agCount=1 3.a.zone=a|keep both|Keep old legendary creature
+sba09|704.5m 303.4c|a=Grizzly Bears;ah=Pacifism+Unsummon;manaA=WWU|cast ah a;resolve;cast ah2 a;resolve|2.aCount=5 4.ahCount=1 4.agCount=2 4.aCount=3|return Aura with creature|Unattached Aura to grave
+sba10|704.5n 301.5|a=Grizzly Bears+Bonesplitter;ah=Unsummon;manaA=UU|activate a2 a;resolve;cast ah a;resolve|2.a.power=4 4.a2.zone=a 4.aCount=3 4.ahCount=1|bury Equipment|Equipment remains
+sba11|704.5q 122.3|a=Grizzly Bears;ah=Battlegrowth+Scar;manaA=GR|cast ah a;resolve;cast ah2 a;resolve|2.a.plus=1 4.a.plus=0 4.a.minus=0 4.a.power=2|retain opposite counters|Pair annihilation
+sba12|704.5d 111.8|ah=Raise the Alarm+Day of Judgment;manaA=WWWWWW|cast ah;resolve;cast ah2;resolve|2.aCount=8 4.aCount=6 4.agCount=2|leave Soldier cards in grave|Tokens cease
+sba13|704.3 704.5g|a=Glorious Anthem+Grizzly Bears;ah=Shock+Disenchant;manaA=RWW|cast ah a2;resolve;cast ah2 a;resolve|2.a2.damage=2 2.a2.toughness=3 4.agCount=4|retain lethally damaged Bears|Loss of static bonus exposes lethal damage
+sba14|704.4 608.2c|a=Grizzly Bears;ah=Windfall;bh=Forest+Island;al=Swamp;bl=Plains;manaA=UUU|cast ah;resolve|1.stack=1 2.end=draw|first player alone loses|Both fail second draw in one resolution
+sba15|704.5a 101.2|b=Platinum Angel;lifeB=1;ah=Shock+Disenchant;manaA=RWW|cast ah B;resolve;cast ah2 b;resolve|2.lifeB=-1 2.end=none 4.end=A|ignore renewed loss check|Lose after prohibition leaves
+hidden01|400.2 402.3|ah=Shock+Mountain;bh=Negate+Island;al=Mountain+Shock;bl=Plains+Unsummon;manaA=R|inspect|0.bh.knownA=false 1.viewInvariant=true 1.menuInvariant=true 1.sampleInvariant=true 1.policyInvariant=true|read opposing hand|Permute both unknown pools, hold observation and policy fixed
+hidden02|400.2 121.1|ah=Divination;al=Island+Counterspell+Shock+Mountain;bh=Negate;bl=Plains;manaA=UUU|cast ah;resolve|1.ahCount=0 2.al.knownB=false 2.ahCount=2 2.sampleInvariant=true|publish draws|Private draw updates own hand only
+hidden03|400.7 402.3|ah=Unsummon;manaA=U;b=Grizzly Bears;bh=Island;bl=Plains+Air Elemental|cast ah b;resolve|1.stack=1 2.bhCount=2 2.b.knownA=true 2.sampledKnown=true|forget public bounce|Seat A tracks Bears in B hand
+hidden04|400.7 402.3|a=Grizzly Bears;ah=Unsummon+Mountain;manaA=U;al=Forest+Island;bh=Shock;bl=Forest|cast ah a;resolve;pass|2.ahCount=2 3.a.knownB=true 3.sampledKnown=true|shuffle known card into library|Seat B observes self-bounce
+hidden05|701.20e 402.3|ah=Peek;manaA=U;bh=Shock+Forest;al=Plains;bl=Island+Swamp|cast ah B;resolve|1.stack=1 2.bh.knownA=true 2.bh2.knownA=true 2.ahCount=1|disclose A draw|A looks at opposing hand and draws
+hidden06|401.2 401.5|a=Lantern of Insight;al=Forest+Plains;bl=Island+Mountain;bh=Opt|inspect|0.al.knownB=true 1.bl.knownA=true 1.bl2.knownA=false|show second card|Only top revealed
+hidden07|401.2 402.3|a=Telepathy;bh=Mountain+Shock;bl=Island+Forest;ah=Plains|inspect|0.bh.knownA=true 1.bh2.knownA=true 1.ah.knownB=false 1.bl.knownA=false|symmetric reveal|Continuous reveal one way
+hidden08|401.2 701.22|ah=Opt;manaA=U;al=Mountain+Island+Plains;bh=Forest;bl=Swamp|cast ah;resolve;keep top|1.stack=1 2.ahCount=0 3.ahCount=1 3.al.knownB=false|opponent sees scry|Private look and choice during resolution
+hidden09|401.2 701.23 701.24a|a=Evolving Wilds;al=Forest+Plains+Island;bh=Opt;bl=Mountain|activate a;resolve;choose al|1.agCount=1 3.aCount=1 3.al.tapped=true 3.al2.knownB=false|infer shuffled order|Search Forest, shuffle remaining library
+hidden10|708.2 702.37|ah=Willbender;manaA=UUU;bh=Opt;al=Mountain;bl=Forest|morph ah;resolve|1.stack=1 2.ah.power=2 2.ah.toughness=2 2.ah.knownB=false|inspect opposing morph|Face-down permanent concealed
+loops01|104.4b 733.4|a=Polyraptor+Marauding Raptor;ah=Shock;manaA=R|cast ah a;resolve|1.stack=1 2.end=draw|choose to skip enrage|Mandatory token entry and damage chain has no exit
+loops02|104.4b 733.5|a=Exquisite Blood+Sanguine Bond;ah=Shock;manaA=R;lifeB=4|cast ah B;resolve|1.stack=1 2.end=A|declare draw despite progress|Life drain ends finite feedback
+loops03|733.2 602.2|a=Basalt Monolith|activate a mana;activate a untap;resolve;activate a mana;activate a untap;resolve|1.a.tapped=true 3.a.tapped=false 6.a.tapped=false 6.end=none|force infinite repetition|Two voluntary tap untap cycles then stop
+loops04|104.4a 704.5a|lifeA=2;lifeB=2;ah=Flame Rift;manaA=RR|cast ah;resolve|1.stack=1 2.end=draw|award active player win|Simultaneous lethal
+loops05|702.34 601.2|ag=Think Twice;manaA=UUU;al=Island|cast ag;resolve|1.stack=1 2.ahCount=1 2.aeCount=1 2.agCount=0|return flashback spell to grave|Flashback from grave
+loops06|702.35 701.9|a=Putrid Imp;ah=Fiery Temper;manaA=R|activate a discard ah;resolve;madness ah B;resolve|1.aeCount=1 4.lifeB=17 4.agCount=1|cast twice|Discard replaces destination and triggers optional casting
+loops07|702.85 603.3|ah=Bloodbraid Elf;al=Mountain+Grizzly Bears;manaA=RRGG|cast ah;resolve;accept;resolve|1.stack=2 4.aCount=6 4.alCount=1|cast Mountain via cascade|Skip land, cast Bears before Elf
+loops08|702.40 707.10|ah=Memnite+Grapeshot;manaA=RR|cast ah;resolve;cast ah2 B;resolve;keep targets;resolve|3.stack=2 6.lifeB=18 6.agCount=1|count copy as cast|One storm copy
+loops09|701.34 122.1|a=Grizzly Bears;ah=Battlegrowth+Contentious Plan;manaA=GUU;al=Forest|cast ah a;resolve;cast ah2;resolve;proliferate a;resolve|2.a.plus=1 6.a.plus=2 6.ahCount=1|choose counterless creature|Proliferate only Bears
+loops10|702.140 731|a=Grizzly Bears;ah=Gemrazer;manaA=GGG|mutate ah a top;resolve|1.stack=1 2.aCount=4 2.a.power=4|make two permanents|Mutate on top with no opposing artifacts
+loops11|712 305.2|ah=Bala Ged Recovery // Bala Ged Sanctuary|play back ah|0.ahCount=1 1.aCount=1 1.ah.tapped=true 1.stack=0|cast land as spell|Play modal back face
+loops12|712 701.27|a=Delver of Secrets // Insectile Aberration;al=Shock+Forest;bl=Island|next;next upkeep;reveal top;resolve|1.bhCount=1 4.a.power=3 4.a.toughness=2 4.a.incarnation=0|treat transform as reentry|Upkeep reveal instant and transform
+loops13|716 400.7|ah=Bonecrusher Giant // Stomp;manaA=RRRRR|adventure ah B;resolve;cast ah;resolve|2.lifeB=18 2.aeCount=1 4.aCount=6|put resolved Adventure in grave|Cast creature from exile
+loops14|702.29 602.2|ah=Street Wraith;al=Island;lifeA=3|activate ah;resolve|1.lifeA=1 1.agCount=1 2.ahCount=1 2.end=none|respond before discard|Cycle by paying life
+loops15|104.2b 614.1|a=Laboratory Maniac;ah=Divination;manaA=UUU|cast ah;resolve|1.stack=1 2.end=A|lose to empty library|Replace first impossible draw with win

@@ -1,0 +1,35 @@
+stack01|117.3c 117.4 608.2|ah=Shock;manaA=R|cast ah B;pass;pass|1.priority=A 1.stack=1 2.priority=B 2.lifeB=20 3.lifeB=18 3.priority=A 3.stack=0|resolve on one pass|Caster retains priority until passing
+stack02|117.4 701.6|ah=Shock;bh=Negate;manaA=R;manaB=UU|cast ah B;pass;cast bh top;resolve|3.stack=2 4.lifeB=20 4.agCount=1 4.bgCount=1|deal countered damage|Counter the lower instant
+stack03|601.2c 115.1|ah=Memnite;bh=Negate;manaB=UU|cast ah;pass;resolve|2.bh.castable=false 3.aCount=1|Negate a creature spell|Only creature spell on stack
+stack04|701.6 608.3|ah=Silvercoat Lion;bh=Counterspell;manaA=WW;manaB=UU|cast ah;pass;cast bh top;resolve|3.stack=2 4.aCount=2 4.agCount=1|creature enters|Counter a permanent spell
+stack05|608.2b 400.7|ah=Shock;manaA=R;b=Grizzly Bears;bh=Unsummon;manaB=U|cast ah b;pass;cast bh b;resolve|3.stack=2 4.bhCount=1 4.bgCount=1 4.agCount=1 4.lifeB=20|redirect after bounce|All targets gone on resolution
+stack06|117.4 405.2|ah=Shock+Lightning Bolt;manaA=RR|cast ah B;cast ah2 A;pass;pass;resolve|2.stack=2 4.stack=1 4.lifeA=17 4.lifeB=20 5.lifeB=18|resolve whole stack at once|Hold priority and respond to own spell
+stack07|307.1 117.1|ah=Shock+Lava Spike;manaA=RR|cast ah B;resolve|1.ah2.castable=false 2.ah2.castable=true|sorcery over own instant|Empty stack restores timing
+stack08|702.61 605.3|ah=Krosan Grip;b=Sol Ring;bh=Counterspell;manaA=GGG;manaB=UU|cast ah b;pass;resolve|2.bh.castable=false 3.bgCount=1|cast in response to split second|Mana abilities remain legal
+stack09|115.5 601.2c|ah=Counterspell;manaA=UU|inspect|0.stack=0 1.ah.castable=false|target itself|Cannot be sole spell
+stack10|702.11 601.2|ah=Unsummon;manaA=U;b=Gladecover Scout|inspect|0.bCount=1 1.ah.castable=false|opposing target|Hexproof bars opponent
+stack11|702.11 608.2|ah=Giant Growth;manaA=G;a=Gladecover Scout|cast ah a;resolve|1.stack=1 2.a.power=4 2.a.toughness=4|apply hexproof to friendly caster|Controller can target
+stack12|702.18 601.2c|ah=Giant Growth;manaA=G;a=Nimble Mongoose+Blastoderm|inspect|0.aCount=3 1.ah.castable=false|friendly shroud target|Neither creature can be targeted
+stack13|702.21 603.3|ah=Lightning Bolt;b=Bronze Guardian;manaA=R|cast ah b;resolve|1.stack=2 2.bCount=1 2.agCount=1 2.b.damage=0|prevent targeting in advance|Ward triggers on cast and counters when unpaid
+stack14|113.7a 602.2|a=Prodigal Sorcerer;bh=Shock;manaB=R|activate a B;pass;cast bh a;resolve|1.a.tapped=true 3.stack=2 4.agCount=1 4.lifeB=19|erase ability when source dies|Ability resolves independently
+stack15|701.6 602.2|a=Prodigal Sorcerer;bh=Stifle;manaB=U|activate a B;pass;cast bh top;resolve|1.a.tapped=true 4.lifeB=20 4.a.tapped=true|refund activation|Counter activated ability
+stack16|115.1 608.2b|ah=Electrolyze;manaA=UUR;b=Memnite;bh=Unsummon;manaB=U;al=Forest|cast ah b B;pass;cast bh b;resolve|3.stack=2 4.lifeB=19 4.ahCount=1 4.bhCount=1|move both damage to B|One each, one target becomes illegal
+stack17|702.8 117.1a|bh=Ambush Viper;manaB=GG|pass;cast bh;resolve|1.bh.castable=true 2.stack=1 3.bCount=3|deny creature solely on timing|Flash on opposing main
+stack18|101.2 701.6|ah=Supreme Verdict;manaA=WWWU;b=Grizzly Bears;bh=Negate;manaB=UU|cast ah;pass;cast bh top;resolve|3.stack=2 4.bCount=2 4.bgCount=2|remove uncounterable spell|Legal counter fails and sweeper resolves
+stack19|117.2e 608.2c|ah=Divination;al=Island+Plains;manaA=UUU|cast ah;resolve|1.ahCount=0 2.ahCount=2 2.alCount=0 2.end=none|respond between draws|Sequential draws, no priority
+stack20|117.3b 117.4|ah=Raging Goblin;bh=Shock;manaA=R;manaB=R|cast ah;resolve;pass;cast bh ah;resolve|2.priority=A 2.aCount=2 4.stack=1 5.agCount=1|target creature before entry|Opponent burns after resolution
+costs01|107.4 601.2f|ah=Day of Judgment;manaA=UUUW|inspect|0.aCount=4 1.ah.castable=false|pay one white short|Colored pips bind
+costs02|106.4 605.3|a=Mountain+Memnite;ah=Shock|activate a;attackers|1.a.tapped=true 1.stack=0 2.a.tapped=true 2.manaA=[0,0,0,0,0,0]|carry mana to combat|Mana ability resolves immediately and pool empties
+costs03|305.2 305.4|ah=Island+Mountain|play ah;inspect|1.stack=0 2.aCount=1 2.ahCount=1|play second land|Special action uses normal allowance
+costs04|601.2f 118.8|a=Thalia, Guardian of Thraben;ah=Shock;manaA=R|inspect|0.aCount=2 1.ah.castable=false|ignore tax|Noncreature tax
+costs05|601.2f 118.7|a=Goblin Electromancer;ah=Lightning Strike;manaA=R|cast ah B;resolve|1.stack=1 2.lifeB=17|reduce colored pip|Remove generic portion
+costs06|601.2f 118.7|a=Goblin Electromancer+Thalia, Guardian of Thraben;ah=Shock;manaA=R|cast ah B;resolve|1.stack=1 2.lifeB=18|reduce before adding tax|Tax offset even on spell without generic cost
+costs07|118.8 601.2h|a=Memnite;ah=Village Rites;al=Swamp+Island;manaA=B|cast ah sacrifice a;resolve|1.agCount=1 1.stack=1 2.ahCount=2 2.agCount=2|respond before sacrifice|Pay sacrifice up front
+costs08|118.8 601.2e|ah=Fling;manaA=RR|inspect|0.aCount=2 1.ah.castable=false|pay without creature|No sacrifice available
+costs09|118.9 601.2b|ah=Force of Will+Island+Opt;bh=Shock;manaB=R|pass;cast bh A;pass;cast ah top exile ah3;resolve|2.stack=1 4.lifeA=19 4.aeCount=1 5.lifeA=19|exile Island as a blue card|Pay life and pitch Opt
+costs10|107.3 601.2b|ah=Blaze;manaA=RRRR|cast ah B X=3;resolve|1.stack=1 2.lifeB=17|X four|Announce and pay X
+costs11|107.4 118.3|ah=Kitchen Finks;manaA=GWU|cast ah;resolve|1.stack=1 2.lifeA=22 2.aCount=4|pay hybrid with blue only|Choose mixed hybrid pips
+costs12|702.51 601.2h|a=Memnite;ah=Venerated Loxodon;manaA=WWWW|cast ah convoke a;resolve|1.a.tapped=true 2.a.plus=1|use colorless creature for white|Convoke pays generic and earns counter
+costs13|702.66 601.2h|ah=Gurmag Angler;ag=Island+Forest+Plains+Swamp+Mountain+Opt;manaA=B|cast ah delve six;resolve|1.aeCount=6 2.aCount=2|delve black pip|Exile six to pay generic
+costs14|702.41 601.2f|a=Memnite+Ornithopter+Sol Ring+Mox Opal;ah=Frogmite|cast ah;resolve|1.stack=1 2.aCount=5|require tapping artifacts|Affinity counts four
+costs15|601.2g 605.3|a=Llanowar Elves;ah=Grizzly Bears;manaA=G|cast ah;resolve|1.a.tapped=true 1.ma1.tapped=true 2.aCount=3|tap Elf twice|Activate mana ability while paying
