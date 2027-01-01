@@ -1,4 +1,8 @@
-# Milestone 0 batches
+# Engine research roadmap
+
+[Milestone 0.5](milestone-0.5.md) is active. Follow batches 01–09 from reference freeze through hosted verification. Selection and Milestones 1–6 await owner review.
+
+## Milestone 0 batches
 Proceed in dependency order. Acceptance means reproducible evidence, including failures.
 Engine qualification is a separate gate in [the protocol](milestone-0.md).
 

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "rules": {
+    "url": "https://media.wizards.com/2026/downloads/MagicCompRules%2020261106.txt",
+    "effective": "2026-11-06",
+    "sha256": "524f5195a1e5f54bb13c735edf399ac717a4458e2713f398d1a3e6877186b829"
+  },
+  "oracle": {
+    "provider": "Scryfall Oracle Cards",
+    "url": "https://data.scryfall.io/oracle-cards/oracle-cards-20270101100201.jsonl.gz",
+    "updated": "2027-01-01T10:02:01.324+00:00",
+    "sha256": "7105f3aab5d5e1b98d82be7b848c639d82c21f96f809fd462d51720106fbdbc1"
+  },
+  "phase": "07a94ce93d303ccb5b3f0de4c3c8cdb9cfb46cfb",
+  "sa": "367e63b561c61f12df84745c693f7209cba7f8ff"
+}
