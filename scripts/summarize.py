@@ -5,7 +5,7 @@ from check import rows, ROOT
 import sys
 import math
 
-base = ROOT / 'results'
+base = ROOT / sys.argv[2] if len(sys.argv) > 2 else ROOT / 'results'
 engine = sys.argv[1]
 
 def spread(values):

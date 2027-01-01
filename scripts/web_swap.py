@@ -4,7 +4,7 @@ import sys
 from probe import browser, ROOT
 
 engine = sys.argv[1]
-record = json.loads((ROOT / f'results/{engine}-swap.jsonl').read_text().splitlines()[-1])
+record = json.loads(((ROOT / (sys.argv[2] if len(sys.argv)>2 else 'results')) / f'{engine}-swap.jsonl').read_text().splitlines()[-1])
 with browser(engine) as page:
     cold = page.evaluate('call(null)')
     assert 'cold_ms' in cold, cold
