@@ -88,6 +88,25 @@ impl Trial {
         self.step(|a| matches!(a, Action::PassPriority))
     }
     fn target(&mut self, t: TargetRef) -> Result<(), String> {
+        // Phase can bind the sole legal target while casting, without a prompt.
+        // A priority window alone is insufficient evidence of the requested target.
+        if matches!(self.game.0.waiting_for, WaitingFor::Priority { .. }) {
+            let entry = self
+                .game
+                .0
+                .stack
+                .back()
+                .ok_or("no spell for automatic target")?;
+            let ability = entry.ability().ok_or("missing targeted ability")?;
+            if ability.targets.as_slice() != std::slice::from_ref(&t) {
+                return Err(format!(
+                    "expected {t:?}, stack targets {:?}",
+                    ability.targets
+                ));
+            }
+            self.trace.push(format!("auto target {t:?}"));
+            return Ok(());
+        }
         self.step(|a| match a {
             Action::ChooseTarget { target: Some(x) } => *x == t,
             Action::SelectTargets { targets } => targets.as_slice() == std::slice::from_ref(&t),
@@ -697,9 +716,11 @@ fn tax(db: &Arc<CardDatabase>) -> Check {
         let mut observed = None;
         let mut wins = [0, 0];
         for slot in 0..5 {
-            let mut root = Trial::setup(db, ["RRR", "UU"]);
+            let mut root = Trial::setup(db, ["RR", "UU"]);
             root.game.0.players[0].life = 3;
-            root.game.0.players[0].lands_played_this_turn = 1;
+            // Exercise all land-play bookkeeping, including the active player limit.
+            root.put(A, Zone::Hand, "Mountain");
+            root.step(|a| matches!(a, Action::PlayLand { .. }))?;
             root.game.0.players[1].life = 4;
             if tapped {
                 for id in root.game.0.battlefield.clone() {

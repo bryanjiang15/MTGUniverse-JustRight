@@ -63,6 +63,13 @@ fn compile(
                 c.text = Some("Cloudweave".into());
             }
         }
+        // The upstream face importer can omit unknown keywords without rejecting
+        // the face. Only metadata keywords verified for the frozen pool may enter.
+        for keyword in c.keywords.iter().flatten() {
+            if !matches!(keyword.as_str(), "Haste" | "Flying") {
+                return Err(format!("M0 unsupported keyword {keyword} on {}", c.name));
+            }
+        }
         let id = c.identifiers.scryfall_oracle_id.clone().unwrap_or_else(|| {
             format!(
                 "m0-{}-v{}",
