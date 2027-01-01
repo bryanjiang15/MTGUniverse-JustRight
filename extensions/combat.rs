@@ -80,10 +80,19 @@ fn combat(name: &str, kind: &str, touch: bool, shield: bool) -> (bool, u32, u32)
     }
     let y = wall.id();
     let mut game = g.build();
+    for seat in [P0, P1] {
+        game.state_mut().priority_passing_modes.insert(
+            seat, engine::types::game_state::PriorityPassingMode::FullControl);
+    }
     game.advance_to_combat();
     game.declare_attackers(&[(x, AttackTarget::Player(P1))])
         .unwrap();
-    game.advance_to_phase(Phase::DeclareBlockers);
+    for _ in 0..8 {
+        if !matches!(game.state().waiting_for, engine::types::game_state::WaitingFor::Priority { .. }) {
+            break;
+        }
+        game.pass_holding_team().unwrap();
+    }
     game.declare_blockers(&[(y, x)]).unwrap();
     let result = game.combat_damage();
     result.assert_zone_count(P0, Zone::Graveyard, 1);

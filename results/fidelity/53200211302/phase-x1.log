@@ -1,0 +1,4 @@
+
+thread 'main' (3449) panicked at extensions/combat.rs:87:38:
+called `Result::unwrap()` on an `Err` value: ActionNotAllowed("Cannot perform DeclareBlockers { assignments: [(ObjectId(2), ObjectId(1))] } while waiting for Priority { player: PlayerId(0) }")
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
