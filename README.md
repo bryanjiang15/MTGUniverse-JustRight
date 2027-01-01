@@ -1,4 +1,4 @@
-# MTGUniverse-JustRight
+# Universe-Within
 
 A planned browser-based Magic: The Gathering research environment for two-player constructed games with two curated 60-card decks.
 
