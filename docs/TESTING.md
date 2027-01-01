@@ -57,8 +57,7 @@ A clean check alone cannot establish general correctness. Inspect skipped intera
 The line protocol is mode, seed and search seat bitmask (0 simple, 1 red search, 2 UW search).
 Audit reconstructs the start, reapplies recorded indices and checks acting views, labels and result.
 Each gzip replay filename ends in the index into [0,1,2,0]. These contain **private** observations
-for both seats. Do not serve the files to players. Browser probes intercept localhost requests in
-Playwright and run Rust in a module worker. They cancel by terminating that worker and
+for both seats. Do not serve the files to players. Browser probes serve allowlisted assets over loopback HTTP and run Rust in a module worker via Playwright. They cancel by terminating that worker and
 compare a fresh game. The timeout and stale submission checks inject rejection flags or a
 wrong ID before mutation. They do not measure a real remote planner racing the clock.
 The driver times out on 30 seconds without a worker response. Per-game stop is 2048 prompts.

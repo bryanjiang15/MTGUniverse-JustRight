@@ -15,8 +15,7 @@ Milestones 1–6 remain on hold. See [delivery sequence](implementation-plan.md#
 
 ## Current checkpoint
 
-00, 01 and 02S have execution evidence. 02P passed all 23 native checks. Batches 06 and 07 fixed the harness and verified native cache reuse. 03 and 04
-have SA evidence only. 05 records a [pending decision](decisions/engine-selection.md).
-The next batch is 05R, a Phase browser parity and performance evaluation on a larger host. Require
+00, 01 and 02S have execution evidence. 02P passed all 23 native checks. Batches 06 and 07 fixed the harness and verified native cache reuse. 03 and 04 have Standard evidence for both engines. 05 records a [pending decision](decisions/engine-selection.md).
+Batch 08 passed native and browser Standard checks. Full workloads remain outstanding. Require
 both adapters to pass all mandatory cases before comparing optimized speed.
 See [the handoff](HANDOFF.md) for the exact continuation prompt.

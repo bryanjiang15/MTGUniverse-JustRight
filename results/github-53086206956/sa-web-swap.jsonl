@@ -1,0 +1,1 @@
+{"seed": 2, "mask": 1, "decision": 7, "actions": [[0, 1, "cast Raging Goblin hand[0] [] autopay"], [0, 3, "cast Lava Spike hand[1] [[Player(PlayerId(1))]] autopay"], [0, 1, "cast Raging Goblin hand[0] [] autopay"]], "same_evidence": true, "replayed": true}

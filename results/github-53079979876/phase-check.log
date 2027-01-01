@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/MTGUniverse-JustRight/MTGUniverse-JustRight/scripts/check.py", line 86, in <module>
+    issues = list(failures(args.dest, args.engine))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/MTGUniverse-JustRight/MTGUniverse-JustRight/scripts/check.py", line 21, in failures
+    a, b = rows(swap)[-1], rows(web_swap)[-1]
+                           ~~~~~~~~~~~~~~^^^^
+IndexError: list index out of range

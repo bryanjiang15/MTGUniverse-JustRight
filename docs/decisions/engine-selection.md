@@ -2,7 +2,7 @@
 
 **Do not adopt an engine yet.** SA-engine is the first candidate to retest. It has a working
 external player, original card path and native/browser trace evidence. Phase could still
-be the better fit. Both native builds now run. Phase passed the corrected native checks and still lacks browser evidence.
+be the better fit. Both native builds now run. Both passed the [Standard evaluation](../STANDARD.md). SA led on throughput and memory. Full workloads remain outstanding.
 No Milestone 1 work is authorized.
 
 ## Evidence by gate
@@ -13,11 +13,11 @@ No Milestone 1 work is authorized.
 | Rules | 23/23 native checks passed twice after project-side corrections. | 14 grouped native and browser fixtures matched. Mulligan redraw and bottoming, colored costs, target restrictions, opposing response, consecutive passes, combat, damage, private draw, lethal and deck-out. 4,096 offers applied to copies along three simple trajectories. |
 | Custom player | Source path through legal_actions and apply, explicit view and sampled worlds. No dependency on phase-ai. | External policies replace the bot. Seed 2 decision 7 changes from Raging Goblin to Lava Spike under red search, then back on restoration. [Native override](../../results/sa-swap.jsonl) with [matching browser evidence](../../results/sa-web-swap.jsonl) is a behavioral check, not a strength claim. Seed 1 has no override. |
 | Hidden state | Native hidden fixture passed. Inspect staged menus, IDs and both libraries. | Swapping the opposing hand and both draw orders broke invariance in the upstream sampler. Sorting the unknown pools before sampling and resetting search RNG passed the fixture. The common policy receives no true state. This result is scoped to the tested open lists. |
-| Fork, cancellation and replay | Native seed 1 replay passed. Browser cancellation untested. | Broker accept/decline on separate forks and repeated scripted traces. Rejection checks and independent sibling checks at a non-forced menu. Browser worker restart tested separately from the ID and timeout guards. |
+| Fork, cancellation and replay | Native and browser replay and worker restart passed on the tested seed. | Broker accept/decline on separate forks and repeated scripted traces. Rejection checks and independent sibling checks at a non-forced menu. Browser worker restart tested separately from the ID and timeout guards. |
 | Planning | Sweeper and all tax variants passed after playing the setup land. | Scripted engine branches match the five-world tax totals 4:5, 5:5 and 4:3. Holding protection preserves two attackers against Verdict. Explicit source selection tested keeping UU after Revitalize, then countering Shock. No claim the shallow search finds these plans. |
 | Card additions | AtomicCard input → parsed face → export bytes → database. Test-support for setup. | Scout payments, attack, block, 3/2 revision and restoration. Arc damage and bounce in response. Broker optional discard/draw, privacy and empty hand. Cloudweave failed before play. Scripts compile via CardDb. |
 | New mechanic | Source handles deathtouch separately from marked damage. Untested. | **Two failures outside the frozen lists.** Wither or infect plus deathtouch left a 3/3 alive. [Isolated rule patch](../../extensions/nonmarked.patch) passed both and four controls. [Baseline](../../results/combat.txt) and [patched](../../results/combat-patched.txt) probes. No patched engine in timings. |
-| Speed and scale | No estimates from source or upstream claims. | [Measured repeats](../BENCHMARKS.md) include profile count, logging, worker count and recovery. Registry size is independent of concurrency. |
+| Speed and scale | 10,024 logged search games/h on two workers in Standard. | [Measured repeats](../BENCHMARKS.md) include profile count, logging, worker count and recovery. Registry size is independent of concurrency. |
 | Rights | MIT OR Apache-2.0 code. Upstream NOTICE references MTGJSON. This probe uses limited Scryfall fields. | MIT code and independently authored scripts per upstream NOTICE. Preserve the license and verify provenance separately. |
 
 Neither license establishes redistribution rights to all card text, branding or art.
@@ -85,7 +85,7 @@ tests before admitting machine-generated scripts. Parser acceptance alone is ina
 ## Reopen the decision
 
 Run the [exact build and fixture commands](../TESTING.md) on a larger-memory worker.
-With native quick checks passing, run
+With Standard passing, extend
 the same card, privacy, invalid-action, swap, tactical, web and arena gates. Repeat both
 optimized builds on that host. Resolve any mandatory failure before ranking speed and ongoing
 maintenance. If both qualify, prefer the lower ongoing integration and patch cost subject to
