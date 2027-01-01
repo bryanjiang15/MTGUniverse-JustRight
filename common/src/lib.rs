@@ -37,6 +37,9 @@ pub trait Engine: Clone {
 }
 
 pub mod player;
+mod measure;
+pub use measure::measure;
+pub use web_time::Instant;
 mod trial;
 pub use trial::run;
 #[cfg(target_arch = "wasm32")]
