@@ -1,0 +1,4 @@
+Effective RAM 15.61 GiB
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       943Mi        14Gi        41Mi       805Mi        14Gi
+Swap:           10Gi          0B        10Gi

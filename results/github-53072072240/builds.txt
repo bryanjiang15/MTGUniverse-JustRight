@@ -1,0 +1,6 @@
+   Compiling common v0.1.0 (/home/runner/work/MTGUniverse-JustRight/MTGUniverse-JustRight/common)
+   Compiling phase-probe v0.1.0 (/home/runner/work/MTGUniverse-JustRight/MTGUniverse-JustRight/phase)
+    Finished `release` profile [optimized] target(s) in 38.21s
+   Compiling sa-probe v0.1.0 (/home/runner/work/MTGUniverse-JustRight/MTGUniverse-JustRight/sa)
+   Compiling common v0.1.0 (/home/runner/work/MTGUniverse-JustRight/MTGUniverse-JustRight/common)
+    Finished `release` profile [optimized] target(s) in 28.25s

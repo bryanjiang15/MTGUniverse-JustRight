@@ -52,3 +52,39 @@ cases could not find an expected action, and the tax case reported a second land
 available. Check scenario setup and staged actions before assigning upstream blame.
 [SA](../results/github-53061011188/sa-smoke.log) passed 14 of 14 groups. The engines
 group assertions differently. These fractions are not comparative scores.
+
+## Native cache verification and fixture corrections
+
+Both quick runs at 6c104ac passed. Fresh runners used the same pinned engine revisions.
+
+| GitHub run | Phase build | SA build | Entire workflow | Phase | SA |
+|---|---:|---:|---:|---:|---:|
+| [Cold](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/runs/53066419621) | 2,612.8 s | 280.9 s | 49m25s | 23/23 | 14/14 |
+| [Restored](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/runs/53072072240) | 38.3 s | 28.5 s | 2m16s | 23/23 | 14/14 |
+
+[Cold report](../results/github-53066419621/report.md) and
+[restored report](../results/github-53072072240/report.md). The
+[restored compile list](../results/github-53072072240/builds.txt) contains only
+common and the two probe crates. These are single observations. Setup and cache
+transfer count toward workflow time. Both runs used the same source commit.
+
+The workflow restores each engine's Cargo target separately. The key includes
+OS, architecture, compiler identity, manifests, lockfile, setup pins, build script
+and workflow. Web and native scopes can reuse the other scope's native dependencies.
+Only the pinned vendor sources receive stable checkout timestamps. Cargo checks
+project edits normally. A changed dependency key, cache eviction or the first
+WASM build still requires compilation. Completed builds can be saved even when
+fixtures fail. Cache restoration never skips testing.
+
+The [Phase trace](../results/github-53072072240/phase-smoke.log) verifies these changes.
+
+* Arc and the two counterspells can bind their only legal target automatically.
+  The harness checks the exact target on the stack and still handles explicit prompts.
+* The tax scenario plays the third land via Phase to update both land counters.
+  The original five-world expectations remain 4/5 vs 5/5, 5/5 vs 5/5 and 4/5 vs 3/5.
+* The project checks keyword metadata against the reviewed Haste and Flying list
+  before face import. Cloudweave is rejected by the adapter. Phase's permissive
+  importer is unchanged. This check does not validate arbitrary rules prose.
+
+These fixes preserve the frozen outcomes. No upstream code changed.
+Standard, Full and WASM cache performance remain unverified.

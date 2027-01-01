@@ -2,19 +2,19 @@
 
 **Do not adopt an engine yet.** SA-engine is the first candidate to retest. It has a working
 external player, original card path and native/browser trace evidence. Phase could still
-be the better fit. Both native builds now run. Phase has seven unresolved checks and lacks browser evidence.
+be the better fit. Both native builds now run. Phase passed the corrected native checks and still lacks browser evidence.
 No Milestone 1 work is authorized.
 
 ## Evidence by gate
 
 | Gate | [Phase 07a94ce](https://github.com/phase-rs/phase/tree/07a94ce93d303ccb5b3f0de4c3c8cdb9cfb46cfb) | [SA-engine 367e63b](https://github.com/smallchao/SA-engine/tree/367e63b561c61f12df84745c693f7209cba7f8ff) |
 |---|---|---|
-| Scope | [Adapter](../../phase/README.md) and scripted positions written. Native release built on GitHub after four local compiler memory kills. [Hosted results](../WORKFLOW.md#first-hosted-run). | [Adapter](../../sa/README.md) loads all 22 deck names, starts seeded games with two 60-card lists, plays through engine-issued results. Successful games alone cannot certify every card. |
-| Rules | 16/23 native checks passed. Investigate the adapter and fixture setup before assigning failures upstream. | 14 grouped native and browser fixtures matched. Mulligan redraw and bottoming, colored costs, target restrictions, opposing response, consecutive passes, combat, damage, private draw, lethal and deck-out. 4,096 offers applied to copies along three simple trajectories. |
+| Scope | [Adapter](../../phase/README.md) and scripted positions written. Native release built on GitHub after four local compiler memory kills. [Hosted results](../WORKFLOW.md#native-cache-verification-and-fixture-corrections). | [Adapter](../../sa/README.md) loads all 22 deck names, starts seeded games with two 60-card lists, plays through engine-issued results. Successful games alone cannot certify every card. |
+| Rules | 23/23 native checks passed twice after project-side corrections. | 14 grouped native and browser fixtures matched. Mulligan redraw and bottoming, colored costs, target restrictions, opposing response, consecutive passes, combat, damage, private draw, lethal and deck-out. 4,096 offers applied to copies along three simple trajectories. |
 | Custom player | Source path through legal_actions and apply, explicit view and sampled worlds. No dependency on phase-ai. | External policies replace the bot. Seed 2 decision 7 changes from Raging Goblin to Lava Spike under red search, then back on restoration. [Native override](../../results/sa-swap.jsonl) with [matching browser evidence](../../results/sa-web-swap.jsonl) is a behavioral check, not a strength claim. Seed 1 has no override. |
 | Hidden state | Native hidden fixture passed. Inspect staged menus, IDs and both libraries. | Swapping the opposing hand and both draw orders broke invariance in the upstream sampler. Sorting the unknown pools before sampling and resetting search RNG passed the fixture. The common policy receives no true state. This result is scoped to the tested open lists. |
 | Fork, cancellation and replay | Native seed 1 replay passed. Browser cancellation untested. | Broker accept/decline on separate forks and repeated scripted traces. Rejection checks and independent sibling checks at a non-forced menu. Browser worker restart tested separately from the ID and timeout guards. |
-| Planning | Sweeper passed. Tax failed on second land availability. | Scripted engine branches match the five-world tax totals 4:5, 5:5 and 4:3. Holding protection preserves two attackers against Verdict. Explicit source selection tested keeping UU after Revitalize, then countering Shock. No claim the shallow search finds these plans. |
+| Planning | Sweeper and all tax variants passed after playing the setup land. | Scripted engine branches match the five-world tax totals 4:5, 5:5 and 4:3. Holding protection preserves two attackers against Verdict. Explicit source selection tested keeping UU after Revitalize, then countering Shock. No claim the shallow search finds these plans. |
 | Card additions | AtomicCard input → parsed face → export bytes → database. Test-support for setup. | Scout payments, attack, block, 3/2 revision and restoration. Arc damage and bounce in response. Broker optional discard/draw, privacy and empty hand. Cloudweave failed before play. Scripts compile via CardDb. |
 | New mechanic | Source handles deathtouch separately from marked damage. Untested. | **Two failures outside the frozen lists.** Wither or infect plus deathtouch left a 3/3 alive. [Isolated rule patch](../../extensions/nonmarked.patch) passed both and four controls. [Baseline](../../results/combat.txt) and [patched](../../results/combat-patched.txt) probes. No patched engine in timings. |
 | Speed and scale | No estimates from source or upstream claims. | [Measured repeats](../BENCHMARKS.md) include profile count, logging, worker count and recovery. Registry size is independent of concurrency. |
@@ -85,7 +85,7 @@ tests before admitting machine-generated scripts. Parser acceptance alone is ina
 ## Reopen the decision
 
 Run the [exact build and fixture commands](../TESTING.md) on a larger-memory worker.
-Reproduce the seven Phase failures in the hosted quick run, then run
+With native quick checks passing, run
 the same card, privacy, invalid-action, swap, tactical, web and arena gates. Repeat both
 optimized builds on that host. Resolve any mandatory failure before ranking speed and ongoing
 maintenance. If both qualify, prefer the lower ongoing integration and patch cost subject to
