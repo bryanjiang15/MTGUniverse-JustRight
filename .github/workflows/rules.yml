@@ -1,0 +1,144 @@
+name: MTG Rules Fidelity Evaluation
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Evaluation depth
+        type: choice
+        options: [quick, standard, full]
+        default: quick
+      engine:
+        description: Candidate
+        type: choice
+        options: [both, phase, sa]
+        default: both
+      focus:
+        description: Optional scenario ID or category
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      FOCUS: ${{ inputs.focus }}
+      CARGO_BUILD_JOBS: '1'
+      RUSTUP_TOOLCHAIN: '1.101.0'
+      MODE: ${{ inputs.mode || 'quick' }}
+      ENGINE: ${{ inputs.engine || 'both' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify physical memory and add build headroom
+        run: |
+          mkdir -p out/evaluation
+          python3 scripts/memory.py | tee out/evaluation/host.txt
+          free -h
+          if (( $(df -BG --output=avail /mnt | tail -1 | tr -dc '0-9') >= 19 )); then
+            swap=/mnt/mtg-build.swap
+            sudo install -m 600 /dev/null "$swap"
+            sudo fallocate -l 8G "$swap"
+            sudo mkswap "$swap"
+            sudo swapon "$swap"
+          fi
+          free -h | tee -a out/evaluation/host.txt
+      - name: Install locked build tools and fetch sources
+        run: |
+          rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --target wasm32-unknown-unknown
+          python3 -m venv out/env
+          out/env/bin/pip install -r scripts/requirements.txt
+          if [[ "$MODE" != quick ]]; then
+            curl -fsSL --retry 3 https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.121/wasm-bindgen-0.2.121-x86_64-unknown-linux-musl.tar.gz -o out/bindgen.tar.gz
+            echo '3039f38f65fe237b640cf06a140c919ca8d717ec5012146d145d3f27bb4d6b28  out/bindgen.tar.gz' | sha256sum -c -
+            tar xzf out/bindgen.tar.gz -C out/env/bin --strip-components=1 wasm-bindgen-0.2.121-x86_64-unknown-linux-musl/wasm-bindgen
+            ln -s "$(command -v google-chrome)" out/env/bin/chromium
+          fi
+          scripts/setup.sh
+          cargo test --locked --manifest-path common/Cargo.toml
+          out/env/bin/python scripts/test_infra.py
+          out/env/bin/python fixtures/oracle.py | diff - results/reference.jsonl
+          # Prevent fresh checkout timestamps invalidating pinned Cargo dependencies.
+          for dir in vendor/phase vendor/sa; do
+            stamp=$(git -C "$dir" log -1 --format=%ct)
+            find "$dir" -name .git -prune -o -type f -exec touch -d "@$stamp" {} +
+          done
+      - name: Identify locked compiler and dependencies
+        id: rust
+        run: |
+          echo "compiler=$(rustc -Vv | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "scope=$([[ "$MODE" == quick ]] && echo native || echo web)" >> "$GITHUB_OUTPUT"
+      - name: Restore phase build cache
+        id: phase
+        if: env.ENGINE == 'both' || env.ENGINE == 'phase'
+        uses: actions/cache/restore@v4
+        with:
+          path: phase/target
+          key: m0-v1-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-${{ steps.rust.outputs.scope }}
+          restore-keys: m0-v1-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-
+      - name: Restore sa build cache
+        id: sa
+        if: env.ENGINE == 'both' || env.ENGINE == 'sa'
+        uses: actions/cache/restore@v4
+        with:
+          path: sa/target
+          key: m0-v1-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-${{ steps.rust.outputs.scope }}
+          restore-keys: m0-v1-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-
+      - name: Evaluate on one machine
+        run: |
+          source out/env/bin/activate
+          curl -fsSL --retry 3 -A MTGUJR/0.5 https://data.scryfall.io/oracle-cards/oracle-cards-20270101100201.jsonl.gz -o out/oracle.gz
+          python scripts/cases.py
+          fail=0
+          for e in phase sa; do
+            [[ "$ENGINE" == both || "$ENGINE" == "$e" ]] || continue
+            if [[ "$e" == phase ]]; then export RUSTC_BOOTSTRAP=1; else unset RUSTC_BOOTSTRAP; fi
+            if cargo build --release --locked --manifest-path "$e/Cargo.toml" --bins 2>&1 | tee "out/evaluation/$e-build.log"; then
+              touch "out/evaluation/$e.built"
+              python scripts/smoke.py "$e" > "out/evaluation/$e-smoke.log" || fail=1
+              bash extensions/run.sh "$e" > "out/evaluation/$e-x1.log" 2>&1 || fail=1
+              if [[ "$MODE" != quick ]]; then
+                scripts/build.sh "$e" web && python scripts/probe.py "$e" web --dest out/evaluation || fail=1
+              fi
+            else fail=1; fi
+          done
+          python scripts/fidelity.py "$MODE" "$ENGINE" "$FOCUS"
+          exit "$fail"
+      - name: Save phase build even if a fixture failed
+        if: >-
+          !cancelled() && steps.phase.outputs.cache-hit != 'true' &&
+          steps.phase.outputs.cache-primary-key != '' &&
+          hashFiles('phase/target/release/phase-probe') != '' &&
+          (env.MODE == 'quick' || hashFiles('out/phase/probe_bg.wasm') != '')
+        uses: actions/cache/save@v4
+        with:
+          path: phase/target
+          key: ${{ steps.phase.outputs.cache-primary-key }}
+      - name: Save sa build even if a fixture failed
+        if: >-
+          !cancelled() && steps.sa.outputs.cache-hit != 'true' &&
+          steps.sa.outputs.cache-primary-key != '' &&
+          hashFiles('sa/target/release/sa-probe') != '' &&
+          (env.MODE == 'quick' || hashFiles('out/sa/probe_bg.wasm') != '')
+        uses: actions/cache/save@v4
+        with:
+          path: sa/target
+          key: ${{ steps.sa.outputs.cache-primary-key }}
+      - name: Publish job summary
+        if: always()
+        run: |
+          if [[ -f out/evaluation/report.md ]]; then
+            cat out/evaluation/report.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'Setup failed. See the failed step and host diagnostics.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rules-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/evaluation/
+          retention-days: 14
