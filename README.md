@@ -11,6 +11,8 @@ A planned browser-based Magic: The Gathering research environment for two-player
 
 **Long-term goal** — [Simulate a persistent population of AI players](docs/implementation-plan.md#persistent-population-of-ai-players). Each player builds decks from a personal card collection and develops a distinct play style through experience across matches.
 
+[Run MTG Engine Evaluation](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/workflows/engine-evaluation.yml) · [Workflow guide](docs/WORKFLOW.md)
+
 ## Project documents
 
 | Start here | What it covers |
