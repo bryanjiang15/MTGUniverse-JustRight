@@ -1,6 +1,8 @@
 //! Phase headless adapter. Neither the renderer nor phase-ai is linked.
 mod cards;
+mod fidelity;
 mod trials;
+pub use fidelity::fidelity;
 use common::{Choice, Engine};
 use engine::{
     ai_support::{legal_actions, validated_candidate_actions_for_semantic_owner},

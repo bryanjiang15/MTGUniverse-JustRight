@@ -6,6 +6,8 @@ use mtg_engine::{
 use std::sync::{Arc, OnceLock};
 mod trials;
 pub use trials::fixtures;
+mod fidelity;
+pub use fidelity::fidelity;
 
 const RED: PlayerId = PlayerId(0);
 const UW: PlayerId = PlayerId(1);
