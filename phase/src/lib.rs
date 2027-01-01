@@ -2,7 +2,6 @@
 mod cards;
 mod fidelity;
 mod trials;
-pub use fidelity::fidelity;
 use common::{Choice, Engine};
 use engine::{
     ai_support::{legal_actions, validated_candidate_actions_for_semantic_owner},
@@ -21,16 +20,39 @@ use engine::{
         zones::Zone,
     },
 };
+pub use fidelity::fidelity;
 use rand::{seq::SliceRandom, SeedableRng};
 use rand_chacha::ChaCha20Rng;
-use std::sync::Arc;
+use std::{collections::HashSet, sync::Arc};
 
 #[derive(Clone)]
-// Track public creatures returned to hand by Unsummon. No other hand reveals
-// or library reorder effects occur in these two manifests.
+// This supplemental list tracks creatures seen returning to hand. Other
+// disclosures come from the engine's viewer-specific knowledge and reveals.
 pub struct Game(GameState, Vec<ObjectId>);
 
 impl Game {
+    fn disclosures(&self, viewer: PlayerId) -> HashSet<ObjectId> {
+        let s = &self.0;
+        let mut shown = engine::game::derived::continuously_revealed_cards(s);
+        shown.extend(s.revealed_cards.iter().copied());
+        shown.extend(self.1.iter().copied());
+        for p in &s.players {
+            shown.extend(
+                p.hand
+                    .iter()
+                    .chain(p.library.iter())
+                    .filter(|id| s.viewer_knows_card_identity(viewer, **id))
+                    .copied(),
+            );
+        }
+        if let WaitingFor::ScryChoice { player, cards } = &s.waiting_for {
+            if *player == viewer {
+                shown.extend(cards.iter().copied());
+            }
+        }
+        shown
+    }
+
     fn actor(&self) -> PlayerId {
         let w = &self.0.waiting_for;
         w.acting_player()
@@ -126,6 +148,27 @@ impl Game {
         let names = |id: &ObjectId| s.objects[id].name.as_str();
         let own = s.players[seat].hand.iter().map(names).collect::<Vec<_>>();
         let known = self.1.iter().map(names).collect::<Vec<_>>();
+        let shown = self.disclosures(PlayerId(seat as u8));
+        let mut disclosures = vec![];
+        for (i, player) in s.players.iter().enumerate() {
+            if i != seat {
+                let mut cards = player
+                    .hand
+                    .iter()
+                    .filter(|id| shown.contains(*id) && !self.1.contains(id))
+                    .map(names)
+                    .collect::<Vec<_>>();
+                cards.sort_unstable();
+                if !cards.is_empty() {
+                    disclosures.push(format!("p{i} hand {cards:?}"));
+                }
+            }
+            for (n, id) in player.library.iter().enumerate() {
+                if shown.contains(id) {
+                    disclosures.push(format!("p{i} library {n} {:?}", names(id)));
+                }
+            }
+        }
         let board = s
             .battlefield
             .iter()
@@ -133,7 +176,11 @@ impl Game {
                 let o = &s.objects[id];
                 (
                     id,
-                    o.name.as_str(),
+                    if o.face_down && o.controller.0 as usize != seat {
+                        "face-down"
+                    } else {
+                        o.name.as_str()
+                    },
                     o.controller,
                     o.tapped,
                     o.power(Outside),
@@ -145,16 +192,31 @@ impl Game {
         let stack = s
             .stack
             .iter()
-            .map(|e| (e.controller, s.objects.get(&e.source_id).map(|o| &o.name)))
+            .map(|e| {
+                (
+                    e.controller,
+                    s.objects.get(&e.source_id).map(|o| {
+                        if o.face_down && o.controller.0 as usize != seat {
+                            "face-down"
+                        } else {
+                            o.name.as_str()
+                        }
+                    }),
+                )
+            })
             .collect::<Vec<_>>();
-        format!(
+        let mut view = format!(
             "{} {:?} {:?} {} {:?} {zones:?} {own:?} {known:?} {board:?} {stack:?}",
             s.turn_number,
             s.phase,
             s.active_player,
             s.waiting_for.variant_name(),
             self.actor()
-        )
+        );
+        if !disclosures.is_empty() {
+            view.push_str(&format!(" {disclosures:?}"));
+        }
+        view
     }
 }
 
@@ -164,7 +226,7 @@ impl Engine for Game {
         let mut s = new_game(seed as u64);
         install_card_db(&mut s, db.clone());
         for seat in 0..2 {
-            for name in common::deck(seat) {
+            for name in common::deck(common::control_seat(seat)) {
                 create_object_from_card_face(
                     &mut s,
                     db.get_face_by_name(name).unwrap(),
@@ -172,7 +234,7 @@ impl Engine for Game {
                 );
             }
         }
-        start_game_with_starting_player(&mut s, PlayerId(0));
+        start_game_with_starting_player(&mut s, PlayerId(common::starter() as u8));
         Self(s, vec![])
     }
     fn seat(&self) -> usize {
@@ -233,12 +295,14 @@ impl Engine for Game {
         let mut rng = ChaCha20Rng::seed_from_u64(seed as u64);
         s.rng_seed = seed as u64;
         s.rng = GameRng::seed_from_u64(s.rng_seed);
+        let shown = self.disclosures(self.actor());
         for (i, p) in s.players.iter_mut().enumerate() {
-            // Fixed open lists, no tutors/scry. Unknown draws include BOTH libraries.
+            // Sample only unknown slots. A publicly revealed top or a
+            // private look must not move into another slot or into a hand.
             let known: Vec<_> = p
                 .hand
                 .iter()
-                .filter(|id| i == self.seat() || self.1.contains(id))
+                .filter(|id| i == self.seat() || shown.contains(*id))
                 .copied()
                 .collect();
             let n = p.hand.len() - known.len();
@@ -246,7 +310,7 @@ impl Engine for Game {
                 .hand
                 .iter()
                 .filter(|id| !known.contains(id))
-                .chain(p.library.iter())
+                .chain(p.library.iter().filter(|id| !shown.contains(*id)))
                 .copied()
                 .collect();
             ids.sort_unstable_by_key(|id| (s.objects[id].name.as_str(), id.0));
@@ -254,7 +318,18 @@ impl Engine for Game {
             if n > 0 {
                 p.hand = known.into_iter().chain(ids[..n].iter().copied()).collect();
             }
-            p.library = ids[n..].iter().copied().collect();
+            let mut draws = ids[n..].iter().copied();
+            p.library = p
+                .library
+                .iter()
+                .map(|id| {
+                    if shown.contains(id) {
+                        *id
+                    } else {
+                        draws.next().expect("one draw per unknown library position")
+                    }
+                })
+                .collect();
             for (j, id) in ids.iter().enumerate() {
                 let zone = if j < n { Zone::Hand } else { Zone::Library };
                 if s.objects[id].zone != zone {

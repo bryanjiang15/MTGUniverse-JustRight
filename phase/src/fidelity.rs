@@ -96,6 +96,8 @@ struct Trial {
     slots: BTreeMap<String, ObjectId>,
     trace: Vec<Value>,
     step: usize,
+    any_trigger_order: bool,
+    mutate_top: bool,
 }
 
 impl Trial {
@@ -153,6 +155,8 @@ impl Trial {
             slots,
             trace: vec![],
             step: 0,
+            any_trigger_order: req["any_trigger_order"] == true,
+            mutate_top: false,
         })
     }
 
@@ -182,10 +186,11 @@ impl Trial {
             row[format!("poison{who}")] = json!(p.poison_counters);
             row[format!("mana{who}")] =
                 json!(ManaType::ALL.map(|color| p.mana_pool.count_color(color)));
+            let shown = self.game.disclosures(if player == A { B } else { A });
             let mut known = p
                 .hand
                 .iter()
-                .filter(|id| self.game.1.contains(id))
+                .filter(|id| shown.contains(*id))
                 .map(|id| &s.objects[id].name)
                 .collect::<Vec<_>>();
             known.sort();
@@ -288,14 +293,8 @@ impl Trial {
         }
         let s = &game.0;
         let actor = game.actor();
-        let mut exposed = engine::game::derived::continuously_revealed_cards(s);
-        exposed.extend(s.revealed_cards.iter().copied());
-        exposed.extend(game.1.iter().copied());
-        if let WaitingFor::ScryChoice { player, cards } = &s.waiting_for {
-            if *player == actor {
-                exposed.extend(cards.iter().copied());
-            }
-        }
+        let shown = [game.disclosures(A), game.disclosures(B)];
+        let exposed = &shown[actor.0 as usize];
         for (slot, id) in &self.slots {
             let Some(o) = s.objects.get(id) else {
                 continue;
@@ -304,8 +303,8 @@ impl Trial {
                 // Report the actual M0 adapter's observation separately from
                 // the public reveal and private scry facts at engine level.
                 let known = match o.zone {
-                    Zone::Library => false,
-                    Zone::Hand => o.owner == viewer || game.1.contains(id),
+                    Zone::Library => shown[viewer.0 as usize].contains(id),
+                    Zone::Hand => o.owner == viewer || shown[viewer.0 as usize].contains(id),
                     Zone::Battlefield | Zone::Stack if o.face_down => {
                         game.observation(viewer.0 as usize).contains(&o.base_name)
                             && !o.base_name.is_empty()
@@ -442,6 +441,35 @@ impl Trial {
         self.submit(index, true)
     }
 
+    // Phase's bounded AI candidates intentionally omit explicit mana taps
+    // and some blocker combinations. Probe these separately through apply
+    // and retain the omission, even when the engine accepts the command.
+    fn explicit(&mut self, action: Action) -> Probe<()> {
+        let menu = self.game.actions();
+        if let Some(i) = menu.iter().position(|candidate| candidate == &action) {
+            return self.submit(Some(i), true);
+        }
+        let actor = self.game.actor();
+        let mut branch = self.game.0.clone();
+        let events = apply(&mut branch, actor, action.clone()).map_err(|e| e.to_string())?;
+        if !events.disposition.is_applied() {
+            return Err("explicit command reversed".into());
+        }
+        self.submit(None, false)?;
+        apply(&mut self.game.0, actor, action.clone()).map_err(|e| e.to_string())?;
+        let replay = self.game.0 == branch;
+        let row = self.trace.last_mut().unwrap();
+        row["action"] = json!(format!("{action:?}"));
+        row["offered"] = json!(false);
+        row["events"] = json!(format!("{:?}", events.events));
+        row["replay"] = json!(replay);
+        if replay {
+            Ok(())
+        } else {
+            Err("REPLAY_DIVERGENCE".into())
+        }
+    }
+
     fn id(&self, slot: &str) -> Probe<ObjectId> {
         self.slots
             .get(slot)
@@ -503,6 +531,20 @@ impl Trial {
         }
         let mut tapped = 0;
         let alt = matches!(cost, ["exile", _] | ["mutate"]);
+        if activate && (cost == ["mana"] || targets.is_empty()) {
+            let mana = engine::game::mana_sources::activatable_mana_actions_for_player(
+                &self.game.0,
+                self.game.actor(),
+            );
+            if let Some(action) = mana.into_iter().find(|action| match action {
+                Action::TapLandForMana { selection, .. }
+                | Action::ActivateManaSource { selection } => selection.source.object_id == id,
+                Action::ActivateAbility { source_id, .. } => *source_id == id,
+                _ => false,
+            }) {
+                return self.explicit(action);
+            }
+        }
         self.pick(|a| match a {
             Action::CastSpell { object_id, .. } => {
                 !activate && *object_id == id && cost != ["madness"]
@@ -527,6 +569,12 @@ impl Trial {
             ) {
                 break;
             }
+            if self.any_trigger_order
+                && matches!(state.waiting_for, WaitingFor::OrderTriggers { .. })
+            {
+                self.pick(|action| matches!(action, Action::OrderTriggers { .. }))?;
+                continue;
+            }
             let variant = if let WaitingFor::CastingVariantChoice { options, .. } =
                 &state.waiting_for
             {
@@ -542,6 +590,7 @@ impl Trial {
             let actions = self.game.actions();
             let index = actions.iter().position(|a| match a {
                 Action::ChooseX { value } => x == Some(*value),
+                Action::DecideOptionalCost { index } => alt && *index == 0,
                 Action::ChooseCastingVariant { index } => Some(*index) == variant,
                 Action::ChooseAlternativeCast { choice } => {
                     matches!(
@@ -593,7 +642,7 @@ impl Trial {
                 .stack
                 .iter()
                 .rev()
-                .find(|e| e.source_id == id)
+                .find(|e| e.source_id == id && (activate || e.id == id))
                 .and_then(|entry| entry.ability())
                 .ok_or("target binding unavailable")?;
             if bound.targets.as_slice() != requested.as_slice() {
@@ -615,6 +664,31 @@ impl Trial {
             if self.game.end().is_some() {
                 return Ok(());
             }
+            if self.any_trigger_order
+                && matches!(state.waiting_for, WaitingFor::OrderTriggers { .. })
+            {
+                self.pick(|action| matches!(action, Action::OrderTriggers { .. }))?;
+                continue;
+            }
+            if stop == "resolve"
+                && self.mutate_top
+                && matches!(state.waiting_for, WaitingFor::MutateMergeChoice { .. })
+            {
+                self.pick(|action| {
+                    matches!(
+                        action,
+                        Action::ChooseMutateMergeSide {
+                            side: engine::game::merge::MergeSide::Top
+                        }
+                    )
+                })?;
+                self.mutate_top = false;
+                continue;
+            }
+            if stop == "resolve" && matches!(state.waiting_for, WaitingFor::UnlessPayment { .. }) {
+                self.pick(|action| matches!(action, Action::PayUnlessCost { pay: false }))?;
+                continue;
+            }
             match stop {
                 "resolve" if !priority || state.stack.is_empty() => return Ok(()),
                 "damage" if priority && state.phase >= Phase::EndCombat => return Ok(()),
@@ -634,7 +708,9 @@ impl Trial {
                 _ => {}
             }
             match state.waiting_for {
-                WaitingFor::Priority{..} if stop == "blockers" && state.phase >= Phase::DeclareBlockers =>
+                WaitingFor::Priority{..} if stop == "blockers" && state.phase == Phase::DeclareBlockers =>
+                    return Ok(()),
+                WaitingFor::Priority{..} if stop == "blockers" && state.phase > Phase::DeclareBlockers =>
                     return Err("block declaration already skipped".into()),
                 WaitingFor::Priority{..} if stop == "attackers" && state.phase >= Phase::DeclareAttackers =>
                     return Err("attack declaration already skipped".into()),
@@ -688,12 +764,22 @@ impl Trial {
                 if slots == ["none"] || (!slots.is_empty() && slots.len() % 2 == 0) =>
             {
                 self.advance("blockers")?;
+                if slots == ["none"]
+                    && self.game.0.phase == Phase::DeclareBlockers
+                    && matches!(self.game.0.waiting_for, WaitingFor::Priority { .. })
+                    && self.trace.last().is_some_and(|row| {
+                        row["events"]
+                            .as_str()
+                            .is_some_and(|s| s.contains("BlockersDeclared { assignments: []"))
+                    })
+                {
+                    return Ok(());
+                }
                 let pairs = slots
                     .chunks_exact(2)
                     .map(|pair| Ok((self.id(pair[0])?, self.id(pair[1])?)))
                     .collect::<Probe<Vec<_>>>()?;
-                self.pick(|a|matches!(a,Action::DeclareBlockers{assignments} if assignments.len() == pairs.len()
-                    && pairs.iter().all(|pair| assignments.contains(pair))))
+                self.explicit(Action::DeclareBlockers { assignments: pairs })
             }
             ["order", first, second] => {
                 let (x, y) = (self.id(first)?, self.id(second)?);
@@ -712,10 +798,16 @@ impl Trial {
             }
             ["morph", slot] | ["cast", slot, "morph"] => {
                 let id = self.id(slot)?;
-                self.pick(|a| matches!(a, Action::PlayFaceDown{object_id,..} if *object_id == id))
+                self.explicit(Action::PlayFaceDown {
+                    object_id: id,
+                    card_id: self.game.0.objects[&id].card_id,
+                })
             }
             ["madness", slot, target] => self.cast(slot, &[target, "madness"], false),
-            ["mutate", slot, target, "top"] => self.cast(slot, &[target, "mutate"], false),
+            ["mutate", slot, target, "top"] => {
+                self.mutate_top = true;
+                self.cast(slot, &[target, "mutate"], false)
+            }
             ["cast", slot, targets @ ..] => self.cast(slot, targets, false),
             ["activate", slot, targets @ ..] => self.cast(slot, targets, true),
             ["turnup", slot] => {
@@ -737,6 +829,9 @@ impl Trial {
                 })
             }
             ["accept"] | ["decline"] => self.pick(|a| match a {
+                Action::CascadeChoice { choice } => {
+                    matches!(choice, engine::types::actions::CastChoice::Cast) == (step == "accept")
+                }
                 Action::DecideOptionalEffect { accept } => *accept == (step == "accept"),
                 Action::SelectCards { cards } => step == "decline" && cards.is_empty(),
                 _ => false,

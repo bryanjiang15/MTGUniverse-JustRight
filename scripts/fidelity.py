@@ -2,6 +2,9 @@ import sys, subprocess, json, gzip, csv, collections, html, select
 from pathlib import Path
 from cases import cases, DATA
 from pool import selection, decks
+from extended import extended
+import traceback
+errors = []
 
 mode, candidate, *filters = sys.argv[1:]
 focus = next(iter(filters),'')
@@ -25,6 +28,8 @@ with (out/'coverage.csv').open('w',newline='',encoding='utf8') as f:
         proc=None
         def send(req):
             global proc
+            if req['op']=='run' and proc.poll() is not None:
+                start()
             proc.stdin.write(json.dumps(req).encode()+b'\n')
             proc.stdin.flush()
             if not select.select([proc.stdout],[],[],45)[0]:
@@ -73,6 +78,11 @@ with (out/'coverage.csv').open('w',newline='',encoding='utf8') as f:
                         if proc.poll() is not None: start()
                         res=send(req)
                         print(json.dumps([n,repeat,res]),file=perf,flush=True)
+        try:
+            extended(engine,out,rows,load,pool,send,mode,focus)
+        except Exception:
+            errors.append(engine)
+            (out/f'{engine}-error.txt').write_text(traceback.format_exc())
         proc.kill()
         proc.wait()
         (out/'comparison.json').write_text(json.dumps(results,indent=2))
@@ -83,3 +93,5 @@ md='\n'.join(report)
 (out/'report.md').write_text(md)
 charts=''.join(f'<p>{e} matches <meter max="{len(rows)}" value="{sum(x["status"]=="MATCH" for x in d.values())}"></meter></p>' for e,d in results.items())
 (out/'report.html').write_text('<meta charset=utf-8><style>body{margin:3em;font:16px system-ui}meter{width:300px}</style>'+charts+'<pre>'+html.escape(md)+'</pre>')
+if errors:
+    sys.exit(f'Extended probes failed for {errors}')
