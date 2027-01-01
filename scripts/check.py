@@ -17,8 +17,10 @@ def failures(dest, engine):
     swap = dest / f'{engine}-swap.jsonl'
     web_swap = dest / f'{engine}-web-swap.jsonl'
     verified_override = False
-    if swap.exists() and web_swap.exists():
-        a, b = rows(swap)[-1], rows(web_swap)[-1]
+    native_rows = rows(swap) if swap.exists() else []
+    web_rows = rows(web_swap) if web_swap.exists() else []
+    if native_rows and web_rows and isinstance(native_rows[-1], dict) and isinstance(web_rows[-1], dict):
+        a, b = native_rows[-1], web_rows[-1]
         verified_override = (all(a[k] == b[k] for k in ('seed','mask','decision'))
                              and a['restored'] and a['simple'] != a['search']
                              and b['actions'] == [a['simple'],a['search'],a['simple']]

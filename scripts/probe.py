@@ -1,6 +1,8 @@
 """Cold and hot, same protocol on a native process and a dedicated WASM worker."""
 import argparse
 import gzip
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
 import json
 import select
 import shutil
@@ -53,19 +55,34 @@ def browser(engine):
         urls = {'/worker.js': ROOT / 'scripts/worker.js', '/probe.js': files / 'probe.js',
                 '/probe_bg.wasm': files / 'probe_bg.wasm'}
 
-        def serve(route):
-            path = route.request.url.removeprefix('http://localhost/')
-            headers = {'Cross-Origin-Opener-Policy': 'same-origin',
-                       'Cross-Origin-Embedder-Policy': 'require-corp'}
-            if not path:
-                return route.fulfill(body='<title>M0</title>', content_type='text/html', headers=headers)
-            src = urls['/' + path]
-            mime = 'application/wasm' if path.endswith('wasm') else 'text/javascript'
-            route.fulfill(path=src, content_type=mime, headers=headers)
+        # Serve the same assets to each engine without transporting the binary
+        # through Playwright's request interception and JSON serialization.
+        class Assets(BaseHTTPRequestHandler):
+            def do_GET(self):
+                if self.path != '/' and self.path not in urls:
+                    self.send_error(404)
+                    return
+                src = urls.get(self.path)
+                index = b'<title>M0</title><link rel="icon" href="data:,">'
+                self.send_response(200)
+                self.send_header('Cross-Origin-Opener-Policy', 'same-origin')
+                self.send_header('Cross-Origin-Embedder-Policy', 'require-corp')
+                self.send_header('Cache-Control', 'no-store')
+                mime = 'application/wasm' if self.path.endswith('.wasm') else 'text/javascript'
+                self.send_header('Content-Type', mime if src else 'text/html')
+                self.send_header('Content-Length', str(src.stat().st_size if src else len(index)))
+                self.end_headers()
+                if src:
+                    with src.open('rb') as f:
+                        shutil.copyfileobj(f, self.wfile)
+                else:
+                    self.wfile.write(index)
 
-        page.route('**/*', serve)
-        page.goto('http://localhost/')
-        page.evaluate("""() => {
+        server = ThreadingHTTPServer(('127.0.0.1', 0), Assets)
+        Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            page.goto(f'http://127.0.0.1:{server.server_port}/')
+            page.evaluate("""() => {
           window.call = (msg) => new Promise(resolve => {
             const timeout = setTimeout(() => { w.terminate(); resolve({status:'timeout'}) },30000);
             const done = data => {clearTimeout(timeout); resolve(data)};
@@ -75,9 +92,10 @@ def browser(engine):
             if (msg) w.postMessage(msg);
           });
         }""")
-        try:
             yield page
         finally:
+            server.shutdown()
+            server.server_close()
             chrome.close()
 
 
@@ -144,7 +162,11 @@ if __name__ == '__main__':
     args = parser.parse_args()
     args.dest.mkdir(parents=True, exist_ok=True)
     with (args.dest / f'{args.engine}-{args.target}.jsonl').open('w') as out:
+        failed = False
         for r in range(3):
             data = probe(args.engine, args.target == 'web', r, args.dest)
+            failed |= not data.get("games")
             print(json.dumps(data, separators=(',', ':')), file=out, flush=True)
             print(r, data.get('cold'), [x.get('status') for x in data.get('games', [])], flush=True)
+        if failed:
+            raise SystemExit('Missing games in one or more repeats. Inspect raw startup records.')
