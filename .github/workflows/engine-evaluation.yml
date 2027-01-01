@@ -60,10 +60,56 @@ jobs:
           cargo test --locked --manifest-path common/Cargo.toml
           out/env/bin/python scripts/test_infra.py
           out/env/bin/python fixtures/oracle.py | diff - results/reference.jsonl
+          # Prevent fresh checkout timestamps invalidating pinned Cargo dependencies.
+          for dir in vendor/phase vendor/sa; do
+            stamp=$(git -C "$dir" log -1 --format=%ct)
+            find "$dir" -name .git -prune -o -type f -exec touch -d "@$stamp" {} +
+          done
+      - name: Identify locked compiler and dependencies
+        id: rust
+        run: |
+          echo "compiler=$(rustc -Vv | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "scope=$([[ "$MODE" == quick ]] && echo native || echo web)" >> "$GITHUB_OUTPUT"
+      - name: Restore phase build cache
+        id: phase
+        if: env.ENGINE == 'both' || env.ENGINE == 'phase'
+        uses: actions/cache/restore@v4
+        with:
+          path: phase/target
+          key: m0-v1-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-${{ steps.rust.outputs.scope }}
+          restore-keys: m0-v1-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-
+      - name: Restore sa build cache
+        id: sa
+        if: env.ENGINE == 'both' || env.ENGINE == 'sa'
+        uses: actions/cache/restore@v4
+        with:
+          path: sa/target
+          key: m0-v1-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-${{ steps.rust.outputs.scope }}
+          restore-keys: m0-v1-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh', '.github/workflows/engine-evaluation.yml') }}-
       - name: Evaluate on one machine
         run: |
           source out/env/bin/activate
           python scripts/evaluate.py "$MODE" "$ENGINE"
+      - name: Save phase build even if a fixture failed
+        if: >-
+          !cancelled() && steps.phase.outputs.cache-hit != 'true' &&
+          steps.phase.outputs.cache-primary-key != '' &&
+          hashFiles('phase/target/release/phase-probe') != '' &&
+          (env.MODE == 'quick' || hashFiles('out/phase/probe_bg.wasm') != '')
+        uses: actions/cache/save@v4
+        with:
+          path: phase/target
+          key: ${{ steps.phase.outputs.cache-primary-key }}
+      - name: Save sa build even if a fixture failed
+        if: >-
+          !cancelled() && steps.sa.outputs.cache-hit != 'true' &&
+          steps.sa.outputs.cache-primary-key != '' &&
+          hashFiles('sa/target/release/sa-probe') != '' &&
+          (env.MODE == 'quick' || hashFiles('out/sa/probe_bg.wasm') != '')
+        uses: actions/cache/save@v4
+        with:
+          path: sa/target
+          key: ${{ steps.sa.outputs.cache-primary-key }}
       - name: Publish job summary
         if: always()
         run: |
