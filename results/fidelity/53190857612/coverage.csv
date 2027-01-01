@@ -1,0 +1,2001 @@
+engine,name,available,parsed,loaded,error,behavior
+phase,About Face,True,True,True,,NOT_TESTED
+phase,Act of Treason,True,True,True,,NOT_TESTED
+phase,Afiya Grove,True,True,True,,NOT_TESTED
+phase,Afterlife Insurance,True,True,True,,NOT_TESTED
+phase,Aggressive Mammoth,True,True,True,,NOT_TESTED
+phase,Air Elemental,True,True,True,,NOT_TESTED
+phase,Airdrop Aeronauts,True,True,True,,NOT_TESTED
+phase,Airship Engine Room,True,True,True,,NOT_TESTED
+phase,Ajani's Pridemate,True,True,True,,NOT_TESTED
+phase,Akki Rockspeaker,True,True,True,,NOT_TESTED
+phase,Akroan Line Breaker,True,True,True,,NOT_TESTED
+phase,Albino Troll,True,True,True,,NOT_TESTED
+phase,All That Glitters,True,True,True,,NOT_TESTED
+phase,Alms Collector,True,True,True,,NOT_TESTED
+phase,Alter Reality,True,True,True,,NOT_TESTED
+phase,Amazing Acrobatics,True,True,True,,NOT_TESTED
+phase,Ambush,True,True,True,,NOT_TESTED
+phase,Ambush Viper,True,True,True,,NOT_TESTED
+phase,Anavolver,True,True,True,,NOT_TESTED
+phase,Ancient Den,True,True,True,,NOT_TESTED
+phase,Angel of Despair,True,True,True,,NOT_TESTED
+phase,Angel of Destiny,True,True,True,,NOT_TESTED
+phase,Angelic Shield,True,True,True,,NOT_TESTED
+phase,Animate Dead,True,True,True,,NOT_TESTED
+phase,"Appa, Steadfast Guardian",True,True,True,,NOT_TESTED
+phase,"April O'Neil, Human Element",True,True,True,,NOT_TESTED
+phase,Arc Mage,True,True,True,,NOT_TESTED
+phase,Arcbond,True,True,True,,NOT_TESTED
+phase,Arcbound Ravager,True,True,True,,NOT_TESTED
+phase,Arcbound Wanderer,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Archangel of Wrath,True,True,True,,NOT_TESTED
+phase,Archetype of Imagination,True,True,True,,NOT_TESTED
+phase,Archon of Cruelty,True,True,True,,NOT_TESTED
+phase,Armed Response,True,True,True,,NOT_TESTED
+phase,Ashen Monstrosity,True,True,True,,NOT_TESTED
+phase,Aspect of Hydra,True,True,True,,NOT_TESTED
+phase,Assert Authority,True,True,True,,NOT_TESTED
+phase,Astarion's Thirst,True,True,True,,NOT_TESTED
+phase,"Astarion, the Decadent",True,True,True,,NOT_TESTED
+phase,Atomic Microsizer,True,True,True,,NOT_TESTED
+phase,Aura Graft,True,True,True,,NOT_TESTED
+phase,Authority of the Consuls,True,True,True,,NOT_TESTED
+phase,Autumn's Veil,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Avatar of the Resolute,True,True,True,,NOT_TESTED
+phase,Aven Squire,True,True,True,,NOT_TESTED
+phase,Badlands,True,True,True,,NOT_TESTED
+phase,Bala Ged Recovery // Bala Ged Sanctuary,False,False,False,"missing or invalid AtomicCard: invalid type: null, expected struct AtomicCard",NOT_TESTED
+phase,Banishing Light,True,True,True,,NOT_TESTED
+phase,Barbtooth Wurm,True,True,True,,NOT_TESTED
+phase,Barkform Harvester,True,True,True,,NOT_TESTED
+phase,Basalt Monolith,True,True,True,,NOT_TESTED
+phase,Battered Golem,True,True,True,,NOT_TESTED
+phase,Battlegrowth,True,True,True,,NOT_TESTED
+phase,Beamtown Beatstick,True,True,True,,NOT_TESTED
+phase,Beast Hunt,True,True,True,,NOT_TESTED
+phase,Bedlam Reveler,True,True,True,,NOT_TESTED
+phase,Behemoth Sledge,True,True,True,,NOT_TESTED
+phase,Bejeweled Warg,True,True,True,,NOT_TESTED
+phase,Belladonna Took,True,True,True,,NOT_TESTED
+phase,Benefaction of Rhonas,True,True,True,,NOT_TESTED
+phase,Benevolent Hydra,True,True,True,,NOT_TESTED
+phase,"Beza, the Bounding Spring",True,True,True,,NOT_TESTED
+phase,Bilious Skulldweller,True,True,True,,NOT_TESTED
+phase,Black Sun's Zenith,True,True,True,,NOT_TESTED
+phase,Bladed Sentinel,True,True,True,,NOT_TESTED
+phase,Blastoderm,True,True,True,,NOT_TESTED
+phase,Blatant Thievery,True,True,True,,NOT_TESTED
+phase,Blaze,True,True,True,,NOT_TESTED
+phase,Blighted Woodland,True,True,True,,NOT_TESTED
+phase,Blind Creeper,True,True,True,,NOT_TESTED
+phase,Blinding Beam,True,True,True,,NOT_TESTED
+phase,Blink Dog,True,True,True,,NOT_TESTED
+phase,Blood Artist,True,True,True,,NOT_TESTED
+phase,Blood Crypt,True,True,True,,NOT_TESTED
+phase,Blood Cultist,True,True,True,,NOT_TESTED
+phase,Blood Moon,True,True,True,,NOT_TESTED
+phase,Bloodbraid Elf,True,True,True,,NOT_TESTED
+phase,Bloodghast,True,True,True,,NOT_TESTED
+phase,Bloodstained Mire,True,True,True,,NOT_TESTED
+phase,Bloodthorn Flail,True,True,True,,NOT_TESTED
+phase,Blur,True,True,True,,NOT_TESTED
+phase,Bog Rats,True,True,True,,NOT_TESTED
+phase,Boggart Birth Rite,True,True,True,,NOT_TESTED
+phase,Bogwater Lumaret,True,True,True,,NOT_TESTED
+phase,Bojuka Bog,True,True,True,,NOT_TESTED
+phase,Boltbender,True,True,True,,NOT_TESTED
+phase,Bond of Discipline,True,True,True,,NOT_TESTED
+phase,Bonecrusher Giant // Stomp,False,False,False,"missing or invalid AtomicCard: invalid type: null, expected struct AtomicCard",NOT_TESTED
+phase,Bonesplitter,True,True,True,,NOT_TESTED
+phase,Boros Recruit,True,True,True,,NOT_TESTED
+phase,Brawl-Bash Ogre,True,True,True,,NOT_TESTED
+phase,Brawn,True,True,True,,NOT_TESTED
+phase,Brighthearth Banneret,True,True,True,,NOT_TESTED
+phase,Brightstone Ritual,True,True,True,,NOT_TESTED
+phase,Bristlepack Sentry,True,True,True,,NOT_TESTED
+phase,Bronze Guardian,True,True,True,,NOT_TESTED
+phase,Broodhunter Wurm,True,True,True,,NOT_TESTED
+phase,Bull Rush,True,True,True,,NOT_TESTED
+phase,Burning Shield Askari,True,True,True,,NOT_TESTED
+phase,Bushmeat Poacher,True,True,True,,NOT_TESTED
+phase,Cabal Therapy,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Cackling Counterpart,True,True,True,,NOT_TESTED
+phase,Campfire,True,True,True,,NOT_TESTED
+phase,Canyon Minotaur,True,True,True,,NOT_TESTED
+phase,Captain Jean-Luc Picard,True,True,True,,NOT_TESTED
+phase,Carnage Wurm,True,True,True,,NOT_TESTED
+phase,Carom,True,True,True,,NOT_TESTED
+phase,Carrion Feeder,True,True,True,,NOT_TESTED
+phase,Catapult Master,True,True,True,,NOT_TESTED
+phase,Cathartic Reunion,True,True,True,,NOT_TESTED
+phase,Cathedral Membrane,True,True,True,,NOT_TESTED
+phase,Caustic Hound,True,True,True,,NOT_TESTED
+phase,Cemetery Reaper,True,True,True,,NOT_TESTED
+phase,Centaur Courser,True,True,True,,NOT_TESTED
+phase,Cerulean Wisps,True,True,True,,NOT_TESTED
+phase,Chain of Plasma,True,True,True,,NOT_TESTED
+phase,Chainbreaker,True,True,True,,NOT_TESTED
+phase,Chamber of Manipulation,True,True,True,,NOT_TESTED
+phase,"Chani, Blade of Sietch Tabr",True,True,True,,NOT_TESTED
+phase,Chaoslace,True,True,True,,NOT_TESTED
+phase,Charging Badger,True,True,True,,NOT_TESTED
+phase,Chart a Course,True,True,True,,NOT_TESTED
+phase,Chief Engineer,True,True,True,,NOT_TESTED
+phase,"Chief Kyle, Transporter Tech",True,True,True,,NOT_TESTED
+phase,Chittering Rats,True,True,True,,NOT_TESTED
+phase,Choke,True,True,True,,NOT_TESTED
+phase,Chorus of Might,True,True,True,,NOT_TESTED
+phase,Cinder Elemental,True,True,True,,NOT_TESTED
+phase,Circle of Protection: Shadow,True,True,True,,NOT_TESTED
+phase,Clear a Path,True,True,True,,NOT_TESTED
+phase,Close Encounter,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Cloudshift,True,True,True,,NOT_TESTED
+phase,Coalition Relic,True,True,True,,NOT_TESTED
+phase,Coast Watcher,True,True,True,,NOT_TESTED
+phase,Coeurl,True,True,True,,NOT_TESTED
+phase,Cogwork Assembler,True,True,True,,NOT_TESTED
+phase,Coils of the Medusa,True,True,True,,NOT_TESTED
+phase,Collected Company,True,True,True,,NOT_TESTED
+phase,Collective Voyage,True,True,True,,NOT_TESTED
+phase,Colossal Dreadmaw,True,True,True,,NOT_TESTED
+phase,Comeuppance,True,True,True,,NOT_TESTED
+phase,Commanding Presence,True,True,True,,NOT_TESTED
+phase,Commune with Evil,True,True,True,,NOT_TESTED
+phase,Compulsory Rest,True,True,True,,NOT_TESTED
+phase,Conclave Mentor,True,True,True,,NOT_TESTED
+phase,Conduct Electricity,True,True,True,,NOT_TESTED
+phase,Conflagrate,True,True,True,,NOT_TESTED
+phase,Contagious Nim,True,True,True,,NOT_TESTED
+phase,Containment Priest,True,True,True,,NOT_TESTED
+phase,Contentious Plan,True,True,True,,NOT_TESTED
+phase,Control Magic,True,True,True,,NOT_TESTED
+phase,Coral Merfolk,True,True,True,,NOT_TESTED
+phase,Cosmic Spider-Man,True,True,True,,NOT_TESTED
+phase,Counterspell,True,True,True,,NOT_TESTED
+phase,Courageous Outrider,True,True,True,,NOT_TESTED
+phase,Courier of Comestibles,True,True,True,,NOT_TESTED
+phase,Courier's Briefcase,True,True,True,,NOT_TESTED
+phase,Cranial Plating,True,True,True,,NOT_TESTED
+phase,Creeping Chill,True,True,True,,NOT_TESTED
+phase,Cremate,True,True,True,,NOT_TESTED
+phase,Cruel Celebrant,True,True,True,,NOT_TESTED
+phase,Cruel Ultimatum,True,True,True,,NOT_TESTED
+phase,Crypt Creeper,True,True,True,,NOT_TESTED
+phase,Cryptolith Rite,True,True,True,,NOT_TESTED
+phase,Cryptwailing,True,True,True,,NOT_TESTED
+phase,"Curzon Dax, Bound by Blood",True,True,True,,NOT_TESTED
+phase,Cytoplast Manipulator,True,True,True,,NOT_TESTED
+phase,Dakmor Lancer,True,True,True,,NOT_TESTED
+phase,Dakmor Scorpion,True,True,True,,NOT_TESTED
+phase,Dark Ritual,True,True,True,,NOT_TESTED
+phase,Darkling Stalker,True,True,True,,NOT_TESTED
+phase,Darksteel Citadel,True,True,True,,NOT_TESTED
+phase,Darksteel Myr,True,True,True,,NOT_TESTED
+phase,"Data, New Life",True,True,True,,NOT_TESTED
+phase,Dawnbringer Cleric,True,True,True,,NOT_TESTED
+phase,Day of Judgment,True,True,True,,NOT_TESTED
+phase,Daybreak Coronet,True,True,True,,NOT_TESTED
+phase,Dazzling Ramparts,True,True,True,,NOT_TESTED
+phase,Dazzling Sphinx,True,True,True,,NOT_TESTED
+phase,Deadly Cover-Up,True,True,True,,NOT_TESTED
+phase,Death Frenzy,True,True,True,,NOT_TESTED
+phase,Deathrender,True,True,True,,NOT_TESTED
+phase,Deceiver Exarch,True,True,True,,NOT_TESTED
+phase,Decoy Ploy,True,True,True,,NOT_TESTED
+phase,Deem Worthy,True,True,True,,NOT_TESTED
+phase,Defiant Stand,True,True,True,,NOT_TESTED
+phase,Deglamer,True,True,True,,NOT_TESTED
+phase,Delete,True,True,True,,NOT_TESTED
+phase,Delver of Secrets // Insectile Aberration,False,False,False,"missing or invalid AtomicCard: invalid type: null, expected struct AtomicCard",NOT_TESTED
+phase,Demonic Vigor,True,True,True,,NOT_TESTED
+phase,Demonlord of Ashmouth,True,True,True,,NOT_TESTED
+phase,Deny the Divine,True,True,True,,NOT_TESTED
+phase,Devoted Paladin,True,True,True,,NOT_TESTED
+phase,Dictate of Karametra,True,True,True,,NOT_TESTED
+phase,Diminish,True,True,True,,NOT_TESTED
+phase,Director Nick Fury,True,True,True,,NOT_TESTED
+phase,Dirtwater Wraith,True,True,True,,NOT_TESTED
+phase,Disappear,True,True,True,,NOT_TESTED
+phase,Discreet Retreat,True,True,True,,NOT_TESTED
+phase,Disenchant,True,True,True,,NOT_TESTED
+phase,Disfigure,True,True,True,,NOT_TESTED
+phase,Disposal Mummy,True,True,True,,NOT_TESTED
+phase,Divergent Growth,True,True,True,,NOT_TESTED
+phase,Divination,True,True,True,,NOT_TESTED
+phase,"Don & Raph, Hard Science",True,True,True,,NOT_TESTED
+phase,Donate,True,True,True,,NOT_TESTED
+phase,Doomed Traveler,True,True,True,,NOT_TESTED
+phase,Doomsday Confluence,True,True,True,,NOT_TESTED
+phase,Doorman,True,True,True,,NOT_TESTED
+phase,Double Major,True,True,True,,NOT_TESTED
+phase,Doublecast,True,True,True,,NOT_TESTED
+phase,Doubling Season,True,True,True,,NOT_TESTED
+phase,Dr. Joseph M'Benga,True,True,True,,NOT_TESTED
+phase,"Dr. Leonard ""Bones"" McCoy",True,True,True,,NOT_TESTED
+phase,Draconian Cylix,True,True,True,,NOT_TESTED
+phase,Drag Under,True,True,True,,NOT_TESTED
+phase,Dragon Fangs,True,True,True,,NOT_TESTED
+phase,Dragon Scales,True,True,True,,NOT_TESTED
+phase,Dragonstorm Forecaster,True,True,True,,NOT_TESTED
+phase,Dreadhorde Invasion,True,True,True,,NOT_TESTED
+phase,Drill Too Deep,True,True,True,,NOT_TESTED
+phase,Dromoka's Command,True,True,True,,NOT_TESTED
+phase,Dross Crocodile,True,True,True,,NOT_TESTED
+phase,Drumbellower,True,True,True,,NOT_TESTED
+phase,Dungeon Delver,True,True,True,,NOT_TESTED
+phase,Duplicity,True,True,True,,NOT_TESTED
+phase,Dwarven Lieutenant,True,True,True,,NOT_TESTED
+phase,Dwarven Miner,True,True,True,,NOT_TESTED
+phase,Dwarven Thaumaturgist,True,True,True,,NOT_TESTED
+phase,Dwell on the Past,True,True,True,,NOT_TESTED
+phase,Earth Village Ruffians,True,True,True,,NOT_TESTED
+phase,Ebony Treefolk,True,True,True,,NOT_TESTED
+phase,Eidolon of the Great Revel,True,True,True,,NOT_TESTED
+phase,Eight-and-a-Half-Tails,True,True,True,,NOT_TESTED
+phase,Elder of Laurels,True,True,True,,NOT_TESTED
+phase,Eldrazi Confluence,True,True,True,,NOT_TESTED
+phase,Electrolyze,True,True,True,,NOT_TESTED
+phase,Elephant Ambush,True,True,True,,NOT_TESTED
+phase,"Eluge, the Shoreless Sea",True,True,True,,NOT_TESTED
+phase,Elvish Mystic,True,True,True,,NOT_TESTED
+phase,Elvish Visionary,True,True,True,,NOT_TESTED
+phase,Embermaw Hellion,True,True,True,,NOT_TESTED
+phase,Embraal Gear-Smasher,True,True,True,,NOT_TESTED
+phase,End-Blaze Epiphany,True,True,True,,NOT_TESTED
+phase,Engulfing Slagwurm,True,True,True,,NOT_TESTED
+phase,Ensoul Artifact,True,True,True,,NOT_TESTED
+phase,Ent-Draught Basin,True,True,True,,NOT_TESTED
+phase,Entomb,True,True,True,,NOT_TESTED
+phase,Ephemerate,True,True,True,,NOT_TESTED
+phase,Errand-Rider of Gondor,True,True,True,,NOT_TESTED
+phase,Escape Tunnel,True,True,True,,NOT_TESTED
+phase,Essence Warden,True,True,True,,NOT_TESTED
+phase,Etchings of the Chosen,True,True,True,,NOT_TESTED
+phase,Ethereal Armor,True,True,True,,NOT_TESTED
+phase,Etherium-Horn Sorcerer,True,True,True,,NOT_TESTED
+phase,Evolving Wilds,True,True,True,,NOT_TESTED
+phase,Excavating Anurid,True,True,True,,NOT_TESTED
+phase,Executioner's Hood,True,True,True,,NOT_TESTED
+phase,Exhume,True,True,True,,NOT_TESTED
+phase,Experiment One,True,True,True,,NOT_TESTED
+phase,Exquisite Blood,True,True,True,,NOT_TESTED
+phase,Eye of Duskmantle,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Eye of the Storm,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Faith's Reward,True,True,True,,NOT_TESTED
+phase,Faithless Looting,True,True,True,,NOT_TESTED
+phase,Fallaji Wayfarer,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Fallow Earth,True,True,True,,NOT_TESTED
+phase,False Cure,True,True,True,,NOT_TESTED
+phase,Fatal Push,True,True,True,,NOT_TESTED
+phase,Fear of Falling,True,True,True,,NOT_TESTED
+phase,Fear of Infinity,True,True,True,,NOT_TESTED
+phase,Fencing Ace,True,True,True,,NOT_TESTED
+phase,Festering Evil,True,True,True,,NOT_TESTED
+phase,Fiery Islet,True,True,True,,NOT_TESTED
+phase,Fiery Temper,True,True,True,,NOT_TESTED
+phase,Fire Covenant,True,True,True,,NOT_TESTED
+phase,Flailing Manticore,True,True,True,,NOT_TESTED
+phase,Flame Rift,True,True,True,,NOT_TESTED
+phase,Flaming Sword,True,True,True,,NOT_TESTED
+phase,Flashback,True,True,True,,NOT_TESTED
+phase,Flesh Burrower,True,True,True,,NOT_TESTED
+phase,Fleshgrafter,True,True,True,,NOT_TESTED
+phase,Fling,True,True,True,,NOT_TESTED
+phase,Flood of Recollection,True,True,True,,NOT_TESTED
+phase,Flooded Shoreline,True,True,True,,NOT_TESTED
+phase,Flooded Strand,True,True,True,,NOT_TESTED
+phase,Flora Colossus,True,True,True,,NOT_TESTED
+phase,Flycatcher Giraffid,True,True,True,,NOT_TESTED
+phase,Foe-liage,True,True,True,,NOT_TESTED
+phase,Fog,True,True,True,,NOT_TESTED
+phase,Food Fight,True,True,True,,NOT_TESTED
+phase,Force of Will,True,True,True,,NOT_TESTED
+phase,Forest,True,True,True,,NOT_TESTED
+phase,Foul Emissary,True,True,True,,NOT_TESTED
+phase,Fountain of Cho,True,True,True,,NOT_TESTED
+phase,Fracturing Gust,True,True,True,,NOT_TESTED
+phase,Freewind Equenaut,True,True,True,,NOT_TESTED
+phase,Friendly Teddy,True,True,True,,NOT_TESTED
+phase,Frilled Oculus,True,True,True,,NOT_TESTED
+phase,Frogmite,True,True,True,,NOT_TESTED
+phase,Frostpeak Yeti,True,True,True,,NOT_TESTED
+phase,Funeral Pyre,True,True,True,,NOT_TESTED
+phase,Gallant Strike,True,True,True,,NOT_TESTED
+phase,Gallows Warden,True,True,True,,NOT_TESTED
+phase,Galvanic Blast,True,True,True,,NOT_TESTED
+phase,Game Plan,True,True,True,,NOT_TESTED
+phase,Game Trail,True,True,True,,NOT_TESTED
+phase,Garruk's Uprising,True,True,True,,NOT_TESTED
+phase,Gather the Townsfolk,True,True,True,,NOT_TESTED
+phase,Gaze of Justice,True,True,True,,NOT_TESTED
+phase,Gemrazer,True,True,True,,NOT_TESTED
+phase,Gerrard's Hourglass Pendant,True,True,True,,NOT_TESTED
+phase,Ghitu War Cry,True,True,True,,NOT_TESTED
+phase,Ghostly Touch,True,True,True,,NOT_TESTED
+phase,Ghostway,True,True,True,,NOT_TESTED
+phase,Ghoul's Feast,True,True,True,,NOT_TESTED
+phase,Giant Growth,True,True,True,,NOT_TESTED
+phase,Giant Oyster,True,True,True,,NOT_TESTED
+phase,Giant Spider,True,True,True,,NOT_TESTED
+phase,Giant's Amulet,True,True,True,,NOT_TESTED
+phase,Gideon's Intervention,True,True,True,,NOT_TESTED
+phase,Gix's Caress,True,True,True,,NOT_TESTED
+phase,Glacial Fortress,True,True,True,,NOT_TESTED
+phase,Gladecover Scout,True,True,True,,NOT_TESTED
+phase,Glademuse,True,True,True,,NOT_TESTED
+phase,Glimpse of Freedom,True,True,True,,NOT_TESTED
+phase,Glistener Elf,True,True,True,,NOT_TESTED
+phase,Glorious Anthem,True,True,True,,NOT_TESTED
+phase,"Gluntch, the Bestower",True,True,True,,NOT_TESTED
+phase,Gnawing Crescendo,True,True,True,,NOT_TESTED
+phase,Goblin Artillery,True,True,True,,NOT_TESTED
+phase,Goblin Assailant,True,True,True,,NOT_TESTED
+phase,Goblin Barrage,True,True,True,,NOT_TESTED
+phase,Goblin Bomb,True,True,True,,NOT_TESTED
+phase,Goblin Chainwhirler,True,True,True,,NOT_TESTED
+phase,Goblin Clearcutter,True,True,True,,NOT_TESTED
+phase,Goblin Electromancer,True,True,True,,NOT_TESTED
+phase,Goblin Flotilla,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Goblin Gathering,True,True,True,,NOT_TESTED
+phase,Goblin Guide,True,True,True,,NOT_TESTED
+phase,Goblin Hero,True,True,True,,NOT_TESTED
+phase,Goblin Lyre,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Goblin Piker,True,True,True,,NOT_TESTED
+phase,Goblin Spelunkers,True,True,True,,NOT_TESTED
+phase,Goblin Trashmaster,True,True,True,,NOT_TESTED
+phase,Goblin War Drums,True,True,True,,NOT_TESTED
+phase,Godless Shrine,True,True,True,,NOT_TESTED
+phase,Golgari Thug,True,True,True,,NOT_TESTED
+phase,"Gorex, the Tombshell",True,True,True,,NOT_TESTED
+phase,Gran-Gran,True,True,True,,NOT_TESTED
+phase,Granger Guildmage,True,True,True,,NOT_TESTED
+phase,Grapeshot,True,True,True,,NOT_TESTED
+phase,Gravetiller Wurm,True,True,True,,NOT_TESTED
+phase,Gravitational Shift,True,True,True,,NOT_TESTED
+phase,Gray Merchant of Asphodel,True,True,True,,NOT_TESTED
+phase,"Greasefang, Okiba Boss",True,True,True,,NOT_TESTED
+phase,Great Furnace,True,True,True,,NOT_TESTED
+phase,Greater Werewolf,True,True,True,,NOT_TESTED
+phase,Green Sun's Twilight,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,"Greta, Sweettooth Scourge",True,True,True,,NOT_TESTED
+phase,Gridlock,True,True,True,,NOT_TESTED
+phase,Grip of Amnesia,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Griselbrand,True,True,True,,NOT_TESTED
+phase,Grixis Grimblade,True,True,True,,NOT_TESTED
+phase,Grizzly Bears,True,True,True,,NOT_TESTED
+phase,Gryff's Boon,True,True,True,,NOT_TESTED
+phase,Guidelight Optimizer,True,True,True,,NOT_TESTED
+phase,Guiltfeeder,True,True,True,,NOT_TESTED
+phase,Gurmag Angler,True,True,True,,NOT_TESTED
+phase,Guttersnipe,True,True,True,,NOT_TESTED
+phase,Guul Draz Vampire,True,True,True,,NOT_TESTED
+phase,Half-Elf Monk,True,True,True,,NOT_TESTED
+phase,Hallow,True,True,True,,NOT_TESTED
+phase,Hallowed Fountain,True,True,True,,NOT_TESTED
+phase,"Halsin, Emerald Archdruid",True,True,True,,NOT_TESTED
+phase,Hamato Ninpō,True,True,True,,NOT_TESTED
+phase,Hangarback Walker,True,True,True,,NOT_TESTED
+phase,"Harald, King of Skemfar",True,True,True,,NOT_TESTED
+phase,Hardened Scales,True,True,True,,NOT_TESTED
+phase,Harvest Pyre,True,True,True,,NOT_TESTED
+phase,Haunted Dead,True,True,True,,NOT_TESTED
+phase,Head of the Hunt,True,True,True,,NOT_TESTED
+phase,Heartlash Cinder,True,True,True,,NOT_TESTED
+phase,Heartwarming Redemption,True,True,True,,NOT_TESTED
+phase,Heat Shimmer,True,True,True,,NOT_TESTED
+phase,Hero's Downfall,True,True,True,,NOT_TESTED
+phase,Heroic Sacrifice,True,True,True,,NOT_TESTED
+phase,Hidden Herbalists,True,True,True,,NOT_TESTED
+phase,High-Rise Sawjack,True,True,True,,NOT_TESTED
+phase,"Higure, the Still Wind",True,True,True,,NOT_TESTED
+phase,Hill Giant,True,True,True,,NOT_TESTED
+phase,Hired Claw,True,True,True,,NOT_TESTED
+phase,"Hixus, Prison Warden",True,True,True,,NOT_TESTED
+phase,Honor of the Pure,True,True,True,,NOT_TESTED
+phase,Hot Pursuit,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Howling Gale,True,True,True,,NOT_TESTED
+phase,"Hua Tuo, Honored Physician",True,True,True,,NOT_TESTED
+phase,Hulking Cyclops,True,True,True,,NOT_TESTED
+phase,"Hulkling, Burgeoning Bruiser",True,True,True,,NOT_TESTED
+phase,Humbling Elder,True,True,True,,NOT_TESTED
+phase,Humility,True,True,True,,NOT_TESTED
+phase,Hunt the Hunter,True,True,True,,NOT_TESTED
+phase,Hunted Witness,True,True,True,,NOT_TESTED
+phase,Hurl into History,True,True,True,,NOT_TESTED
+phase,Hushbringer,True,True,True,,NOT_TESTED
+phase,Hyena Umbra,True,True,True,,NOT_TESTED
+phase,Hymn to Tourach,True,True,True,,NOT_TESTED
+phase,Icebreaker Kraken,True,True,True,,NOT_TESTED
+phase,Illegitimate Business,True,True,True,,NOT_TESTED
+phase,Illuminated Folio,True,True,True,,NOT_TESTED
+phase,Impetuous Devils,True,True,True,,NOT_TESTED
+phase,Impulsivity,True,True,True,,NOT_TESTED
+phase,Infiltrate,True,True,True,,NOT_TESTED
+phase,Infuriate,True,True,True,,NOT_TESTED
+phase,Inquisition of Kozilek,True,True,True,,NOT_TESTED
+phase,Inquisitive Puppet,True,True,True,,NOT_TESTED
+phase,Inspired Charge,True,True,True,,NOT_TESTED
+phase,Instill Infection,True,True,True,,NOT_TESTED
+phase,Intangible Virtue,True,True,True,,NOT_TESTED
+phase,Into Thin Air,True,True,True,,NOT_TESTED
+phase,Inundate,True,True,True,,NOT_TESTED
+phase,Invigorating Surge,True,True,True,,NOT_TESTED
+phase,Ionize,True,True,True,,NOT_TESTED
+phase,Iron Apprentice,True,True,True,,NOT_TESTED
+phase,"Isamaru, Hound of Konda",True,True,True,,NOT_TESTED
+phase,Island,True,True,True,,NOT_TESTED
+phase,Isleback Spawn,True,True,True,,NOT_TESTED
+phase,Isolated Chapel,True,True,True,,NOT_TESTED
+phase,Ivory Mask,True,True,True,,NOT_TESTED
+phase,Jace Beleren,True,True,True,,NOT_TESTED
+phase,"Jareth, Leonine Titan",True,True,True,,NOT_TESTED
+phase,"Jiang Yanggu, Wildcrafter",True,True,True,,NOT_TESTED
+phase,"Jiwari, the Earth Aflame",True,True,True,,NOT_TESTED
+phase,Junk Golem,True,True,True,,NOT_TESTED
+phase,Junk Jet,True,True,True,,NOT_TESTED
+phase,Justice,True,True,True,,NOT_TESTED
+phase,Justiciar's Portal,True,True,True,,NOT_TESTED
+phase,Kadena's Silencer,True,True,True,,NOT_TESTED
+phase,"Kalitas, Bloodchief of Ghet",True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Kargan Intimidator,True,True,True,,NOT_TESTED
+phase,Karok Wrangler,True,True,True,,NOT_TESTED
+phase,Kazandu Refuge,True,True,True,,NOT_TESTED
+phase,Keldon Raider,True,True,True,,NOT_TESTED
+phase,Khenra Charioteer,True,True,True,,NOT_TESTED
+phase,Kindred Discovery,True,True,True,,NOT_TESTED
+phase,Kiora of Fire and Ashes,True,True,True,,NOT_TESTED
+phase,Kitchen Finks,True,True,True,,NOT_TESTED
+phase,Kithkin Shielddare,True,True,True,,NOT_TESTED
+phase,Knacksaw Clique,True,True,True,,NOT_TESTED
+phase,"Koloth, Tribble Hunter",True,True,True,,NOT_TESTED
+phase,"Kopala, Warden of Waves",True,True,True,,NOT_TESTED
+phase,Kor Spiritdancer,True,True,True,,NOT_TESTED
+phase,"Kotis, Sibsig Champion",True,True,True,,NOT_TESTED
+phase,Krark-Clan Engineers,True,True,True,,NOT_TESTED
+phase,Krosan Beast,True,True,True,,NOT_TESTED
+phase,Krosan Grip,True,True,True,,NOT_TESTED
+phase,"Kykar, Zephyr Awakener",True,True,True,,NOT_TESTED
+phase,Laboratory Maniac,True,True,True,,NOT_TESTED
+phase,Labyrinth Adversary,True,True,True,,NOT_TESTED
+phase,Lantern of Insight,True,True,True,,NOT_TESTED
+phase,Lantern of Revealing,True,True,True,,NOT_TESTED
+phase,Lashwrithe,True,True,True,,NOT_TESTED
+phase,Lattice Library,True,True,True,,NOT_TESTED
+phase,Lava Spike,True,True,True,,NOT_TESTED
+phase,Lay Waste,True,True,True,,NOT_TESTED
+phase,Leafcrown Dryad,True,True,True,,NOT_TESTED
+phase,Leatherback Baloth,True,True,True,,NOT_TESTED
+phase,Leopard-Spotted Jiao,True,True,True,,NOT_TESTED
+phase,Levitation,True,True,True,,NOT_TESTED
+phase,Leyline of Punishment,True,True,True,,NOT_TESTED
+phase,Lich's Caress,True,True,True,,NOT_TESTED
+phase,Lich's Relic,True,True,True,,NOT_TESTED
+phase,Life from the Loam,True,True,True,,NOT_TESTED
+phase,Lightning Bolt,True,True,True,,NOT_TESTED
+phase,Lightning Helix,True,True,True,,NOT_TESTED
+phase,Lightning Strike,True,True,True,,NOT_TESTED
+phase,Liliana of the Veil,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Lingering Souls,True,True,True,,NOT_TESTED
+phase,Living Death,True,True,True,,NOT_TESTED
+phase,Llanowar Elves,True,True,True,,NOT_TESTED
+phase,Loafing Giant,True,True,True,,NOT_TESTED
+phase,Locked in the Cemetery,True,True,True,,NOT_TESTED
+phase,Lotus Petal,True,True,True,,NOT_TESTED
+phase,Lotus Vale,True,True,True,,NOT_TESTED
+phase,Lumengrid Drake,True,True,True,,NOT_TESTED
+phase,Luminarch Aspirant,True,True,True,,NOT_TESTED
+phase,Lydia Frye,True,True,True,,NOT_TESTED
+phase,"Ma Chao, Western Warrior",True,True,True,,NOT_TESTED
+phase,Macabre Reconstruction,True,True,True,,NOT_TESTED
+phase,Magma Sliver,True,True,True,,NOT_TESTED
+phase,Makeshift Mauler,True,True,True,,NOT_TESTED
+phase,Mana Leak,True,True,True,,NOT_TESTED
+phase,Maraleaf Pixie,True,True,True,,NOT_TESTED
+phase,Marang River Prowler,True,True,True,,NOT_TESTED
+phase,Marauding Raptor,True,True,True,,NOT_TESTED
+phase,March of the Machines,True,True,True,,NOT_TESTED
+phase,March of the Multitudes,True,True,True,,NOT_TESTED
+phase,Marketback Walker,True,True,True,,NOT_TESTED
+phase,Maro,True,True,True,,NOT_TESTED
+phase,Marsh Flitter,True,True,True,,NOT_TESTED
+phase,Marsh Gas,True,True,True,,NOT_TESTED
+phase,Maskwood Nexus,True,True,True,,NOT_TESTED
+phase,Massive Raid,True,True,True,,NOT_TESTED
+phase,Master Apothecary,True,True,True,,NOT_TESTED
+phase,Master of the Feast,True,True,True,,NOT_TESTED
+phase,Matopi Golem,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Meltstrider Eulogist,True,True,True,,NOT_TESTED
+phase,Memnite,True,True,True,,NOT_TESTED
+phase,Memory Deluge,True,True,True,,NOT_TESTED
+phase,Memory Vessel,True,True,True,,NOT_TESTED
+phase,Mercurial Pretender,True,True,True,,NOT_TESTED
+phase,Meren of Clan Nel Toth,True,True,True,,NOT_TESTED
+phase,Merrow Harbinger,True,True,True,,NOT_TESTED
+phase,Messenger Falcons,True,True,True,,NOT_TESTED
+phase,Metamorphosis Fanatic,True,True,True,,NOT_TESTED
+phase,Metathran Aerostat,True,True,True,,NOT_TESTED
+phase,Meteor Storm,True,True,True,,NOT_TESTED
+phase,Midnight Entourage,True,True,True,,NOT_TESTED
+phase,Mind Extraction,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Mind Spiral,True,True,True,,NOT_TESTED
+phase,Mindblade Render,True,True,True,,NOT_TESTED
+phase,Mindclaw Shaman,True,True,True,,NOT_TESTED
+phase,Mindful Biomancer,True,True,True,,NOT_TESTED
+phase,Mindlink Mech,True,True,True,,NOT_TESTED
+phase,Minion Reflector,True,True,True,,NOT_TESTED
+phase,Minotaur Abomination,True,True,True,,NOT_TESTED
+phase,"Miren, the Moaning Well",True,True,True,,NOT_TESTED
+phase,Mirran Crusader,True,True,True,,NOT_TESTED
+phase,Mirror Universe Intrusion,True,True,True,,NOT_TESTED
+phase,Mirrorweave,True,True,True,,NOT_TESTED
+phase,Mishra's Factory,True,True,True,,NOT_TESTED
+phase,Mistform Wall,True,True,True,,NOT_TESTED
+phase,Mizzium Skin,True,True,True,,NOT_TESTED
+phase,Mobile Fort,True,True,True,,NOT_TESTED
+phase,Mocking Sprite,True,True,True,,NOT_TESTED
+phase,Monastery Swiftspear,True,True,True,,NOT_TESTED
+phase,Moonring Mirror,True,True,True,,NOT_TESTED
+phase,Moss Diamond,True,True,True,,NOT_TESTED
+phase,Mountain,True,True,True,,NOT_TESTED
+phase,Mountain Goat,True,True,True,,NOT_TESTED
+phase,Mourning Thrull,True,True,True,,NOT_TESTED
+phase,Mox Opal,True,True,True,,NOT_TESTED
+phase,Muck Drubb,True,True,True,,NOT_TESTED
+phase,Munitions Enthusiast,True,True,True,,NOT_TESTED
+phase,Murk Dwellers,True,True,True,,NOT_TESTED
+phase,Muse Drake,True,True,True,,NOT_TESTED
+phase,Mutilate,True,True,True,,NOT_TESTED
+phase,Mycosynth Lattice,True,True,True,,NOT_TESTED
+phase,Myr Enforcer,True,True,True,,NOT_TESTED
+phase,Nantuko Elder,True,True,True,,NOT_TESTED
+phase,Narcomoeba,True,True,True,,NOT_TESTED
+phase,Narset's Reversal,True,True,True,,NOT_TESTED
+phase,Nature's Rhythm,True,True,True,,NOT_TESTED
+phase,Nef-Crop Entangler,True,True,True,,NOT_TESTED
+phase,"Nefarox, Overlord of Grixis",True,True,True,,NOT_TESTED
+phase,Negate,True,True,True,,NOT_TESTED
+phase,Nethergoyf,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Nettlecyst,True,True,True,,NOT_TESTED
+phase,Neurok Transmuter,True,True,True,,NOT_TESTED
+phase,New Blood,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Nim Lasher,True,True,True,,NOT_TESTED
+phase,Nimble Mongoose,True,True,True,,NOT_TESTED
+phase,Nimble Thopterist,True,True,True,,NOT_TESTED
+phase,"Nissa, Worldsoul Speaker",True,True,True,,NOT_TESTED
+phase,Nomadic Elf,True,True,True,,NOT_TESTED
+phase,"Nori, Teller of Tales",True,True,True,,NOT_TESTED
+phase,Notion Thief,True,True,True,,NOT_TESTED
+phase,Nourish,True,True,True,,NOT_TESTED
+phase,Numai Outcast,True,True,True,,NOT_TESTED
+phase,Nutrient Block,True,True,True,,NOT_TESTED
+phase,Oakenform,True,True,True,,NOT_TESTED
+phase,Obelisk of Naya,True,True,True,,NOT_TESTED
+phase,Oblivion Ring,True,True,True,,NOT_TESTED
+phase,Odunos River Trawler,True,True,True,,NOT_TESTED
+phase,Ogre Arsonist,True,True,True,,NOT_TESTED
+phase,Ogre Battlecaster,True,True,True,,NOT_TESTED
+phase,Old-Growth Troll,True,True,True,,NOT_TESTED
+phase,"Omo, Queen of Vesuva",True,True,True,,NOT_TESTED
+phase,Ondu Rising,True,True,True,,NOT_TESTED
+phase,One with the Kami,True,True,True,,NOT_TESTED
+phase,Opalescence,True,True,True,,NOT_TESTED
+phase,Opt,True,True,True,,NOT_TESTED
+phase,Optimistic Scavenger,True,True,True,,NOT_TESTED
+phase,Oracle of Bones,True,True,True,,NOT_TESTED
+phase,Oracle's Restoration,True,True,True,,NOT_TESTED
+phase,Oran-Rief Recluse,True,True,True,,NOT_TESTED
+phase,Order of the Golden Cricket,True,True,True,,NOT_TESTED
+phase,Oreskos Swiftclaw,True,True,True,,NOT_TESTED
+phase,Ornithopter,True,True,True,,NOT_TESTED
+phase,Orochi Leafcaller,True,True,True,,NOT_TESTED
+phase,Otherworldly Journey,True,True,True,,NOT_TESTED
+phase,Outbreak,True,True,True,,NOT_TESTED
+phase,Overgrown Tomb,True,True,True,,NOT_TESTED
+phase,Overload,True,True,True,,NOT_TESTED
+phase,Ovinize,True,True,True,,NOT_TESTED
+phase,"Ozox, the Clattering King",True,True,True,,NOT_TESTED
+phase,Pacifism,True,True,True,,NOT_TESTED
+phase,Pale Wayfarer,True,True,True,,NOT_TESTED
+phase,Panacea,True,True,True,,NOT_TESTED
+phase,Panharmonicon,True,True,True,,NOT_TESTED
+phase,Parallel Lives,True,True,True,,NOT_TESTED
+phase,Pariah,True,True,True,,NOT_TESTED
+phase,Parker Luck,True,True,True,,NOT_TESTED
+phase,Party Thrasher,True,True,True,,NOT_TESTED
+phase,Patchwork Gnomes,True,True,True,,NOT_TESTED
+phase,Peace and Quiet,True,True,True,,NOT_TESTED
+phase,Peek,True,True,True,,NOT_TESTED
+phase,Pegasus Refuge,True,True,True,,NOT_TESTED
+phase,Pelt Collector,True,True,True,,NOT_TESTED
+phase,Peppersmoke,True,True,True,,NOT_TESTED
+phase,Perimeter Captain,True,True,True,,NOT_TESTED
+phase,Pest Rescuer,True,True,True,,NOT_TESTED
+phase,Pestermite,True,True,True,,NOT_TESTED
+phase,Pestilent Spirit,True,True,True,,NOT_TESTED
+phase,Pharika's Cure,True,True,True,,NOT_TESTED
+phase,Pharika's Mender,True,True,True,,NOT_TESTED
+phase,"Phenax, God of Deception",True,True,True,,NOT_TESTED
+phase,Pheres-Band Brawler,True,True,True,,NOT_TESTED
+phase,Phyrexian Grimoire,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Pileated Provisioner,True,True,True,,NOT_TESTED
+phase,Pir's Whim,True,True,True,,NOT_TESTED
+phase,Plague Stinger,True,True,True,,NOT_TESTED
+phase,Plains,True,True,True,,NOT_TESTED
+phase,Planebound Accomplice,True,True,True,,NOT_TESTED
+phase,Platinum Angel,True,True,True,,NOT_TESTED
+phase,Platinum Emperion,True,True,True,,NOT_TESTED
+phase,Plumecreed Escort,True,True,True,,NOT_TESTED
+phase,Plummet,True,True,True,,NOT_TESTED
+phase,Plunge into Darkness,True,True,True,,NOT_TESTED
+phase,Polymorph,True,True,True,,NOT_TESTED
+phase,Polyraptor,True,True,True,,NOT_TESTED
+phase,Pompous Gadabout,True,True,True,,NOT_TESTED
+phase,Ponder,True,True,True,,NOT_TESTED
+phase,Pongify,True,True,True,,NOT_TESTED
+phase,Prismatic Circle,True,True,True,,NOT_TESTED
+phase,Prismatic Vista,True,True,True,,NOT_TESTED
+phase,Prized Amalgam,True,True,True,,NOT_TESTED
+phase,Prodigal Sorcerer,True,True,True,,NOT_TESTED
+phase,Pteramander,True,True,True,,NOT_TESTED
+phase,Pulsemage Advocate,True,True,True,,NOT_TESTED
+phase,Puppet Conjurer,True,True,True,,NOT_TESTED
+phase,Puppeteer Clique,True,True,True,,NOT_TESTED
+phase,Puresight Merrow,True,True,True,,NOT_TESTED
+phase,Putrid Goblin,True,True,True,,NOT_TESTED
+phase,Putrid Imp,True,True,True,,NOT_TESTED
+phase,Pyretic Charge,True,True,True,,NOT_TESTED
+phase,Queen Brahne,True,True,True,,NOT_TESTED
+phase,Quilled Greatwurm,True,True,True,,NOT_TESTED
+phase,Ragefire Hellkite,True,True,True,,NOT_TESTED
+phase,Raging Goblin,True,True,True,,NOT_TESTED
+phase,Rain of Embers,True,True,True,,NOT_TESTED
+phase,Rain of Gore,True,True,True,,NOT_TESTED
+phase,Rain of Rust,True,True,True,,NOT_TESTED
+phase,Raise the Alarm,True,True,True,,NOT_TESTED
+phase,"Rakdos, the Showstopper",True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Ramosian Commander,True,True,True,,NOT_TESTED
+phase,Rancor,True,True,True,,NOT_TESTED
+phase,Ranger en-Vec,True,True,True,,NOT_TESTED
+phase,"Rashmi, Eternities Crafter",True,True,True,,NOT_TESTED
+phase,Raucous Theater,True,True,True,,NOT_TESTED
+phase,Raven's Crime,True,True,True,,NOT_TESTED
+phase,Ravenous Chupacabra,True,True,True,,NOT_TESTED
+phase,Ravenous Gigantotherium,True,True,True,,NOT_TESTED
+phase,Raving Oni-Slave,True,True,True,,NOT_TESTED
+phase,Ravnica at War,True,True,True,,NOT_TESTED
+phase,Raze,True,True,True,,NOT_TESTED
+phase,Reanimate,True,True,True,,NOT_TESTED
+phase,Reasonable Doubt,True,True,True,,NOT_TESTED
+phase,Reassembling Skeleton,True,True,True,,NOT_TESTED
+phase,Recantation,True,True,True,,NOT_TESTED
+phase,Reckless Cohort,True,True,True,,NOT_TESTED
+phase,Reclamation Sage,True,True,True,,NOT_TESTED
+phase,Recuperate,True,True,True,,NOT_TESTED
+phase,Refocus,True,True,True,,NOT_TESTED
+phase,Refurbished Familiar,True,True,True,,NOT_TESTED
+phase,Remand,True,True,True,,NOT_TESTED
+phase,Remembrance,True,True,True,,NOT_TESTED
+phase,Rend Flesh,True,True,True,,NOT_TESTED
+phase,Rending Volley,True,True,True,,NOT_TESTED
+phase,Renegade Doppelganger,True,True,True,,NOT_TESTED
+phase,Repulsor Rays,True,True,True,,NOT_TESTED
+phase,Research the Deep,True,True,True,,NOT_TESTED
+phase,Rest in Peace,True,True,True,,NOT_TESTED
+phase,Revitalize,True,True,True,,NOT_TESTED
+phase,Rewards of Diversity,True,True,True,,NOT_TESTED
+phase,Rhonas's Last Stand,True,True,True,,NOT_TESTED
+phase,Rhovanion Rampager,True,True,True,,NOT_TESTED
+phase,Rhox Faithmender,True,True,True,,NOT_TESTED
+phase,Rhox Maulers,True,True,True,,NOT_TESTED
+phase,Rift Bolt,True,True,True,,NOT_TESTED
+phase,Rime Dryad,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,River Herald Scout,True,True,True,,NOT_TESTED
+phase,Road of Return,True,True,True,,NOT_TESTED
+phase,Roadside Blowout,True,True,True,,NOT_TESTED
+phase,Rock Soldiers,True,True,True,,NOT_TESTED
+phase,Rootborn Defenses,True,True,True,,NOT_TESTED
+phase,Rover Blades,True,True,True,,NOT_TESTED
+phase,Royal Warden,True,True,True,,NOT_TESTED
+phase,Rune of Protection: Blue,True,True,True,,NOT_TESTED
+phase,Ruthless Knave,True,True,True,,NOT_TESTED
+phase,Ruthless Sniper,True,True,True,,NOT_TESTED
+phase,Sacrifice,True,True,True,,NOT_TESTED
+phase,Safewright Quest,True,True,True,,NOT_TESTED
+phase,Sage of the Inward Eye,True,True,True,,NOT_TESTED
+phase,Sagu Pummeler,True,True,True,,NOT_TESTED
+phase,Saheeli's Artistry,True,True,True,,NOT_TESTED
+phase,Saltcrusted Steppe,True,True,True,,NOT_TESTED
+phase,Salvage Scuttler,True,True,True,,NOT_TESTED
+phase,Sangrite Backlash,True,True,True,,NOT_TESTED
+phase,Sanguine Bond,True,True,True,,NOT_TESTED
+phase,Sanguine Indulgence,True,True,True,,NOT_TESTED
+phase,"Saryth, the Viper's Fang",True,True,True,,NOT_TESTED
+phase,Saurian Explorer,True,True,True,,NOT_TESTED
+phase,"Sauron, the Lidless Eye",True,True,True,,NOT_TESTED
+phase,Savage Firecat,True,True,True,,NOT_TESTED
+phase,Savai Triome,True,True,True,,NOT_TESTED
+phase,Savannah Lions,True,True,True,,NOT_TESTED
+phase,Scalding Tarn,True,True,True,,NOT_TESTED
+phase,Scale Up,True,True,True,,NOT_TESTED
+phase,Scaled Wurm,True,True,True,,NOT_TESTED
+phase,Scapegoat,True,True,True,,NOT_TESTED
+phase,Scar,True,True,True,,NOT_TESTED
+phase,Scorching Missile,True,True,True,,NOT_TESTED
+phase,Screaming Seahawk,True,True,True,,NOT_TESTED
+phase,Scribe of the Mindful,True,True,True,,NOT_TESTED
+phase,Scute Swarm,True,True,True,,NOT_TESTED
+phase,Search for Survivors,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Search the Premises,True,True,True,,NOT_TESTED
+phase,Searing Blaze,True,True,True,,NOT_TESTED
+phase,Seasoned Pyromancer,True,True,True,,NOT_TESTED
+phase,Seat of the Synod,True,True,True,,NOT_TESTED
+phase,Secure the Wastes,True,True,True,,NOT_TESTED
+phase,Sedge Sliver,True,True,True,,NOT_TESTED
+phase,Seedship Agrarian,True,True,True,,NOT_TESTED
+phase,"Seizan, Perverter of Truth",True,True,True,,NOT_TESTED
+phase,Selesnya Charm,True,True,True,,NOT_TESTED
+phase,Selesnya Sagittars,True,True,True,,NOT_TESTED
+phase,Selesnya Sanctuary,True,True,True,,NOT_TESTED
+phase,Sensory Deprivation,True,True,True,,NOT_TESTED
+phase,Serra Angel,True,True,True,,NOT_TESTED
+phase,Serum Visions,True,True,True,,NOT_TESTED
+phase,Shadowcloak Vampire,True,True,True,,NOT_TESTED
+phase,Shatter,True,True,True,,NOT_TESTED
+phase,"Shizo, Death's Storehouse",True,True,True,,NOT_TESTED
+phase,Shock,True,True,True,,NOT_TESTED
+phase,Shoreline Salvager,True,True,True,,NOT_TESTED
+phase,Shower of Coals,True,True,True,,NOT_TESTED
+phase,Showstopper,True,True,True,,NOT_TESTED
+phase,Shrewd Hatchling,True,True,True,,NOT_TESTED
+phase,Shrieking Affliction,True,True,True,,NOT_TESTED
+phase,Shrieking Mogg,True,True,True,,NOT_TESTED
+phase,Sick and Tired,True,True,True,,NOT_TESTED
+phase,Sickle Ripper,True,True,True,,NOT_TESTED
+phase,Sideswipe,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Signal Pest,True,True,True,,NOT_TESTED
+phase,Silent Assassin,True,True,True,,NOT_TESTED
+phase,Silver Knight,True,True,True,,NOT_TESTED
+phase,Silvercoat Lion,True,True,True,,NOT_TESTED
+phase,Simic Growth Chamber,True,True,True,,NOT_TESTED
+phase,Skeleton Shard,True,True,True,,NOT_TESTED
+phase,Skred,True,True,True,,NOT_TESTED
+phase,Skullclamp,True,True,True,,NOT_TESTED
+phase,Skullcrack,True,True,True,,NOT_TESTED
+phase,Slip Out the Back,True,True,True,,NOT_TESTED
+phase,Slippery Bogle,True,True,True,,NOT_TESTED
+phase,Smallpox,True,True,True,,NOT_TESTED
+phase,Smolder Initiate,True,True,True,,NOT_TESTED
+phase,Snapcaster Mage,True,True,True,,NOT_TESTED
+phase,Snow Day,True,True,True,,NOT_TESTED
+phase,Snow Villiers,True,True,True,,NOT_TESTED
+phase,Sodden Verdure,True,True,True,,NOT_TESTED
+phase,Sol Ring,True,True,True,,NOT_TESTED
+phase,Solemn Simulacrum,True,True,True,,NOT_TESTED
+phase,Solemnity,True,True,True,,NOT_TESTED
+phase,Soratami Mirror-Mage,True,True,True,,NOT_TESTED
+phase,Soul Burn,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Soul Warden,True,True,True,,NOT_TESTED
+phase,Soul of the Rapids,True,True,True,,NOT_TESTED
+phase,Soul's Attendant,True,True,True,,NOT_TESTED
+phase,Soul-Scar Mage,True,True,True,,NOT_TESTED
+phase,Soulsworn Jury,True,True,True,,NOT_TESTED
+phase,Soultether Golem,True,True,True,,NOT_TESTED
+phase,South Wind Avatar,True,True,True,,NOT_TESTED
+phase,Spara's Adjudicators,True,True,True,,NOT_TESTED
+phase,Sparring Dummy,True,True,True,,NOT_TESTED
+phase,Spearbreaker Behemoth,True,True,True,,NOT_TESTED
+phase,Spell Contortion,True,True,True,,NOT_TESTED
+phase,Spell Pierce,True,True,True,,NOT_TESTED
+phase,Sphinx's Insight,True,True,True,,NOT_TESTED
+phase,Spider Umbra,True,True,True,,NOT_TESTED
+phase,"Spider-Ham, Peter Porker",True,True,True,,NOT_TESTED
+phase,Spider-Punk,True,True,True,,NOT_TESTED
+phase,"Spider-Woman, Secret Agent",True,True,True,,NOT_TESTED
+phase,Spidery Grasp,True,True,True,,NOT_TESTED
+phase,Spine of Ish Sah,True,True,True,,NOT_TESTED
+phase,Spire of Industry,True,True,True,,NOT_TESTED
+phase,Spitfire Handler,True,True,True,,NOT_TESTED
+phase,Splinter Twin,True,True,True,,NOT_TESTED
+phase,Springleaf Drum,True,True,True,,NOT_TESTED
+phase,Spry and Mighty,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Spurnmage Advocate,True,True,True,,NOT_TESTED
+phase,Squadron Hawk,True,True,True,,NOT_TESTED
+phase,Square Up,True,True,True,,NOT_TESTED
+phase,Squee's Embrace,True,True,True,,NOT_TESTED
+phase,Stand Up for Yourself,True,True,True,,NOT_TESTED
+phase,Starnheim Courser,True,True,True,,NOT_TESTED
+phase,Starry-Eyed Skyrider,True,True,True,,NOT_TESTED
+phase,Static Orb,True,True,True,,NOT_TESTED
+phase,Statute of Denial,True,True,True,,NOT_TESTED
+phase,Steadfast Cathar,True,True,True,,NOT_TESTED
+phase,Steam Vents,True,True,True,,NOT_TESTED
+phase,Steel Leaf Champion,True,True,True,,NOT_TESTED
+phase,Stenchskipper,True,True,True,,NOT_TESTED
+phase,Stern Marshal,True,True,True,,NOT_TESTED
+phase,Stifle,True,True,True,,NOT_TESTED
+phase,Stingcaster Mage,True,True,True,,NOT_TESTED
+phase,Stinkweed Imp,True,True,True,,NOT_TESTED
+phase,Stomping Ground,True,True,True,,NOT_TESTED
+phase,Stone Kavu,True,True,True,,NOT_TESTED
+phase,Storage Matrix,True,True,True,,NOT_TESTED
+phase,Storm Crow,True,True,True,,NOT_TESTED
+phase,Strategic Betrayal,True,True,True,,NOT_TESTED
+phase,Strategic Planning,True,True,True,,NOT_TESTED
+phase,Street Wraith,True,True,True,,NOT_TESTED
+phase,Strength of Lunacy,True,True,True,,NOT_TESTED
+phase,Strength of Night,True,True,True,,NOT_TESTED
+phase,Strength of Unity,True,True,True,,NOT_TESTED
+phase,Strength of Will,True,True,True,,NOT_TESTED
+phase,Stromgald Crusader,True,True,True,,NOT_TESTED
+phase,Strongarm Tactics,True,True,True,,NOT_TESTED
+phase,Subversion,True,True,True,,NOT_TESTED
+phase,Sulam Djinn,True,True,True,,NOT_TESTED
+phase,Sulfur Falls,True,True,True,,NOT_TESTED
+phase,Sultai Ascendancy,True,True,True,,NOT_TESTED
+phase,Sultai Emissary,True,True,True,,NOT_TESTED
+phase,Summit Apes,True,True,True,,NOT_TESTED
+phase,Summon the School,True,True,True,,NOT_TESTED
+phase,Summoning Station,True,True,True,,NOT_TESTED
+phase,Sunbeam Spellbomb,True,True,True,,NOT_TESTED
+phase,Sunflare Shaman,True,True,True,,NOT_TESTED
+phase,Sunpetal Grove,True,True,True,,NOT_TESTED
+phase,Supplant Form,True,True,True,,NOT_TESTED
+phase,Supreme Verdict,True,True,True,,NOT_TESTED
+phase,Surging Aether,True,True,True,,NOT_TESTED
+phase,Surging Might,True,True,True,,NOT_TESTED
+phase,Surly Badgersaur,True,True,True,,NOT_TESTED
+phase,Swamp,True,True,True,,NOT_TESTED
+phase,Sword of Light and Shadow,True,True,True,,NOT_TESTED
+phase,Swords to Plowshares,True,True,True,,NOT_TESTED
+phase,Sworn Defender,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Syndicate Heavy,True,True,True,,NOT_TESTED
+phase,Tainted Isle,True,True,True,,NOT_TESTED
+phase,Talisman of Progress,True,True,True,,NOT_TESTED
+phase,"Tamiyo, Compleated Sage",True,True,True,,NOT_TESTED
+phase,Tangle Kelp,True,True,True,Phase reports missing or unimplemented parts,NOT_TESTED
+phase,Tanglewalker,True,True,True,,NOT_TESTED
+phase,Tar Pit Warrior,True,True,True,,NOT_TESTED
+phase,Tarmogoyf,True,True,True,,NOT_TESTED
+phase,Taster of Wares,True,True,True,,NOT_TESTED
+phase,"Tatyova, Benthic Druid",True,True,True,,NOT_TESTED
+phase,Teferi's Ageless Insight,True,True,True,,NOT_TESTED
+phase,"Teferi, Hero of Dominaria",True,True,True,,NOT_TESTED
+phase,Telepathy,True,True,True,,NOT_TESTED
+phase,Temple Garden,True,True,True,,NOT_TESTED
+phase,Tempt with Immortality,True,True,True,,NOT_TESTED
+phase,Territorial Bruntar,True,True,True,,NOT_TESTED
+phase,Test of Faith,True,True,True,,NOT_TESTED
+phase,Teysa Karlov,True,True,True,,NOT_TESTED
+phase,"Thalia, Guardian of Thraben",True,True,True,,NOT_TESTED
+phase,The Destruction of Praxis,True,True,True,,NOT_TESTED
+phase,The Duras Sisters,True,True,True,,NOT_TESTED
+phase,The Foretold Soldier,True,True,True,,NOT_TESTED
+phase,The Mycosynth Gardens,True,True,True,,NOT_TESTED
+phase,The Ozolith,True,True,True,,NOT_TESTED
+phase,The Rack,True,True,True,,NOT_TESTED
+phase,The Wandering Emperor,True,True,True,,NOT_TESTED
+phase,Theorist's Proxy,True,True,True,,NOT_TESTED
+phase,Theorix Annex,True,True,True,,NOT_TESTED
+phase,Think Twice,True,True,True,,NOT_TESTED
+phase,Thirst for Identity,True,True,True,,NOT_TESTED
+phase,Thopter Assembly,True,True,True,,NOT_TESTED
+phase,Thought Courier,True,True,True,,NOT_TESTED
+phase,Thoughtcast,True,True,True,,NOT_TESTED
+phase,Thoughtcutter Agent,True,True,True,,NOT_TESTED
+phase,Thoughtseize,True,True,True,,NOT_TESTED
+phase,Thragtusk,True,True,True,,NOT_TESTED
+phase,Thran Vigil,True,True,True,,NOT_TESTED
+phase,Thraxodemon,True,True,True,,NOT_TESTED
+phase,Throttle,True,True,True,,NOT_TESTED
+phase,Thrumming Hivepool,True,True,True,,NOT_TESTED
+phase,Thunderclap,True,True,True,,NOT_TESTED
+phase,Thunderherd Migration,True,True,True,,NOT_TESTED
+phase,Timber Gorge,True,True,True,,NOT_TESTED
+phase,"Tinybones, Trinket Thief",True,True,True,,NOT_TESTED
+phase,"Toluz, Clever Conductor",True,True,True,,NOT_TESTED
+phase,Topography Tracker,True,True,True,,NOT_TESTED
+phase,Torpor Orb,True,True,True,,NOT_TESTED
+phase,Torrent Elemental,True,True,True,,NOT_TESTED
+phase,Torrent of Fire,True,True,True,,NOT_TESTED
+phase,Tourach's Gate,True,True,True,,NOT_TESTED
+phase,Traitor's Roar,True,True,True,,NOT_TESTED
+phase,Trapjaw Tyrant,True,True,True,,NOT_TESTED
+phase,Tundra Wolves,True,True,True,,NOT_TESTED
+phase,Turn to Frog,True,True,True,,NOT_TESTED
+phase,Twincast,True,True,True,,NOT_TESTED
+phase,Twisted Image,True,True,True,,NOT_TESTED
+phase,Tyranid Harridan,True,True,True,,NOT_TESTED
+phase,Uldaros Theorix,True,True,True,,NOT_TESTED
+phase,"Una Chin-Riley, Number One",True,True,True,,NOT_TESTED
+phase,Underworld Dreams,True,True,True,,NOT_TESTED
+phase,Unexpected Results,True,True,True,,NOT_TESTED
+phase,Unfortunate Accident,True,True,True,,NOT_TESTED
+phase,Unliving Psychopath,True,True,True,,NOT_TESTED
+phase,Unmask,True,True,True,,NOT_TESTED
+phase,Unnerving Assault,True,True,True,,NOT_TESTED
+phase,Unscrupulous Contractor,True,True,True,,NOT_TESTED
+phase,Unstable Shapeshifter,True,True,True,,NOT_TESTED
+phase,Unsummon,True,True,True,,NOT_TESTED
+phase,Unwilling Recruit,True,True,True,,NOT_TESTED
+phase,Unyielding Krumar,True,True,True,,NOT_TESTED
+phase,Urborg Panther,True,True,True,,NOT_TESTED
+phase,Urborg Volcano,True,True,True,,NOT_TESTED
+phase,"Urborg, Tomb of Yawgmoth",True,True,True,,NOT_TESTED
+phase,Utopia Sprawl,True,True,True,,NOT_TESTED
+phase,"Uurg, Spawn of Turg",True,True,True,,NOT_TESTED
+phase,Valeron Outlander,True,True,True,,NOT_TESTED
+phase,Vampire Nighthawk,True,True,True,,NOT_TESTED
+phase,Vapor Snag,True,True,True,,NOT_TESTED
+phase,Vault Guardsman,True,True,True,,NOT_TESTED
+phase,Vedalken Heretic,True,True,True,,NOT_TESTED
+phase,Veil of Summer,True,True,True,,NOT_TESTED
+phase,Venerated Loxodon,True,True,True,,NOT_TESTED
+phase,Venom Connoisseur,True,True,True,,NOT_TESTED
+phase,Venser's Diffusion,True,True,True,,NOT_TESTED
+phase,Vernadi Shieldmate,True,True,True,,NOT_TESTED
+phase,Viashino Lashclaw,True,True,True,,NOT_TESTED
+phase,Vigor,True,True,True,,NOT_TESTED
+phase,Village Rites,True,True,True,,NOT_TESTED
+phase,Viridian Lorebearers,True,True,True,,NOT_TESTED
+phase,Viscera Seer,True,True,True,,NOT_TESTED
+phase,Viseling,True,True,True,,NOT_TESTED
+phase,Vivi Ornitier,True,True,True,,NOT_TESTED
+phase,Vivisection Evangelist,True,True,True,,NOT_TESTED
+phase,Vizier of Deferment,True,True,True,,NOT_TESTED
+phase,Voice of the Blessed,True,True,True,,NOT_TESTED
+phase,Void Grafter,True,True,True,,NOT_TESTED
+phase,Void Snare,True,True,True,,NOT_TESTED
+phase,Volcanic Hammer,True,True,True,,NOT_TESTED
+phase,"Vorinclex, Monstrous Raider",True,True,True,,NOT_TESTED
+phase,Vraska's Scorn,True,True,True,,NOT_TESTED
+phase,"Vulture, Scheming Scavenger",True,True,True,,NOT_TESTED
+phase,Wail of the Forgotten,True,True,True,,NOT_TESTED
+phase,Walker of the Grove,True,True,True,,NOT_TESTED
+phase,Walking Ballista,True,True,True,,NOT_TESTED
+phase,Walking Sponge,True,True,True,,NOT_TESTED
+phase,Wall of Omens,True,True,True,,NOT_TESTED
+phase,Wall of Wood,True,True,True,,NOT_TESTED
+phase,War Balloon,True,True,True,,NOT_TESTED
+phase,War Elemental,True,True,True,,NOT_TESTED
+phase,Warden of the First Tree,True,True,True,,NOT_TESTED
+phase,Warped Researcher,True,True,True,,NOT_TESTED
+phase,"Wasp, Shrinking Savior",True,True,True,,NOT_TESTED
+phase,Waste Not,True,True,True,,NOT_TESTED
+phase,Waterknot,True,True,True,,NOT_TESTED
+phase,Waterspout Djinn,True,True,True,,NOT_TESTED
+phase,Wedgelight Rammer,True,True,True,,NOT_TESTED
+phase,Welcoming Vampire,True,True,True,,NOT_TESTED
+phase,Welkin Tern,True,True,True,,NOT_TESTED
+phase,"Whiplash, Vengeful Engineer",True,True,True,,NOT_TESTED
+phase,Whispering Shade,True,True,True,,NOT_TESTED
+phase,White Knight,True,True,True,,NOT_TESTED
+phase,Wildfire Howl,True,True,True,,NOT_TESTED
+phase,Willbender,True,True,True,,NOT_TESTED
+phase,Windfall,True,True,True,,NOT_TESTED
+phase,Wingrattle Scarecrow,True,True,True,,NOT_TESTED
+phase,"Winota, Joiner of Forces",True,True,True,,NOT_TESTED
+phase,Witch's Mark,True,True,True,,NOT_TESTED
+phase,Witty Roastmaster,True,True,True,,NOT_TESTED
+phase,Wooded Foothills,True,True,True,,NOT_TESTED
+phase,World at War,True,True,True,,NOT_TESTED
+phase,Worldly Counsel,True,True,True,,NOT_TESTED
+phase,Yamabushi's Flame,True,True,True,,NOT_TESTED
+phase,"Yargle, Goliath of Otaria",True,True,True,,NOT_TESTED
+phase,Yavimaya Barbarian,True,True,True,,NOT_TESTED
+phase,Yew Spirit,True,True,True,,NOT_TESTED
+phase,Yoked Ox,True,True,True,,NOT_TESTED
+phase,Yoked Plowbeast,True,True,True,,NOT_TESTED
+phase,"Yorvo, Lord of Garenbrig",True,True,True,,NOT_TESTED
+phase,Young Pyromancer,True,True,True,,NOT_TESTED
+phase,Young Wolf,True,True,True,,NOT_TESTED
+phase,"Zaffai, Thunder Conductor",True,True,True,,NOT_TESTED
+phase,Zanam Djinn,True,True,True,,NOT_TESTED
+phase,Zarichi Tiger,True,True,True,,NOT_TESTED
+phase,Zendikar Farguide,True,True,True,,NOT_TESTED
+phase,Zephyr Boots,True,True,True,,NOT_TESTED
+phase,Zodiac Goat,True,True,True,,NOT_TESTED
+phase,Zodiac Rabbit,True,True,True,,NOT_TESTED
+phase,Zombify,True,True,True,,NOT_TESTED
+phase,Zulaport Chainmage,True,True,True,,NOT_TESTED
+phase,Zulaport Cutthroat,True,True,True,,NOT_TESTED
+sa,About Face,True,True,True,,NOT_TESTED
+sa,Act of Treason,True,True,True,,NOT_TESTED
+sa,Afiya Grove,True,True,True,,NOT_TESTED
+sa,Afterlife Insurance,True,True,True,,NOT_TESTED
+sa,Aggressive Mammoth,True,True,True,,NOT_TESTED
+sa,Air Elemental,True,True,True,,NOT_TESTED
+sa,Airdrop Aeronauts,True,True,True,,NOT_TESTED
+sa,Airship Engine Room,True,True,True,,NOT_TESTED
+sa,Ajani's Pridemate,True,True,True,,NOT_TESTED
+sa,Akki Rockspeaker,True,True,True,,NOT_TESTED
+sa,Akroan Line Breaker,True,True,True,,NOT_TESTED
+sa,Albino Troll,True,True,True,,NOT_TESTED
+sa,All That Glitters,True,True,True,,NOT_TESTED
+sa,Alms Collector,True,True,True,,NOT_TESTED
+sa,Alter Reality,True,True,True,,NOT_TESTED
+sa,Amazing Acrobatics,True,True,True,,NOT_TESTED
+sa,Ambush,True,True,True,,NOT_TESTED
+sa,Ambush Viper,True,True,True,,NOT_TESTED
+sa,Anavolver,True,True,True,,NOT_TESTED
+sa,Ancient Den,True,True,True,,NOT_TESTED
+sa,Angel of Despair,True,True,True,,NOT_TESTED
+sa,Angel of Destiny,True,True,True,,NOT_TESTED
+sa,Angelic Shield,True,True,True,,NOT_TESTED
+sa,Animate Dead,True,True,True,,NOT_TESTED
+sa,"Appa, Steadfast Guardian",True,True,True,,NOT_TESTED
+sa,"April O'Neil, Human Element",True,True,True,,NOT_TESTED
+sa,Arc Mage,True,True,True,,NOT_TESTED
+sa,Arcbond,True,True,True,,NOT_TESTED
+sa,Arcbound Ravager,True,True,True,,NOT_TESTED
+sa,Arcbound Wanderer,True,True,True,,NOT_TESTED
+sa,Archangel of Wrath,True,True,True,,NOT_TESTED
+sa,Archetype of Imagination,True,True,True,,NOT_TESTED
+sa,Archon of Cruelty,True,True,True,,NOT_TESTED
+sa,Armed Response,True,True,True,,NOT_TESTED
+sa,Ashen Monstrosity,True,True,True,,NOT_TESTED
+sa,Aspect of Hydra,True,True,True,,NOT_TESTED
+sa,Assert Authority,True,True,True,,NOT_TESTED
+sa,Astarion's Thirst,True,True,True,,NOT_TESTED
+sa,"Astarion, the Decadent",True,True,True,,NOT_TESTED
+sa,Atomic Microsizer,True,True,True,,NOT_TESTED
+sa,Aura Graft,True,True,True,,NOT_TESTED
+sa,Authority of the Consuls,True,True,True,,NOT_TESTED
+sa,Autumn's Veil,True,True,True,,NOT_TESTED
+sa,Avatar of the Resolute,True,True,True,,NOT_TESTED
+sa,Aven Squire,True,True,True,,NOT_TESTED
+sa,Badlands,True,True,True,,NOT_TESTED
+sa,Bala Ged Recovery // Bala Ged Sanctuary,True,True,True,,NOT_TESTED
+sa,Banishing Light,True,True,True,,NOT_TESTED
+sa,Barbtooth Wurm,True,True,True,,NOT_TESTED
+sa,Barkform Harvester,True,True,True,,NOT_TESTED
+sa,Basalt Monolith,True,True,True,,NOT_TESTED
+sa,Battered Golem,True,True,True,,NOT_TESTED
+sa,Battlegrowth,True,True,True,,NOT_TESTED
+sa,Beamtown Beatstick,True,True,True,,NOT_TESTED
+sa,Beast Hunt,True,True,True,,NOT_TESTED
+sa,Bedlam Reveler,True,True,True,,NOT_TESTED
+sa,Behemoth Sledge,True,True,True,,NOT_TESTED
+sa,Bejeweled Warg,True,True,True,,NOT_TESTED
+sa,Belladonna Took,True,True,True,,NOT_TESTED
+sa,Benefaction of Rhonas,True,True,True,,NOT_TESTED
+sa,Benevolent Hydra,True,True,True,,NOT_TESTED
+sa,"Beza, the Bounding Spring",True,True,True,,NOT_TESTED
+sa,Bilious Skulldweller,True,True,True,,NOT_TESTED
+sa,Black Sun's Zenith,True,True,True,,NOT_TESTED
+sa,Bladed Sentinel,True,True,True,,NOT_TESTED
+sa,Blastoderm,True,True,True,,NOT_TESTED
+sa,Blatant Thievery,True,True,True,,NOT_TESTED
+sa,Blaze,True,True,True,,NOT_TESTED
+sa,Blighted Woodland,True,True,True,,NOT_TESTED
+sa,Blind Creeper,True,True,True,,NOT_TESTED
+sa,Blinding Beam,True,True,True,,NOT_TESTED
+sa,Blink Dog,True,True,True,,NOT_TESTED
+sa,Blood Artist,True,True,True,,NOT_TESTED
+sa,Blood Crypt,True,True,True,,NOT_TESTED
+sa,Blood Cultist,True,True,True,,NOT_TESTED
+sa,Blood Moon,True,True,True,,NOT_TESTED
+sa,Bloodbraid Elf,True,True,True,,NOT_TESTED
+sa,Bloodghast,True,True,True,,NOT_TESTED
+sa,Bloodstained Mire,True,True,True,,NOT_TESTED
+sa,Bloodthorn Flail,True,True,True,,NOT_TESTED
+sa,Blur,True,True,True,,NOT_TESTED
+sa,Bog Rats,True,True,True,,NOT_TESTED
+sa,Boggart Birth Rite,True,True,True,,NOT_TESTED
+sa,Bogwater Lumaret,True,True,True,,NOT_TESTED
+sa,Bojuka Bog,True,True,True,,NOT_TESTED
+sa,Boltbender,True,True,True,,NOT_TESTED
+sa,Bond of Discipline,True,True,True,,NOT_TESTED
+sa,Bonecrusher Giant // Stomp,True,True,True,,NOT_TESTED
+sa,Bonesplitter,True,True,True,,NOT_TESTED
+sa,Boros Recruit,True,True,True,,NOT_TESTED
+sa,Brawl-Bash Ogre,True,True,True,,NOT_TESTED
+sa,Brawn,True,True,True,,NOT_TESTED
+sa,Brighthearth Banneret,True,True,True,,NOT_TESTED
+sa,Brightstone Ritual,True,True,True,,NOT_TESTED
+sa,Bristlepack Sentry,True,True,True,,NOT_TESTED
+sa,Bronze Guardian,True,True,True,,NOT_TESTED
+sa,Broodhunter Wurm,True,True,True,,NOT_TESTED
+sa,Bull Rush,True,True,True,,NOT_TESTED
+sa,Burning Shield Askari,True,True,True,,NOT_TESTED
+sa,Bushmeat Poacher,True,True,True,,NOT_TESTED
+sa,Cabal Therapy,True,True,True,,NOT_TESTED
+sa,Cackling Counterpart,True,True,True,,NOT_TESTED
+sa,Campfire,True,True,True,,NOT_TESTED
+sa,Canyon Minotaur,True,True,True,,NOT_TESTED
+sa,Captain Jean-Luc Picard,True,True,True,,NOT_TESTED
+sa,Carnage Wurm,True,True,True,,NOT_TESTED
+sa,Carom,True,True,True,,NOT_TESTED
+sa,Carrion Feeder,True,True,True,,NOT_TESTED
+sa,Catapult Master,True,True,True,,NOT_TESTED
+sa,Cathartic Reunion,True,True,True,,NOT_TESTED
+sa,Cathedral Membrane,True,True,True,,NOT_TESTED
+sa,Caustic Hound,True,True,True,,NOT_TESTED
+sa,Cemetery Reaper,True,True,True,,NOT_TESTED
+sa,Centaur Courser,True,True,True,,NOT_TESTED
+sa,Cerulean Wisps,True,True,True,,NOT_TESTED
+sa,Chain of Plasma,True,True,True,,NOT_TESTED
+sa,Chainbreaker,True,True,True,,NOT_TESTED
+sa,Chamber of Manipulation,True,True,True,,NOT_TESTED
+sa,"Chani, Blade of Sietch Tabr",True,True,True,,NOT_TESTED
+sa,Chaoslace,True,True,True,,NOT_TESTED
+sa,Charging Badger,True,True,True,,NOT_TESTED
+sa,Chart a Course,True,True,True,,NOT_TESTED
+sa,Chief Engineer,True,True,True,,NOT_TESTED
+sa,"Chief Kyle, Transporter Tech",True,True,True,,NOT_TESTED
+sa,Chittering Rats,True,True,True,,NOT_TESTED
+sa,Choke,True,True,True,,NOT_TESTED
+sa,Chorus of Might,True,True,True,,NOT_TESTED
+sa,Cinder Elemental,True,True,True,,NOT_TESTED
+sa,Circle of Protection: Shadow,True,True,True,,NOT_TESTED
+sa,Clear a Path,True,True,True,,NOT_TESTED
+sa,Close Encounter,True,True,True,,NOT_TESTED
+sa,Cloudshift,True,True,True,,NOT_TESTED
+sa,Coalition Relic,True,True,True,,NOT_TESTED
+sa,Coast Watcher,True,True,True,,NOT_TESTED
+sa,Coeurl,True,True,True,,NOT_TESTED
+sa,Cogwork Assembler,True,True,True,,NOT_TESTED
+sa,Coils of the Medusa,True,True,True,,NOT_TESTED
+sa,Collected Company,True,True,True,,NOT_TESTED
+sa,Collective Voyage,True,True,True,,NOT_TESTED
+sa,Colossal Dreadmaw,True,True,True,,NOT_TESTED
+sa,Comeuppance,True,True,True,,NOT_TESTED
+sa,Commanding Presence,True,True,True,,NOT_TESTED
+sa,Commune with Evil,True,True,True,,NOT_TESTED
+sa,Compulsory Rest,True,True,True,,NOT_TESTED
+sa,Conclave Mentor,True,True,True,,NOT_TESTED
+sa,Conduct Electricity,True,True,True,,NOT_TESTED
+sa,Conflagrate,True,True,True,,NOT_TESTED
+sa,Contagious Nim,True,True,True,,NOT_TESTED
+sa,Containment Priest,True,True,True,,NOT_TESTED
+sa,Contentious Plan,True,True,True,,NOT_TESTED
+sa,Control Magic,True,True,True,,NOT_TESTED
+sa,Coral Merfolk,True,True,True,,NOT_TESTED
+sa,Cosmic Spider-Man,True,True,True,,NOT_TESTED
+sa,Counterspell,True,True,True,,NOT_TESTED
+sa,Courageous Outrider,True,True,True,,NOT_TESTED
+sa,Courier of Comestibles,True,True,True,,NOT_TESTED
+sa,Courier's Briefcase,True,True,True,,NOT_TESTED
+sa,Cranial Plating,True,True,True,,NOT_TESTED
+sa,Creeping Chill,True,True,True,,NOT_TESTED
+sa,Cremate,True,True,True,,NOT_TESTED
+sa,Cruel Celebrant,True,True,True,,NOT_TESTED
+sa,Cruel Ultimatum,True,True,True,,NOT_TESTED
+sa,Crypt Creeper,True,True,True,,NOT_TESTED
+sa,Cryptolith Rite,True,True,True,,NOT_TESTED
+sa,Cryptwailing,True,True,True,,NOT_TESTED
+sa,"Curzon Dax, Bound by Blood",True,True,True,,NOT_TESTED
+sa,Cytoplast Manipulator,True,True,True,,NOT_TESTED
+sa,Dakmor Lancer,True,True,True,,NOT_TESTED
+sa,Dakmor Scorpion,True,True,True,,NOT_TESTED
+sa,Dark Ritual,True,True,True,,NOT_TESTED
+sa,Darkling Stalker,True,True,True,,NOT_TESTED
+sa,Darksteel Citadel,True,True,True,,NOT_TESTED
+sa,Darksteel Myr,True,True,True,,NOT_TESTED
+sa,"Data, New Life",True,True,True,,NOT_TESTED
+sa,Dawnbringer Cleric,True,True,True,,NOT_TESTED
+sa,Day of Judgment,True,True,True,,NOT_TESTED
+sa,Daybreak Coronet,True,True,True,,NOT_TESTED
+sa,Dazzling Ramparts,True,True,True,,NOT_TESTED
+sa,Dazzling Sphinx,True,True,True,,NOT_TESTED
+sa,Deadly Cover-Up,True,True,True,,NOT_TESTED
+sa,Death Frenzy,True,True,True,,NOT_TESTED
+sa,Deathrender,True,True,True,,NOT_TESTED
+sa,Deceiver Exarch,True,True,True,,NOT_TESTED
+sa,Decoy Ploy,True,True,True,,NOT_TESTED
+sa,Deem Worthy,True,True,True,,NOT_TESTED
+sa,Defiant Stand,True,True,True,,NOT_TESTED
+sa,Deglamer,True,True,True,,NOT_TESTED
+sa,Delete,True,True,True,,NOT_TESTED
+sa,Delver of Secrets // Insectile Aberration,True,True,True,,NOT_TESTED
+sa,Demonic Vigor,True,True,True,,NOT_TESTED
+sa,Demonlord of Ashmouth,True,True,True,,NOT_TESTED
+sa,Deny the Divine,True,True,True,,NOT_TESTED
+sa,Devoted Paladin,True,True,True,,NOT_TESTED
+sa,Dictate of Karametra,True,True,True,,NOT_TESTED
+sa,Diminish,True,True,True,,NOT_TESTED
+sa,Director Nick Fury,True,True,True,,NOT_TESTED
+sa,Dirtwater Wraith,True,True,True,,NOT_TESTED
+sa,Disappear,True,True,True,,NOT_TESTED
+sa,Discreet Retreat,True,True,True,,NOT_TESTED
+sa,Disenchant,True,True,True,,NOT_TESTED
+sa,Disfigure,True,True,True,,NOT_TESTED
+sa,Disposal Mummy,True,True,True,,NOT_TESTED
+sa,Divergent Growth,True,True,True,,NOT_TESTED
+sa,Divination,True,True,True,,NOT_TESTED
+sa,"Don & Raph, Hard Science",True,True,True,,NOT_TESTED
+sa,Donate,True,True,True,,NOT_TESTED
+sa,Doomed Traveler,True,True,True,,NOT_TESTED
+sa,Doomsday Confluence,True,True,True,,NOT_TESTED
+sa,Doorman,True,True,True,,NOT_TESTED
+sa,Double Major,True,True,True,,NOT_TESTED
+sa,Doublecast,True,True,True,,NOT_TESTED
+sa,Doubling Season,True,True,True,,NOT_TESTED
+sa,Dr. Joseph M'Benga,True,True,True,,NOT_TESTED
+sa,"Dr. Leonard ""Bones"" McCoy",True,True,True,,NOT_TESTED
+sa,Draconian Cylix,True,True,True,,NOT_TESTED
+sa,Drag Under,True,True,True,,NOT_TESTED
+sa,Dragon Fangs,True,True,True,,NOT_TESTED
+sa,Dragon Scales,True,True,True,,NOT_TESTED
+sa,Dragonstorm Forecaster,True,True,True,,NOT_TESTED
+sa,Dreadhorde Invasion,True,True,True,,NOT_TESTED
+sa,Drill Too Deep,True,True,True,,NOT_TESTED
+sa,Dromoka's Command,True,True,True,,NOT_TESTED
+sa,Dross Crocodile,True,True,True,,NOT_TESTED
+sa,Drumbellower,True,True,True,,NOT_TESTED
+sa,Dungeon Delver,True,True,True,,NOT_TESTED
+sa,Duplicity,True,True,True,,NOT_TESTED
+sa,Dwarven Lieutenant,True,True,True,,NOT_TESTED
+sa,Dwarven Miner,True,True,True,,NOT_TESTED
+sa,Dwarven Thaumaturgist,True,True,True,,NOT_TESTED
+sa,Dwell on the Past,True,True,True,,NOT_TESTED
+sa,Earth Village Ruffians,True,True,True,,NOT_TESTED
+sa,Ebony Treefolk,True,True,True,,NOT_TESTED
+sa,Eidolon of the Great Revel,True,True,True,,NOT_TESTED
+sa,Eight-and-a-Half-Tails,True,True,True,,NOT_TESTED
+sa,Elder of Laurels,True,True,True,,NOT_TESTED
+sa,Eldrazi Confluence,True,True,True,,NOT_TESTED
+sa,Electrolyze,True,True,True,,NOT_TESTED
+sa,Elephant Ambush,True,True,True,,NOT_TESTED
+sa,"Eluge, the Shoreless Sea",True,True,True,,NOT_TESTED
+sa,Elvish Mystic,True,True,True,,NOT_TESTED
+sa,Elvish Visionary,True,True,True,,NOT_TESTED
+sa,Embermaw Hellion,True,True,True,,NOT_TESTED
+sa,Embraal Gear-Smasher,True,True,True,,NOT_TESTED
+sa,End-Blaze Epiphany,True,True,True,,NOT_TESTED
+sa,Engulfing Slagwurm,True,True,True,,NOT_TESTED
+sa,Ensoul Artifact,True,True,True,,NOT_TESTED
+sa,Ent-Draught Basin,True,True,True,,NOT_TESTED
+sa,Entomb,True,True,True,,NOT_TESTED
+sa,Ephemerate,True,True,True,,NOT_TESTED
+sa,Errand-Rider of Gondor,True,True,True,,NOT_TESTED
+sa,Escape Tunnel,True,True,True,,NOT_TESTED
+sa,Essence Warden,True,True,True,,NOT_TESTED
+sa,Etchings of the Chosen,True,True,True,,NOT_TESTED
+sa,Ethereal Armor,True,True,True,,NOT_TESTED
+sa,Etherium-Horn Sorcerer,True,True,True,,NOT_TESTED
+sa,Evolving Wilds,True,True,True,,NOT_TESTED
+sa,Excavating Anurid,True,True,True,,NOT_TESTED
+sa,Executioner's Hood,True,True,True,,NOT_TESTED
+sa,Exhume,True,True,True,,NOT_TESTED
+sa,Experiment One,True,True,True,,NOT_TESTED
+sa,Exquisite Blood,True,True,True,,NOT_TESTED
+sa,Eye of Duskmantle,True,True,True,,NOT_TESTED
+sa,Eye of the Storm,True,True,True,,NOT_TESTED
+sa,Faith's Reward,True,True,True,,NOT_TESTED
+sa,Faithless Looting,True,True,True,,NOT_TESTED
+sa,Fallaji Wayfarer,True,True,True,,NOT_TESTED
+sa,Fallow Earth,True,True,True,,NOT_TESTED
+sa,False Cure,True,True,True,,NOT_TESTED
+sa,Fatal Push,True,True,True,,NOT_TESTED
+sa,Fear of Falling,True,True,True,,NOT_TESTED
+sa,Fear of Infinity,True,True,True,,NOT_TESTED
+sa,Fencing Ace,True,True,True,,NOT_TESTED
+sa,Festering Evil,True,True,True,,NOT_TESTED
+sa,Fiery Islet,True,True,True,,NOT_TESTED
+sa,Fiery Temper,True,True,True,,NOT_TESTED
+sa,Fire Covenant,True,True,True,,NOT_TESTED
+sa,Flailing Manticore,True,True,True,,NOT_TESTED
+sa,Flame Rift,True,True,True,,NOT_TESTED
+sa,Flaming Sword,True,True,True,,NOT_TESTED
+sa,Flashback,True,True,True,,NOT_TESTED
+sa,Flesh Burrower,True,True,True,,NOT_TESTED
+sa,Fleshgrafter,True,True,True,,NOT_TESTED
+sa,Fling,True,True,True,,NOT_TESTED
+sa,Flood of Recollection,True,True,True,,NOT_TESTED
+sa,Flooded Shoreline,True,True,True,,NOT_TESTED
+sa,Flooded Strand,True,True,True,,NOT_TESTED
+sa,Flora Colossus,True,True,True,,NOT_TESTED
+sa,Flycatcher Giraffid,True,True,True,,NOT_TESTED
+sa,Foe-liage,True,True,True,,NOT_TESTED
+sa,Fog,True,True,True,,NOT_TESTED
+sa,Food Fight,True,True,True,,NOT_TESTED
+sa,Force of Will,True,True,True,,NOT_TESTED
+sa,Forest,True,True,True,,NOT_TESTED
+sa,Foul Emissary,True,True,True,,NOT_TESTED
+sa,Fountain of Cho,True,True,True,,NOT_TESTED
+sa,Fracturing Gust,True,True,True,,NOT_TESTED
+sa,Freewind Equenaut,True,True,True,,NOT_TESTED
+sa,Friendly Teddy,True,True,True,,NOT_TESTED
+sa,Frilled Oculus,True,True,True,,NOT_TESTED
+sa,Frogmite,True,True,True,,NOT_TESTED
+sa,Frostpeak Yeti,True,True,True,,NOT_TESTED
+sa,Funeral Pyre,True,True,True,,NOT_TESTED
+sa,Gallant Strike,True,True,True,,NOT_TESTED
+sa,Gallows Warden,True,True,True,,NOT_TESTED
+sa,Galvanic Blast,True,True,True,,NOT_TESTED
+sa,Game Plan,True,True,True,,NOT_TESTED
+sa,Game Trail,True,True,True,,NOT_TESTED
+sa,Garruk's Uprising,True,True,True,,NOT_TESTED
+sa,Gather the Townsfolk,True,True,True,,NOT_TESTED
+sa,Gaze of Justice,True,True,True,,NOT_TESTED
+sa,Gemrazer,True,True,True,,NOT_TESTED
+sa,Gerrard's Hourglass Pendant,True,True,True,,NOT_TESTED
+sa,Ghitu War Cry,True,True,True,,NOT_TESTED
+sa,Ghostly Touch,True,True,True,,NOT_TESTED
+sa,Ghostway,True,True,True,,NOT_TESTED
+sa,Ghoul's Feast,True,True,True,,NOT_TESTED
+sa,Giant Growth,True,True,True,,NOT_TESTED
+sa,Giant Oyster,True,True,True,,NOT_TESTED
+sa,Giant Spider,True,True,True,,NOT_TESTED
+sa,Giant's Amulet,True,True,True,,NOT_TESTED
+sa,Gideon's Intervention,True,True,True,,NOT_TESTED
+sa,Gix's Caress,True,True,True,,NOT_TESTED
+sa,Glacial Fortress,True,True,True,,NOT_TESTED
+sa,Gladecover Scout,True,True,True,,NOT_TESTED
+sa,Glademuse,True,True,True,,NOT_TESTED
+sa,Glimpse of Freedom,True,True,True,,NOT_TESTED
+sa,Glistener Elf,True,True,True,,NOT_TESTED
+sa,Glorious Anthem,True,True,True,,NOT_TESTED
+sa,"Gluntch, the Bestower",True,True,True,,NOT_TESTED
+sa,Gnawing Crescendo,True,True,True,,NOT_TESTED
+sa,Goblin Artillery,True,True,True,,NOT_TESTED
+sa,Goblin Assailant,True,True,True,,NOT_TESTED
+sa,Goblin Barrage,True,True,True,,NOT_TESTED
+sa,Goblin Bomb,True,True,True,,NOT_TESTED
+sa,Goblin Chainwhirler,True,True,True,,NOT_TESTED
+sa,Goblin Clearcutter,True,True,True,,NOT_TESTED
+sa,Goblin Electromancer,True,True,True,,NOT_TESTED
+sa,Goblin Flotilla,True,True,True,,NOT_TESTED
+sa,Goblin Gathering,True,True,True,,NOT_TESTED
+sa,Goblin Guide,True,True,True,,NOT_TESTED
+sa,Goblin Hero,True,True,True,,NOT_TESTED
+sa,Goblin Lyre,True,True,True,,NOT_TESTED
+sa,Goblin Piker,True,True,True,,NOT_TESTED
+sa,Goblin Spelunkers,True,True,True,,NOT_TESTED
+sa,Goblin Trashmaster,True,True,True,,NOT_TESTED
+sa,Goblin War Drums,True,True,True,,NOT_TESTED
+sa,Godless Shrine,True,True,True,,NOT_TESTED
+sa,Golgari Thug,True,True,True,,NOT_TESTED
+sa,"Gorex, the Tombshell",True,True,True,,NOT_TESTED
+sa,Gran-Gran,True,True,True,,NOT_TESTED
+sa,Granger Guildmage,True,True,True,,NOT_TESTED
+sa,Grapeshot,True,True,True,,NOT_TESTED
+sa,Gravetiller Wurm,True,True,True,,NOT_TESTED
+sa,Gravitational Shift,True,True,True,,NOT_TESTED
+sa,Gray Merchant of Asphodel,True,True,True,,NOT_TESTED
+sa,"Greasefang, Okiba Boss",True,True,True,,NOT_TESTED
+sa,Great Furnace,True,True,True,,NOT_TESTED
+sa,Greater Werewolf,True,True,True,,NOT_TESTED
+sa,Green Sun's Twilight,True,True,True,,NOT_TESTED
+sa,"Greta, Sweettooth Scourge",True,True,True,,NOT_TESTED
+sa,Gridlock,True,True,True,,NOT_TESTED
+sa,Grip of Amnesia,True,True,True,,NOT_TESTED
+sa,Griselbrand,True,True,True,,NOT_TESTED
+sa,Grixis Grimblade,True,True,True,,NOT_TESTED
+sa,Grizzly Bears,True,True,True,,NOT_TESTED
+sa,Gryff's Boon,True,False,False,ChangeZone 同时有目标与点名 Self,NOT_TESTED
+sa,Guidelight Optimizer,True,True,True,,NOT_TESTED
+sa,Guiltfeeder,True,True,True,,NOT_TESTED
+sa,Gurmag Angler,True,True,True,,NOT_TESTED
+sa,Guttersnipe,True,True,True,,NOT_TESTED
+sa,Guul Draz Vampire,True,True,True,,NOT_TESTED
+sa,Half-Elf Monk,True,True,True,,NOT_TESTED
+sa,Hallow,True,True,True,,NOT_TESTED
+sa,Hallowed Fountain,True,True,True,,NOT_TESTED
+sa,"Halsin, Emerald Archdruid",True,True,True,,NOT_TESTED
+sa,Hamato Ninpō,True,True,True,,NOT_TESTED
+sa,Hangarback Walker,True,True,True,,NOT_TESTED
+sa,"Harald, King of Skemfar",True,True,True,,NOT_TESTED
+sa,Hardened Scales,True,True,True,,NOT_TESTED
+sa,Harvest Pyre,True,True,True,,NOT_TESTED
+sa,Haunted Dead,True,True,True,,NOT_TESTED
+sa,Head of the Hunt,True,True,True,,NOT_TESTED
+sa,Heartlash Cinder,True,True,True,,NOT_TESTED
+sa,Heartwarming Redemption,True,True,True,,NOT_TESTED
+sa,Heat Shimmer,True,True,True,,NOT_TESTED
+sa,Hero's Downfall,True,True,True,,NOT_TESTED
+sa,Heroic Sacrifice,True,True,True,,NOT_TESTED
+sa,Hidden Herbalists,True,True,True,,NOT_TESTED
+sa,High-Rise Sawjack,True,True,True,,NOT_TESTED
+sa,"Higure, the Still Wind",True,True,True,,NOT_TESTED
+sa,Hill Giant,True,True,True,,NOT_TESTED
+sa,Hired Claw,True,True,True,,NOT_TESTED
+sa,"Hixus, Prison Warden",True,True,True,,NOT_TESTED
+sa,Honor of the Pure,True,True,True,,NOT_TESTED
+sa,Hot Pursuit,True,True,True,,NOT_TESTED
+sa,Howling Gale,True,True,True,,NOT_TESTED
+sa,"Hua Tuo, Honored Physician",True,True,True,,NOT_TESTED
+sa,Hulking Cyclops,True,True,True,,NOT_TESTED
+sa,"Hulkling, Burgeoning Bruiser",True,True,True,,NOT_TESTED
+sa,Humbling Elder,True,True,True,,NOT_TESTED
+sa,Humility,True,True,True,,NOT_TESTED
+sa,Hunt the Hunter,True,True,True,,NOT_TESTED
+sa,Hunted Witness,True,True,True,,NOT_TESTED
+sa,Hurl into History,True,True,True,,NOT_TESTED
+sa,Hushbringer,True,True,True,,NOT_TESTED
+sa,Hyena Umbra,True,True,True,,NOT_TESTED
+sa,Hymn to Tourach,True,True,True,,NOT_TESTED
+sa,Icebreaker Kraken,True,True,True,,NOT_TESTED
+sa,Illegitimate Business,True,True,True,,NOT_TESTED
+sa,Illuminated Folio,True,True,True,,NOT_TESTED
+sa,Impetuous Devils,True,True,True,,NOT_TESTED
+sa,Impulsivity,True,True,True,,NOT_TESTED
+sa,Infiltrate,True,True,True,,NOT_TESTED
+sa,Infuriate,True,True,True,,NOT_TESTED
+sa,Inquisition of Kozilek,True,True,True,,NOT_TESTED
+sa,Inquisitive Puppet,True,True,True,,NOT_TESTED
+sa,Inspired Charge,True,True,True,,NOT_TESTED
+sa,Instill Infection,True,True,True,,NOT_TESTED
+sa,Intangible Virtue,True,True,True,,NOT_TESTED
+sa,Into Thin Air,True,True,True,,NOT_TESTED
+sa,Inundate,True,True,True,,NOT_TESTED
+sa,Invigorating Surge,True,True,True,,NOT_TESTED
+sa,Ionize,True,True,True,,NOT_TESTED
+sa,Iron Apprentice,True,True,True,,NOT_TESTED
+sa,"Isamaru, Hound of Konda",True,True,True,,NOT_TESTED
+sa,Island,True,True,True,,NOT_TESTED
+sa,Isleback Spawn,True,True,True,,NOT_TESTED
+sa,Isolated Chapel,True,True,True,,NOT_TESTED
+sa,Ivory Mask,True,True,True,,NOT_TESTED
+sa,Jace Beleren,True,True,True,,NOT_TESTED
+sa,"Jareth, Leonine Titan",True,True,True,,NOT_TESTED
+sa,"Jiang Yanggu, Wildcrafter",True,True,True,,NOT_TESTED
+sa,"Jiwari, the Earth Aflame",True,True,True,,NOT_TESTED
+sa,Junk Golem,True,True,True,,NOT_TESTED
+sa,Junk Jet,True,True,True,,NOT_TESTED
+sa,Justice,True,True,True,,NOT_TESTED
+sa,Justiciar's Portal,True,True,True,,NOT_TESTED
+sa,Kadena's Silencer,True,True,True,,NOT_TESTED
+sa,"Kalitas, Bloodchief of Ghet",True,True,True,,NOT_TESTED
+sa,Kargan Intimidator,True,True,True,,NOT_TESTED
+sa,Karok Wrangler,True,True,True,,NOT_TESTED
+sa,Kazandu Refuge,True,True,True,,NOT_TESTED
+sa,Keldon Raider,True,True,True,,NOT_TESTED
+sa,Khenra Charioteer,True,True,True,,NOT_TESTED
+sa,Kindred Discovery,True,True,True,,NOT_TESTED
+sa,Kiora of Fire and Ashes,True,True,True,,NOT_TESTED
+sa,Kitchen Finks,True,True,True,,NOT_TESTED
+sa,Kithkin Shielddare,True,True,True,,NOT_TESTED
+sa,Knacksaw Clique,True,True,True,,NOT_TESTED
+sa,"Koloth, Tribble Hunter",True,True,True,,NOT_TESTED
+sa,"Kopala, Warden of Waves",True,True,True,,NOT_TESTED
+sa,Kor Spiritdancer,True,True,True,,NOT_TESTED
+sa,"Kotis, Sibsig Champion",True,True,True,,NOT_TESTED
+sa,Krark-Clan Engineers,True,True,True,,NOT_TESTED
+sa,Krosan Beast,True,True,True,,NOT_TESTED
+sa,Krosan Grip,True,True,True,,NOT_TESTED
+sa,"Kykar, Zephyr Awakener",True,True,True,,NOT_TESTED
+sa,Laboratory Maniac,True,True,True,,NOT_TESTED
+sa,Labyrinth Adversary,True,True,True,,NOT_TESTED
+sa,Lantern of Insight,True,True,True,,NOT_TESTED
+sa,Lantern of Revealing,True,True,True,,NOT_TESTED
+sa,Lashwrithe,True,True,True,,NOT_TESTED
+sa,Lattice Library,True,True,True,,NOT_TESTED
+sa,Lava Spike,True,True,True,,NOT_TESTED
+sa,Lay Waste,True,True,True,,NOT_TESTED
+sa,Leafcrown Dryad,True,True,True,,NOT_TESTED
+sa,Leatherback Baloth,True,True,True,,NOT_TESTED
+sa,Leopard-Spotted Jiao,True,True,True,,NOT_TESTED
+sa,Levitation,True,True,True,,NOT_TESTED
+sa,Leyline of Punishment,True,True,True,,NOT_TESTED
+sa,Lich's Caress,True,True,True,,NOT_TESTED
+sa,Lich's Relic,True,True,True,,NOT_TESTED
+sa,Life from the Loam,True,True,True,,NOT_TESTED
+sa,Lightning Bolt,True,True,True,,NOT_TESTED
+sa,Lightning Helix,True,True,True,,NOT_TESTED
+sa,Lightning Strike,True,True,True,,NOT_TESTED
+sa,Liliana of the Veil,True,True,True,,NOT_TESTED
+sa,Lingering Souls,True,True,True,,NOT_TESTED
+sa,Living Death,True,True,True,,NOT_TESTED
+sa,Llanowar Elves,True,True,True,,NOT_TESTED
+sa,Loafing Giant,True,True,True,,NOT_TESTED
+sa,Locked in the Cemetery,True,True,True,,NOT_TESTED
+sa,Lotus Petal,True,True,True,,NOT_TESTED
+sa,Lotus Vale,True,True,True,,NOT_TESTED
+sa,Lumengrid Drake,True,True,True,,NOT_TESTED
+sa,Luminarch Aspirant,True,True,True,,NOT_TESTED
+sa,Lydia Frye,True,True,True,,NOT_TESTED
+sa,"Ma Chao, Western Warrior",True,True,True,,NOT_TESTED
+sa,Macabre Reconstruction,True,True,True,,NOT_TESTED
+sa,Magma Sliver,True,True,True,,NOT_TESTED
+sa,Makeshift Mauler,True,True,True,,NOT_TESTED
+sa,Mana Leak,True,True,True,,NOT_TESTED
+sa,Maraleaf Pixie,True,True,True,,NOT_TESTED
+sa,Marang River Prowler,True,True,True,,NOT_TESTED
+sa,Marauding Raptor,True,True,True,,NOT_TESTED
+sa,March of the Machines,True,True,True,,NOT_TESTED
+sa,March of the Multitudes,True,True,True,,NOT_TESTED
+sa,Marketback Walker,True,True,True,,NOT_TESTED
+sa,Maro,True,True,True,,NOT_TESTED
+sa,Marsh Flitter,True,True,True,,NOT_TESTED
+sa,Marsh Gas,True,True,True,,NOT_TESTED
+sa,Maskwood Nexus,True,True,True,,NOT_TESTED
+sa,Massive Raid,True,True,True,,NOT_TESTED
+sa,Master Apothecary,True,True,True,,NOT_TESTED
+sa,Master of the Feast,True,True,True,,NOT_TESTED
+sa,Matopi Golem,True,True,True,,NOT_TESTED
+sa,Meltstrider Eulogist,True,True,True,,NOT_TESTED
+sa,Memnite,True,True,True,,NOT_TESTED
+sa,Memory Deluge,True,True,True,,NOT_TESTED
+sa,Memory Vessel,True,True,True,,NOT_TESTED
+sa,Mercurial Pretender,True,True,True,,NOT_TESTED
+sa,Meren of Clan Nel Toth,True,True,True,,NOT_TESTED
+sa,Merrow Harbinger,True,True,True,,NOT_TESTED
+sa,Messenger Falcons,True,True,True,,NOT_TESTED
+sa,Metamorphosis Fanatic,True,True,True,,NOT_TESTED
+sa,Metathran Aerostat,True,True,True,,NOT_TESTED
+sa,Meteor Storm,True,True,True,,NOT_TESTED
+sa,Midnight Entourage,True,True,True,,NOT_TESTED
+sa,Mind Extraction,True,True,True,,NOT_TESTED
+sa,Mind Spiral,True,True,True,,NOT_TESTED
+sa,Mindblade Render,True,True,True,,NOT_TESTED
+sa,Mindclaw Shaman,True,True,True,,NOT_TESTED
+sa,Mindful Biomancer,True,True,True,,NOT_TESTED
+sa,Mindlink Mech,True,True,True,,NOT_TESTED
+sa,Minion Reflector,True,True,True,,NOT_TESTED
+sa,Minotaur Abomination,True,True,True,,NOT_TESTED
+sa,"Miren, the Moaning Well",True,True,True,,NOT_TESTED
+sa,Mirran Crusader,True,True,True,,NOT_TESTED
+sa,Mirror Universe Intrusion,True,True,True,,NOT_TESTED
+sa,Mirrorweave,True,True,True,,NOT_TESTED
+sa,Mishra's Factory,True,True,True,,NOT_TESTED
+sa,Mistform Wall,True,True,True,,NOT_TESTED
+sa,Mizzium Skin,True,True,True,,NOT_TESTED
+sa,Mobile Fort,True,True,True,,NOT_TESTED
+sa,Mocking Sprite,True,True,True,,NOT_TESTED
+sa,Monastery Swiftspear,True,True,True,,NOT_TESTED
+sa,Moonring Mirror,True,True,True,,NOT_TESTED
+sa,Moss Diamond,True,True,True,,NOT_TESTED
+sa,Mountain,True,True,True,,NOT_TESTED
+sa,Mountain Goat,True,True,True,,NOT_TESTED
+sa,Mourning Thrull,True,True,True,,NOT_TESTED
+sa,Mox Opal,True,True,True,,NOT_TESTED
+sa,Muck Drubb,True,True,True,,NOT_TESTED
+sa,Munitions Enthusiast,True,True,True,,NOT_TESTED
+sa,Murk Dwellers,True,True,True,,NOT_TESTED
+sa,Muse Drake,True,True,True,,NOT_TESTED
+sa,Mutilate,True,True,True,,NOT_TESTED
+sa,Mycosynth Lattice,True,True,True,,NOT_TESTED
+sa,Myr Enforcer,True,True,True,,NOT_TESTED
+sa,Nantuko Elder,True,True,True,,NOT_TESTED
+sa,Narcomoeba,True,True,True,,NOT_TESTED
+sa,Narset's Reversal,True,True,True,,NOT_TESTED
+sa,Nature's Rhythm,True,True,True,,NOT_TESTED
+sa,Nef-Crop Entangler,True,True,True,,NOT_TESTED
+sa,"Nefarox, Overlord of Grixis",True,True,True,,NOT_TESTED
+sa,Negate,True,True,True,,NOT_TESTED
+sa,Nethergoyf,True,True,True,,NOT_TESTED
+sa,Nettlecyst,True,True,True,,NOT_TESTED
+sa,Neurok Transmuter,True,True,True,,NOT_TESTED
+sa,New Blood,True,True,True,,NOT_TESTED
+sa,Nim Lasher,True,True,True,,NOT_TESTED
+sa,Nimble Mongoose,True,True,True,,NOT_TESTED
+sa,Nimble Thopterist,True,True,True,,NOT_TESTED
+sa,"Nissa, Worldsoul Speaker",True,True,True,,NOT_TESTED
+sa,Nomadic Elf,True,True,True,,NOT_TESTED
+sa,"Nori, Teller of Tales",True,True,True,,NOT_TESTED
+sa,Notion Thief,True,True,True,,NOT_TESTED
+sa,Nourish,True,True,True,,NOT_TESTED
+sa,Numai Outcast,True,True,True,,NOT_TESTED
+sa,Nutrient Block,True,True,True,,NOT_TESTED
+sa,Oakenform,True,True,True,,NOT_TESTED
+sa,Obelisk of Naya,True,True,True,,NOT_TESTED
+sa,Oblivion Ring,True,True,True,,NOT_TESTED
+sa,Odunos River Trawler,True,True,True,,NOT_TESTED
+sa,Ogre Arsonist,True,True,True,,NOT_TESTED
+sa,Ogre Battlecaster,True,True,True,,NOT_TESTED
+sa,Old-Growth Troll,True,True,True,,NOT_TESTED
+sa,"Omo, Queen of Vesuva",True,True,True,,NOT_TESTED
+sa,Ondu Rising,True,True,True,,NOT_TESTED
+sa,One with the Kami,True,True,True,,NOT_TESTED
+sa,Opalescence,True,True,True,,NOT_TESTED
+sa,Opt,True,True,True,,NOT_TESTED
+sa,Optimistic Scavenger,True,True,True,,NOT_TESTED
+sa,Oracle of Bones,True,True,True,,NOT_TESTED
+sa,Oracle's Restoration,True,True,True,,NOT_TESTED
+sa,Oran-Rief Recluse,True,True,True,,NOT_TESTED
+sa,Order of the Golden Cricket,True,True,True,,NOT_TESTED
+sa,Oreskos Swiftclaw,True,True,True,,NOT_TESTED
+sa,Ornithopter,True,True,True,,NOT_TESTED
+sa,Orochi Leafcaller,True,True,True,,NOT_TESTED
+sa,Otherworldly Journey,True,True,True,,NOT_TESTED
+sa,Outbreak,True,True,True,,NOT_TESTED
+sa,Overgrown Tomb,True,True,True,,NOT_TESTED
+sa,Overload,True,True,True,,NOT_TESTED
+sa,Ovinize,True,True,True,,NOT_TESTED
+sa,"Ozox, the Clattering King",True,True,True,,NOT_TESTED
+sa,Pacifism,True,True,True,,NOT_TESTED
+sa,Pale Wayfarer,True,True,True,,NOT_TESTED
+sa,Panacea,True,True,True,,NOT_TESTED
+sa,Panharmonicon,True,True,True,,NOT_TESTED
+sa,Parallel Lives,True,True,True,,NOT_TESTED
+sa,Pariah,True,True,True,,NOT_TESTED
+sa,Parker Luck,True,True,True,,NOT_TESTED
+sa,Party Thrasher,True,True,True,,NOT_TESTED
+sa,Patchwork Gnomes,True,True,True,,NOT_TESTED
+sa,Peace and Quiet,True,True,True,,NOT_TESTED
+sa,Peek,True,True,True,,NOT_TESTED
+sa,Pegasus Refuge,True,True,True,,NOT_TESTED
+sa,Pelt Collector,True,True,True,,NOT_TESTED
+sa,Peppersmoke,True,True,True,,NOT_TESTED
+sa,Perimeter Captain,True,True,True,,NOT_TESTED
+sa,Pest Rescuer,True,True,True,,NOT_TESTED
+sa,Pestermite,True,True,True,,NOT_TESTED
+sa,Pestilent Spirit,True,True,True,,NOT_TESTED
+sa,Pharika's Cure,True,True,True,,NOT_TESTED
+sa,Pharika's Mender,True,True,True,,NOT_TESTED
+sa,"Phenax, God of Deception",True,True,True,,NOT_TESTED
+sa,Pheres-Band Brawler,True,True,True,,NOT_TESTED
+sa,Phyrexian Grimoire,True,True,True,,NOT_TESTED
+sa,Pileated Provisioner,True,True,True,,NOT_TESTED
+sa,Pir's Whim,True,True,True,,NOT_TESTED
+sa,Plague Stinger,True,True,True,,NOT_TESTED
+sa,Plains,True,True,True,,NOT_TESTED
+sa,Planebound Accomplice,True,True,True,,NOT_TESTED
+sa,Platinum Angel,True,True,True,,NOT_TESTED
+sa,Platinum Emperion,True,True,True,,NOT_TESTED
+sa,Plumecreed Escort,True,True,True,,NOT_TESTED
+sa,Plummet,True,True,True,,NOT_TESTED
+sa,Plunge into Darkness,True,True,True,,NOT_TESTED
+sa,Polymorph,True,True,True,,NOT_TESTED
+sa,Polyraptor,True,True,True,,NOT_TESTED
+sa,Pompous Gadabout,True,True,True,,NOT_TESTED
+sa,Ponder,True,True,True,,NOT_TESTED
+sa,Pongify,True,True,True,,NOT_TESTED
+sa,Prismatic Circle,True,True,True,,NOT_TESTED
+sa,Prismatic Vista,True,True,True,,NOT_TESTED
+sa,Prized Amalgam,True,True,True,,NOT_TESTED
+sa,Prodigal Sorcerer,True,True,True,,NOT_TESTED
+sa,Pteramander,True,True,True,,NOT_TESTED
+sa,Pulsemage Advocate,True,True,True,,NOT_TESTED
+sa,Puppet Conjurer,True,True,True,,NOT_TESTED
+sa,Puppeteer Clique,True,True,True,,NOT_TESTED
+sa,Puresight Merrow,True,True,True,,NOT_TESTED
+sa,Putrid Goblin,True,True,True,,NOT_TESTED
+sa,Putrid Imp,True,True,True,,NOT_TESTED
+sa,Pyretic Charge,True,True,True,,NOT_TESTED
+sa,Queen Brahne,True,True,True,,NOT_TESTED
+sa,Quilled Greatwurm,True,True,True,,NOT_TESTED
+sa,Ragefire Hellkite,True,True,True,,NOT_TESTED
+sa,Raging Goblin,True,True,True,,NOT_TESTED
+sa,Rain of Embers,True,True,True,,NOT_TESTED
+sa,Rain of Gore,True,True,True,,NOT_TESTED
+sa,Rain of Rust,True,True,True,,NOT_TESTED
+sa,Raise the Alarm,True,True,True,,NOT_TESTED
+sa,"Rakdos, the Showstopper",True,True,True,,NOT_TESTED
+sa,Ramosian Commander,True,True,True,,NOT_TESTED
+sa,Rancor,True,True,True,,NOT_TESTED
+sa,Ranger en-Vec,True,True,True,,NOT_TESTED
+sa,"Rashmi, Eternities Crafter",True,True,True,,NOT_TESTED
+sa,Raucous Theater,True,True,True,,NOT_TESTED
+sa,Raven's Crime,True,True,True,,NOT_TESTED
+sa,Ravenous Chupacabra,True,True,True,,NOT_TESTED
+sa,Ravenous Gigantotherium,True,True,True,,NOT_TESTED
+sa,Raving Oni-Slave,True,True,True,,NOT_TESTED
+sa,Ravnica at War,True,True,True,,NOT_TESTED
+sa,Raze,True,True,True,,NOT_TESTED
+sa,Reanimate,True,True,True,,NOT_TESTED
+sa,Reasonable Doubt,True,True,True,,NOT_TESTED
+sa,Reassembling Skeleton,True,True,True,,NOT_TESTED
+sa,Recantation,True,True,True,,NOT_TESTED
+sa,Reckless Cohort,True,True,True,,NOT_TESTED
+sa,Reclamation Sage,True,True,True,,NOT_TESTED
+sa,Recuperate,True,True,True,,NOT_TESTED
+sa,Refocus,True,True,True,,NOT_TESTED
+sa,Refurbished Familiar,True,True,True,,NOT_TESTED
+sa,Remand,True,True,True,,NOT_TESTED
+sa,Remembrance,True,True,True,,NOT_TESTED
+sa,Rend Flesh,True,True,True,,NOT_TESTED
+sa,Rending Volley,True,True,True,,NOT_TESTED
+sa,Renegade Doppelganger,True,True,True,,NOT_TESTED
+sa,Repulsor Rays,True,True,True,,NOT_TESTED
+sa,Research the Deep,True,True,True,,NOT_TESTED
+sa,Rest in Peace,True,True,True,,NOT_TESTED
+sa,Revitalize,True,True,True,,NOT_TESTED
+sa,Rewards of Diversity,True,True,True,,NOT_TESTED
+sa,Rhonas's Last Stand,True,True,True,,NOT_TESTED
+sa,Rhovanion Rampager,True,True,True,,NOT_TESTED
+sa,Rhox Faithmender,True,True,True,,NOT_TESTED
+sa,Rhox Maulers,True,True,True,,NOT_TESTED
+sa,Rift Bolt,True,True,True,,NOT_TESTED
+sa,Rime Dryad,True,True,True,,NOT_TESTED
+sa,River Herald Scout,True,True,True,,NOT_TESTED
+sa,Road of Return,True,True,True,,NOT_TESTED
+sa,Roadside Blowout,True,True,True,,NOT_TESTED
+sa,Rock Soldiers,True,True,True,,NOT_TESTED
+sa,Rootborn Defenses,True,True,True,,NOT_TESTED
+sa,Rover Blades,True,True,True,,NOT_TESTED
+sa,Royal Warden,True,True,True,,NOT_TESTED
+sa,Rune of Protection: Blue,True,True,True,,NOT_TESTED
+sa,Ruthless Knave,True,True,True,,NOT_TESTED
+sa,Ruthless Sniper,True,True,True,,NOT_TESTED
+sa,Sacrifice,True,True,True,,NOT_TESTED
+sa,Safewright Quest,True,True,True,,NOT_TESTED
+sa,Sage of the Inward Eye,True,True,True,,NOT_TESTED
+sa,Sagu Pummeler,True,True,True,,NOT_TESTED
+sa,Saheeli's Artistry,True,True,True,,NOT_TESTED
+sa,Saltcrusted Steppe,True,True,True,,NOT_TESTED
+sa,Salvage Scuttler,True,True,True,,NOT_TESTED
+sa,Sangrite Backlash,True,True,True,,NOT_TESTED
+sa,Sanguine Bond,True,True,True,,NOT_TESTED
+sa,Sanguine Indulgence,True,True,True,,NOT_TESTED
+sa,"Saryth, the Viper's Fang",True,True,True,,NOT_TESTED
+sa,Saurian Explorer,True,True,True,,NOT_TESTED
+sa,"Sauron, the Lidless Eye",True,True,True,,NOT_TESTED
+sa,Savage Firecat,True,True,True,,NOT_TESTED
+sa,Savai Triome,True,True,True,,NOT_TESTED
+sa,Savannah Lions,True,True,True,,NOT_TESTED
+sa,Scalding Tarn,True,True,True,,NOT_TESTED
+sa,Scale Up,True,True,True,,NOT_TESTED
+sa,Scaled Wurm,True,True,True,,NOT_TESTED
+sa,Scapegoat,True,True,True,,NOT_TESTED
+sa,Scar,True,True,True,,NOT_TESTED
+sa,Scorching Missile,True,True,True,,NOT_TESTED
+sa,Screaming Seahawk,True,True,True,,NOT_TESTED
+sa,Scribe of the Mindful,True,True,True,,NOT_TESTED
+sa,Scute Swarm,True,True,True,,NOT_TESTED
+sa,Search for Survivors,True,True,True,,NOT_TESTED
+sa,Search the Premises,True,True,True,,NOT_TESTED
+sa,Searing Blaze,True,True,True,,NOT_TESTED
+sa,Seasoned Pyromancer,True,True,True,,NOT_TESTED
+sa,Seat of the Synod,True,True,True,,NOT_TESTED
+sa,Secure the Wastes,True,True,True,,NOT_TESTED
+sa,Sedge Sliver,True,True,True,,NOT_TESTED
+sa,Seedship Agrarian,True,True,True,,NOT_TESTED
+sa,"Seizan, Perverter of Truth",True,True,True,,NOT_TESTED
+sa,Selesnya Charm,True,True,True,,NOT_TESTED
+sa,Selesnya Sagittars,True,True,True,,NOT_TESTED
+sa,Selesnya Sanctuary,True,True,True,,NOT_TESTED
+sa,Sensory Deprivation,True,True,True,,NOT_TESTED
+sa,Serra Angel,True,True,True,,NOT_TESTED
+sa,Serum Visions,True,True,True,,NOT_TESTED
+sa,Shadowcloak Vampire,True,True,True,,NOT_TESTED
+sa,Shatter,True,True,True,,NOT_TESTED
+sa,"Shizo, Death's Storehouse",True,True,True,,NOT_TESTED
+sa,Shock,True,True,True,,NOT_TESTED
+sa,Shoreline Salvager,True,True,True,,NOT_TESTED
+sa,Shower of Coals,True,True,True,,NOT_TESTED
+sa,Showstopper,True,True,True,,NOT_TESTED
+sa,Shrewd Hatchling,True,True,True,,NOT_TESTED
+sa,Shrieking Affliction,True,True,True,,NOT_TESTED
+sa,Shrieking Mogg,True,True,True,,NOT_TESTED
+sa,Sick and Tired,True,True,True,,NOT_TESTED
+sa,Sickle Ripper,True,True,True,,NOT_TESTED
+sa,Sideswipe,True,True,True,,NOT_TESTED
+sa,Signal Pest,True,True,True,,NOT_TESTED
+sa,Silent Assassin,True,True,True,,NOT_TESTED
+sa,Silver Knight,True,True,True,,NOT_TESTED
+sa,Silvercoat Lion,True,True,True,,NOT_TESTED
+sa,Simic Growth Chamber,True,True,True,,NOT_TESTED
+sa,Skeleton Shard,True,True,True,,NOT_TESTED
+sa,Skred,True,True,True,,NOT_TESTED
+sa,Skullclamp,True,True,True,,NOT_TESTED
+sa,Skullcrack,True,True,True,,NOT_TESTED
+sa,Slip Out the Back,True,True,True,,NOT_TESTED
+sa,Slippery Bogle,True,True,True,,NOT_TESTED
+sa,Smallpox,True,True,True,,NOT_TESTED
+sa,Smolder Initiate,True,True,True,,NOT_TESTED
+sa,Snapcaster Mage,True,True,True,,NOT_TESTED
+sa,Snow Day,True,True,True,,NOT_TESTED
+sa,Snow Villiers,True,True,True,,NOT_TESTED
+sa,Sodden Verdure,True,True,True,,NOT_TESTED
+sa,Sol Ring,True,True,True,,NOT_TESTED
+sa,Solemn Simulacrum,True,True,True,,NOT_TESTED
+sa,Solemnity,True,True,True,,NOT_TESTED
+sa,Soratami Mirror-Mage,True,True,True,,NOT_TESTED
+sa,Soul Burn,True,True,True,,NOT_TESTED
+sa,Soul Warden,True,True,True,,NOT_TESTED
+sa,Soul of the Rapids,True,True,True,,NOT_TESTED
+sa,Soul's Attendant,True,True,True,,NOT_TESTED
+sa,Soul-Scar Mage,True,True,True,,NOT_TESTED
+sa,Soulsworn Jury,True,True,True,,NOT_TESTED
+sa,Soultether Golem,True,True,True,,NOT_TESTED
+sa,South Wind Avatar,True,True,True,,NOT_TESTED
+sa,Spara's Adjudicators,True,True,True,,NOT_TESTED
+sa,Sparring Dummy,True,True,True,,NOT_TESTED
+sa,Spearbreaker Behemoth,True,True,True,,NOT_TESTED
+sa,Spell Contortion,True,True,True,,NOT_TESTED
+sa,Spell Pierce,True,True,True,,NOT_TESTED
+sa,Sphinx's Insight,True,True,True,,NOT_TESTED
+sa,Spider Umbra,True,True,True,,NOT_TESTED
+sa,"Spider-Ham, Peter Porker",True,True,True,,NOT_TESTED
+sa,Spider-Punk,True,True,True,,NOT_TESTED
+sa,"Spider-Woman, Secret Agent",True,True,True,,NOT_TESTED
+sa,Spidery Grasp,True,True,True,,NOT_TESTED
+sa,Spine of Ish Sah,True,True,True,,NOT_TESTED
+sa,Spire of Industry,True,True,True,,NOT_TESTED
+sa,Spitfire Handler,True,True,True,,NOT_TESTED
+sa,Splinter Twin,True,True,True,,NOT_TESTED
+sa,Springleaf Drum,True,True,True,,NOT_TESTED
+sa,Spry and Mighty,True,True,True,,NOT_TESTED
+sa,Spurnmage Advocate,True,True,True,,NOT_TESTED
+sa,Squadron Hawk,True,True,True,,NOT_TESTED
+sa,Square Up,True,True,True,,NOT_TESTED
+sa,Squee's Embrace,True,True,True,,NOT_TESTED
+sa,Stand Up for Yourself,True,True,True,,NOT_TESTED
+sa,Starnheim Courser,True,True,True,,NOT_TESTED
+sa,Starry-Eyed Skyrider,True,True,True,,NOT_TESTED
+sa,Static Orb,True,True,True,,NOT_TESTED
+sa,Statute of Denial,True,True,True,,NOT_TESTED
+sa,Steadfast Cathar,True,True,True,,NOT_TESTED
+sa,Steam Vents,True,True,True,,NOT_TESTED
+sa,Steel Leaf Champion,True,True,True,,NOT_TESTED
+sa,Stenchskipper,True,True,True,,NOT_TESTED
+sa,Stern Marshal,True,True,True,,NOT_TESTED
+sa,Stifle,True,True,True,,NOT_TESTED
+sa,Stingcaster Mage,True,True,True,,NOT_TESTED
+sa,Stinkweed Imp,True,True,True,,NOT_TESTED
+sa,Stomping Ground,True,True,True,,NOT_TESTED
+sa,Stone Kavu,True,True,True,,NOT_TESTED
+sa,Storage Matrix,True,True,True,,NOT_TESTED
+sa,Storm Crow,True,True,True,,NOT_TESTED
+sa,Strategic Betrayal,True,True,True,,NOT_TESTED
+sa,Strategic Planning,True,True,True,,NOT_TESTED
+sa,Street Wraith,True,True,True,,NOT_TESTED
+sa,Strength of Lunacy,True,True,True,,NOT_TESTED
+sa,Strength of Night,True,True,True,,NOT_TESTED
+sa,Strength of Unity,True,True,True,,NOT_TESTED
+sa,Strength of Will,True,True,True,,NOT_TESTED
+sa,Stromgald Crusader,True,True,True,,NOT_TESTED
+sa,Strongarm Tactics,True,True,True,,NOT_TESTED
+sa,Subversion,True,True,True,,NOT_TESTED
+sa,Sulam Djinn,True,True,True,,NOT_TESTED
+sa,Sulfur Falls,True,True,True,,NOT_TESTED
+sa,Sultai Ascendancy,True,True,True,,NOT_TESTED
+sa,Sultai Emissary,True,True,True,,NOT_TESTED
+sa,Summit Apes,True,True,True,,NOT_TESTED
+sa,Summon the School,True,True,True,,NOT_TESTED
+sa,Summoning Station,True,True,True,,NOT_TESTED
+sa,Sunbeam Spellbomb,True,True,True,,NOT_TESTED
+sa,Sunflare Shaman,True,True,True,,NOT_TESTED
+sa,Sunpetal Grove,True,True,True,,NOT_TESTED
+sa,Supplant Form,True,True,True,,NOT_TESTED
+sa,Supreme Verdict,True,True,True,,NOT_TESTED
+sa,Surging Aether,True,True,True,,NOT_TESTED
+sa,Surging Might,True,True,True,,NOT_TESTED
+sa,Surly Badgersaur,True,True,True,,NOT_TESTED
+sa,Swamp,True,True,True,,NOT_TESTED
+sa,Sword of Light and Shadow,True,True,True,,NOT_TESTED
+sa,Swords to Plowshares,True,True,True,,NOT_TESTED
+sa,Sworn Defender,True,True,True,,NOT_TESTED
+sa,Syndicate Heavy,True,True,True,,NOT_TESTED
+sa,Tainted Isle,True,True,True,,NOT_TESTED
+sa,Talisman of Progress,True,True,True,,NOT_TESTED
+sa,"Tamiyo, Compleated Sage",True,True,True,,NOT_TESTED
+sa,Tangle Kelp,True,True,True,,NOT_TESTED
+sa,Tanglewalker,True,True,True,,NOT_TESTED
+sa,Tar Pit Warrior,True,True,True,,NOT_TESTED
+sa,Tarmogoyf,True,True,True,,NOT_TESTED
+sa,Taster of Wares,True,True,True,,NOT_TESTED
+sa,"Tatyova, Benthic Druid",True,True,True,,NOT_TESTED
+sa,Teferi's Ageless Insight,True,True,True,,NOT_TESTED
+sa,"Teferi, Hero of Dominaria",True,True,True,,NOT_TESTED
+sa,Telepathy,True,True,True,,NOT_TESTED
+sa,Temple Garden,True,True,True,,NOT_TESTED
+sa,Tempt with Immortality,True,True,True,,NOT_TESTED
+sa,Territorial Bruntar,True,True,True,,NOT_TESTED
+sa,Test of Faith,True,True,True,,NOT_TESTED
+sa,Teysa Karlov,True,True,True,,NOT_TESTED
+sa,"Thalia, Guardian of Thraben",True,True,True,,NOT_TESTED
+sa,The Destruction of Praxis,True,True,True,,NOT_TESTED
+sa,The Duras Sisters,True,True,True,,NOT_TESTED
+sa,The Foretold Soldier,True,True,True,,NOT_TESTED
+sa,The Mycosynth Gardens,True,True,True,,NOT_TESTED
+sa,The Ozolith,True,True,True,,NOT_TESTED
+sa,The Rack,True,True,True,,NOT_TESTED
+sa,The Wandering Emperor,True,True,True,,NOT_TESTED
+sa,Theorist's Proxy,True,True,True,,NOT_TESTED
+sa,Theorix Annex,True,True,True,,NOT_TESTED
+sa,Think Twice,True,True,True,,NOT_TESTED
+sa,Thirst for Identity,True,True,True,,NOT_TESTED
+sa,Thopter Assembly,True,True,True,,NOT_TESTED
+sa,Thought Courier,True,True,True,,NOT_TESTED
+sa,Thoughtcast,True,True,True,,NOT_TESTED
+sa,Thoughtcutter Agent,True,True,True,,NOT_TESTED
+sa,Thoughtseize,True,True,True,,NOT_TESTED
+sa,Thragtusk,True,True,True,,NOT_TESTED
+sa,Thran Vigil,True,True,True,,NOT_TESTED
+sa,Thraxodemon,True,True,True,,NOT_TESTED
+sa,Throttle,True,True,True,,NOT_TESTED
+sa,Thrumming Hivepool,True,True,True,,NOT_TESTED
+sa,Thunderclap,True,True,True,,NOT_TESTED
+sa,Thunderherd Migration,True,True,True,,NOT_TESTED
+sa,Timber Gorge,True,True,True,,NOT_TESTED
+sa,"Tinybones, Trinket Thief",True,True,True,,NOT_TESTED
+sa,"Toluz, Clever Conductor",True,True,True,,NOT_TESTED
+sa,Topography Tracker,True,True,True,,NOT_TESTED
+sa,Torpor Orb,True,True,True,,NOT_TESTED
+sa,Torrent Elemental,True,True,True,,NOT_TESTED
+sa,Torrent of Fire,True,True,True,,NOT_TESTED
+sa,Tourach's Gate,True,True,True,,NOT_TESTED
+sa,Traitor's Roar,True,True,True,,NOT_TESTED
+sa,Trapjaw Tyrant,True,True,True,,NOT_TESTED
+sa,Tundra Wolves,True,True,True,,NOT_TESTED
+sa,Turn to Frog,True,True,True,,NOT_TESTED
+sa,Twincast,True,True,True,,NOT_TESTED
+sa,Twisted Image,True,True,True,,NOT_TESTED
+sa,Tyranid Harridan,True,True,True,,NOT_TESTED
+sa,Uldaros Theorix,True,True,True,,NOT_TESTED
+sa,"Una Chin-Riley, Number One",True,True,True,,NOT_TESTED
+sa,Underworld Dreams,True,True,True,,NOT_TESTED
+sa,Unexpected Results,True,True,True,,NOT_TESTED
+sa,Unfortunate Accident,True,True,True,,NOT_TESTED
+sa,Unliving Psychopath,True,True,True,,NOT_TESTED
+sa,Unmask,True,True,True,,NOT_TESTED
+sa,Unnerving Assault,True,True,True,,NOT_TESTED
+sa,Unscrupulous Contractor,True,True,True,,NOT_TESTED
+sa,Unstable Shapeshifter,True,True,True,,NOT_TESTED
+sa,Unsummon,True,True,True,,NOT_TESTED
+sa,Unwilling Recruit,True,True,True,,NOT_TESTED
+sa,Unyielding Krumar,True,True,True,,NOT_TESTED
+sa,Urborg Panther,True,True,True,,NOT_TESTED
+sa,Urborg Volcano,True,True,True,,NOT_TESTED
+sa,"Urborg, Tomb of Yawgmoth",True,True,True,,NOT_TESTED
+sa,Utopia Sprawl,True,True,True,,NOT_TESTED
+sa,"Uurg, Spawn of Turg",True,True,True,,NOT_TESTED
+sa,Valeron Outlander,True,True,True,,NOT_TESTED
+sa,Vampire Nighthawk,True,True,True,,NOT_TESTED
+sa,Vapor Snag,True,True,True,,NOT_TESTED
+sa,Vault Guardsman,True,True,True,,NOT_TESTED
+sa,Vedalken Heretic,True,True,True,,NOT_TESTED
+sa,Veil of Summer,True,True,True,,NOT_TESTED
+sa,Venerated Loxodon,True,True,True,,NOT_TESTED
+sa,Venom Connoisseur,True,True,True,,NOT_TESTED
+sa,Venser's Diffusion,True,True,True,,NOT_TESTED
+sa,Vernadi Shieldmate,True,True,True,,NOT_TESTED
+sa,Viashino Lashclaw,True,True,True,,NOT_TESTED
+sa,Vigor,True,True,True,,NOT_TESTED
+sa,Village Rites,True,True,True,,NOT_TESTED
+sa,Viridian Lorebearers,True,True,True,,NOT_TESTED
+sa,Viscera Seer,True,True,True,,NOT_TESTED
+sa,Viseling,True,True,True,,NOT_TESTED
+sa,Vivi Ornitier,True,True,True,,NOT_TESTED
+sa,Vivisection Evangelist,True,True,True,,NOT_TESTED
+sa,Vizier of Deferment,True,True,True,,NOT_TESTED
+sa,Voice of the Blessed,True,True,True,,NOT_TESTED
+sa,Void Grafter,True,True,True,,NOT_TESTED
+sa,Void Snare,True,True,True,,NOT_TESTED
+sa,Volcanic Hammer,True,True,True,,NOT_TESTED
+sa,"Vorinclex, Monstrous Raider",True,True,True,,NOT_TESTED
+sa,Vraska's Scorn,True,True,True,,NOT_TESTED
+sa,"Vulture, Scheming Scavenger",True,True,True,,NOT_TESTED
+sa,Wail of the Forgotten,True,True,True,,NOT_TESTED
+sa,Walker of the Grove,True,True,True,,NOT_TESTED
+sa,Walking Ballista,True,True,True,,NOT_TESTED
+sa,Walking Sponge,True,True,True,,NOT_TESTED
+sa,Wall of Omens,True,True,True,,NOT_TESTED
+sa,Wall of Wood,True,True,True,,NOT_TESTED
+sa,War Balloon,True,True,True,,NOT_TESTED
+sa,War Elemental,True,True,True,,NOT_TESTED
+sa,Warden of the First Tree,True,True,True,,NOT_TESTED
+sa,Warped Researcher,True,True,True,,NOT_TESTED
+sa,"Wasp, Shrinking Savior",True,True,True,,NOT_TESTED
+sa,Waste Not,True,True,True,,NOT_TESTED
+sa,Waterknot,True,True,True,,NOT_TESTED
+sa,Waterspout Djinn,True,True,True,,NOT_TESTED
+sa,Wedgelight Rammer,True,True,True,,NOT_TESTED
+sa,Welcoming Vampire,True,True,True,,NOT_TESTED
+sa,Welkin Tern,True,True,True,,NOT_TESTED
+sa,"Whiplash, Vengeful Engineer",True,True,True,,NOT_TESTED
+sa,Whispering Shade,True,True,True,,NOT_TESTED
+sa,White Knight,True,True,True,,NOT_TESTED
+sa,Wildfire Howl,True,True,True,,NOT_TESTED
+sa,Willbender,True,True,True,,NOT_TESTED
+sa,Windfall,True,True,True,,NOT_TESTED
+sa,Wingrattle Scarecrow,True,True,True,,NOT_TESTED
+sa,"Winota, Joiner of Forces",True,True,True,,NOT_TESTED
+sa,Witch's Mark,True,True,True,,NOT_TESTED
+sa,Witty Roastmaster,True,True,True,,NOT_TESTED
+sa,Wooded Foothills,True,True,True,,NOT_TESTED
+sa,World at War,True,True,True,,NOT_TESTED
+sa,Worldly Counsel,True,True,True,,NOT_TESTED
+sa,Yamabushi's Flame,True,True,True,,NOT_TESTED
+sa,"Yargle, Goliath of Otaria",True,True,True,,NOT_TESTED
+sa,Yavimaya Barbarian,True,True,True,,NOT_TESTED
+sa,Yew Spirit,True,True,True,,NOT_TESTED
+sa,Yoked Ox,True,True,True,,NOT_TESTED
+sa,Yoked Plowbeast,True,True,True,,NOT_TESTED
+sa,"Yorvo, Lord of Garenbrig",True,True,True,,NOT_TESTED
+sa,Young Pyromancer,True,True,True,,NOT_TESTED
+sa,Young Wolf,True,True,True,,NOT_TESTED
+sa,"Zaffai, Thunder Conductor",True,True,True,,NOT_TESTED
+sa,Zanam Djinn,True,True,True,,NOT_TESTED
+sa,Zarichi Tiger,True,True,True,,NOT_TESTED
+sa,Zendikar Farguide,True,True,True,,NOT_TESTED
+sa,Zephyr Boots,True,True,True,,NOT_TESTED
+sa,Zodiac Goat,True,True,True,,NOT_TESTED
+sa,Zodiac Rabbit,True,True,True,,NOT_TESTED
+sa,Zombify,True,True,True,,NOT_TESTED
+sa,Zulaport Chainmage,True,True,True,,NOT_TESTED
+sa,Zulaport Cutthroat,True,True,True,,NOT_TESTED

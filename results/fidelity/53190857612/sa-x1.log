@@ -1,0 +1,1 @@
+Need one libmtg_engine in sa/target/release. Build the locked native adapter first in a clean target.

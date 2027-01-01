@@ -97,7 +97,8 @@ jobs:
           for e in phase sa; do
             [[ "$ENGINE" == both || "$ENGINE" == "$e" ]] || continue
             if [[ "$e" == phase ]]; then export RUSTC_BOOTSTRAP=1; else unset RUSTC_BOOTSTRAP; fi
-            if cargo build --release --locked --manifest-path "$e/Cargo.toml" --bins 2>&1 | tee "out/evaluation/$e-build.log"; then
+            if cargo build --release --locked --manifest-path "$e/Cargo.toml" --bins --message-format=json-render-diagnostics > "out/$e.jsonl" 2> "out/evaluation/$e-build.log"; then
+              export ACTIVE_ARTIFACTS="$PWD/out/$e.jsonl"
               touch "out/evaluation/$e.built"
               python scripts/smoke.py "$e" > "out/evaluation/$e-smoke.log" || fail=1
               bash extensions/run.sh "$e" > "out/evaluation/$e-x1.log" 2>&1 || fail=1
