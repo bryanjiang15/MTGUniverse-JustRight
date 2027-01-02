@@ -156,9 +156,9 @@ def extended(engine,out,rows,load,pool,send,mode,focus):
         for key,req in workload():
             for repeat in range(3):
                 started=time.monotonic()
-                before=sum(psutil.Process(p).cpu_times().user for p in psutil.Process().children())
+                before=sum(p.cpu_times().user for p in psutil.Process().children())
                 res=send(req)
-                after=sum(psutil.Process(p).cpu_times().user for p in psutil.Process().children())
+                after=sum(p.cpu_times().user for p in psutil.Process().children())
                 raw.write(json.dumps([key,repeat,time.monotonic()-started,after-before,res])+'\n')
     if (out.parent/engine/'probe_bg.wasm').exists():
         browser_run(engine,out,pool,rows)
