@@ -35,6 +35,15 @@ out/evaluation directory. The local driver does not add swap or impose the
 hosted memory gate. Keep the original results folder for the pinned baseline.
 The report is diagnostic. See [Phase testing](TESTING.md) for the rules workflow.
 
+## Phase-only verification
+
+[Native quick](https://github.com/bryanjiang15/Universe-Within/actions/runs/53232175372)
+and [standard rules](https://github.com/bryanjiang15/Universe-Within/actions/runs/53232175410)
+passed at d0004c4. The migration reused cached Phase dependencies and saved
+the native and web targets under the Phase-only setup and build hashes.
+The rules and parity JSON matched run 53229865919 byte for byte.
+Both workflows now restore only keys scoped to the current dependency hash.
+
 ## Historical comparison runs
 
 The sections below predate Phase selection and describe archived tooling.

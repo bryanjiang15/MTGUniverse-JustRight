@@ -70,7 +70,6 @@ jobs:
           key: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
           restore-keys: |
             m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
-            m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-001550bf126a794b96e6005167987876c0de35265d1eddfd881ad715e858eb8d-${{ steps.rust.outputs.scope }}
       - name: Evaluate on one machine
         env:
           CARGO_LOG: cargo::core::compiler::fingerprint=info
