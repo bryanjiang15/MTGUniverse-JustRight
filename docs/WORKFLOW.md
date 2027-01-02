@@ -90,4 +90,20 @@ The [Phase trace](../results/github-53072072240/phase-smoke.log) verifies these 
   importer is unchanged. This check does not validate arbitrary rules prose.
 
 These fixes preserve the frozen outcomes. No upstream code changed.
-Standard, Full and WASM cache performance remain unverified.
+## M0.5 cache verification
+
+[53211000714](https://github.com/bryanjiang15/Universe-Within/actions/runs/53211000714)
+saved web targets despite a sampling exception. The first corrected Full
+run 53227157355 restored both web keys and took 7m12s. The instrumented
+[repeat 53227356868](https://github.com/bryanjiang15/Universe-Within/actions/runs/53227356868)
+took 8m19s. Both had identical comparison.json and parity classifications.
+[Cache records and four compiler logs](../results/fidelity/53227356868/)
+confirm exact matches for both candidates. Cargo compiled common and
+the local probe crates only. Phase native and WASM builds took 62 and 45
+seconds, SA 41 and 33 seconds. The earlier 38m10s run used native fallback
+and incomplete experiments, so these totals are descriptive only.
+
+Keep the current checkout, compiler, lockfile and build-script scope.
+Restore targets only. Rebuild local sources at checkout timestamps and
+run the probes afresh. Do not hide the SA X1 exit code to make the job
+green. A failed evaluation can still provide a valid build cache.

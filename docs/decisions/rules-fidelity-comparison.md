@@ -1,4 +1,56 @@
-# M0.5 interim comparison
+# M0.5 decision report
+
+**Recommendation — neither pin for release or autonomous training.** Investigate Phase 07a94ce first for correctness and maintain SA 367e63b as the simulation baseline. No weighted ranking applies under the [frozen decision rule](../milestone-0.5.md). No Milestone 1 work or final selection before owner review.
+
+## Hosted retest
+
+[Full 53227157355](https://github.com/bryanjiang15/Universe-Within/actions/runs/53227157355) at 30d060b reran both unmodified pins after correcting the CPU sampler in [53211000714](../../results/fidelity/53211000714/). The latter had passed a Process object as a PID and stopped before browser replay. [Raw results](../../results/fidelity/53227157355/) and [measurements](../BENCHMARKS.md#full-run-53227157355) include the failed X1 controls. Reproduce with [these commands](../TESTING.md#m05).
+
+| Evidence | Phase | SA |
+|---|---:|---:|
+| Native numbered predicates | 191/200 | 195/200 |
+| Inconclusive / unsupported | 6 / 3 | 5 / 0 |
+| Loaded identities | 997/1,000 | 999/1,000 |
+| X1 | 6/6 | 4/6 |
+| Rotated M0 games completed and replayed | 24/24 | 24/24 |
+| Seeded burn and pump checks | 48/48 | 48/48 |
+| Complete native to Chromium trace matches | 193/200 | 200/200 |
+| Recorded offers | 2,042 | 2,606 |
+
+Both matched 187 scenarios, Phase alone four, SA alone eight and neither one. Neither audit reported a rejected offer, mutation or replay failure. The menace menu now offers no blocks or both blockers. Both passed public bounce, Peek, Lantern and Telepathy predicates. The audit cannot establish completeness of every menu, hidden permutation invariance, stale rejection or all negative assertions.
+
+Parity compares states, errors, actions, actors, menus, rejected proposals and replay flags. A matching rules error still counts toward parity. Phase had three partial traces (replacement01, copy14, loops01), three unsupported imports and a Chromium memory trap on replacement17. SA had two empty benchmark menus on both targets. The [performance tables](../BENCHMARKS.md#full-run-53227157355) show why SA remains attractive for simulation. Its first 1,000 fresh games used about one twelfth of Phase’s process memory.
+
+## Reproduction and decision
+
+[Repeat 53227356868](../../results/fidelity/53227356868/) reproduced the comparison byte for byte, all parity classifications and all 24 control traces and outcomes per engine. [Cache verification](../WORKFLOW.md#m05-cache-verification) confirmed both exact hits. The two Full workflows failed because the unmodified SA X1 executable returns 1 on the two confirmed failures. Preserve this signal.
+
+[Focused Phase 53228018679](../../results/fidelity/53228018679/) at 603a724 reproduced the Chromium out-of-bounds memory trap with no earlier scenario in the worker. Native passed. The focused job completed successfully because it records browser exceptions as data. Reproduce with `gh workflow run rules.yml -f mode=standard -f engine=phase -f focus=replacement17`. Inspect phase-browser.jsonl.gz and phase-parity.json. Next, run successively longer prefixes of the Test of Faith and two Shocks sequence in fresh workers to isolate the first failing action. The underlying cause remains unknown.
+
+For Phase, require this browser replay and legal prompt coverage before reconsideration. For SA, require the deathtouch correction on a separately tested revision, both empty prompts resolved and the complete control suite rerun. Both still need reviewed expansion behavior, complete action and knowledge checks and sustained performance evidence. The measurements support continued investigation only.
+
+## Remaining native discrepancies
+
+Every row below refers to the [frozen scripts](../../fidelity/) at seed 42. Counts include all errors. Observed outcomes establish where to investigate. Only the X1 pair has a separately isolated engine defect.
+
+| Candidate and script | Observation and adjudication |
+|---|---|
+| Phase replacement01 | Both doublers fired and the battlefield reached 12 before the requested order step. The count is right. The missing ordering choice under CR 616.1 still needs a case where order changes the outcome. |
+| Phase replacement19 | Hallow prevented Shock but A stayed at 20 instead of gaining two. Inspect the prevention event and life recipient under CR 615.5. |
+| Phase layers03 | The land stayed in hand at ReplacementChoice under Blood Moon. Inspect the pending choice under CR 614.12 before inferring any payment. |
+| Phase layers16 | Bears stayed 2 power after Maskwood Nexus. Check Zombie membership before the Reaper bonus in layers four and seven. |
+| Phase copy14 | The binding checker saw both a player and an object for Blatant Thievery. Inspect the internal opponent marker before accepting or dropping a target. Control transfer remains untested. |
+| Phase loops11–13 | The importer excluded the three multiface inputs. No conclusion about upstream play. |
+| SA replacement18 | Bears survived with two counters through Leyline of Punishment. Vigor should award none for damage that cannot be prevented. Isolate prevention before blaming the card script. |
+| SA layers14 | Bears showed 4 instead of 0 before the opposing Archetype left. Check the flying prohibition before applying Gravitational Shift. |
+| SA combat02–03 | The isolated X1 reproducer confirms the CR 704.5h defect described below. Keep the correction separate from baseline timings. |
+| Both loops01 | Neither produced the mandatory draw. Phase hit the 96-step advance bound. SA returned with an item on the stack. Keep this unresolved under CR 104.4b. |
+
+## Expansion gate
+
+Only 29 of the 135 distinct names in the twelve expansion lists appear in any frozen setup, including basic lands. Every list lacks setup coverage for at least six names. Loading a definition or seeing it on the battlefield cannot certify legal casting, resolution or interactions. Zero lists qualify for rotated expansion matches. The 24 games per engine use the two M0 control decks only. Start with the red list, which has the fewest absent names, and require independently reviewed positive and prohibited outcomes before admitting games.
+
+## Original interim comparison (historical)
 
 Selection pending owner review. [Predeclared criteria](../milestone-0.5.md) and [exact pins](../../fidelity/reference.json). Freeze commits 7def334, 5fd3f48, 0f5ee74. Pool fcb2496, instrumentation 8ad52ca, adapters 043f7d5. [First hosted evaluation at 8a6f8a3](https://github.com/bryanjiang15/Universe-Within/actions/runs/53190857612).
 

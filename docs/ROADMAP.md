@@ -1,6 +1,6 @@
 # Engine research roadmap
 
-[Milestone 0.5](milestone-0.5.md) is active. Follow batches 01–09 from reference freeze through hosted verification. Selection and Milestones 1–6 await owner review.
+[Milestone 0.5](milestone-0.5.md) is active. Two Full runs reproduced the [qualification blockers](decisions/rules-fidelity-comparison.md). Selection and Milestones 1–6 await owner review.
 
 ## Milestone 0 batches
 Proceed in dependency order. Acceptance means reproducible evidence, including failures.

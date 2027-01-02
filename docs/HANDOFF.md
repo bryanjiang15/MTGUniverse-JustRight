@@ -1,10 +1,16 @@
 # Active M0.5 handoff
 
-[Results](decisions/rules-fidelity-comparison.md) supersede the historical prompt below. No final selection.
+Read the [decision report](decisions/rules-fidelity-comparison.md) and
+[cache evidence](WORKFLOW.md#m05-cache-verification). Preserve the original
+and corrected runs. No engine selection or M1 before owner review.
 
-## Exact next-session prompt
-
-> Continue Universe-Within on latest main, Milestone 0.5 only. Read AGENTS.md, docs/milestone-0.5.md, docs/decisions/rules-fidelity-comparison.md, docs/TESTING.md and docs/BENCHMARKS.md. Preserve runs 53190857612, 53200211302 and 53204626410. Fix and regress SA combat20 menu filtering, investigate Phase hidden05–07 and adjudicate remaining nonmatches against the frozen oracle. Complete expanded behavior validation, matches, differential replay and performance gaps. Commit batches separately, push main and verify via free Actions. No Milestone 1 or final selection before owner review.
+* 04 remains blocked on independent behavior evidence. Begin with red.
+* 05–06 require the remaining discrepancy reductions, negative checks,
+  menu completeness, hidden permutations and browser trap resolution.
+* 08 has retention data. Resolve the two SA empty menus and run sustained
+  trials only for viable candidates. Keep all failures in the denominator.
+* 09 has reproducible hosted results. Retest any fixes on both targets.
+  SA X1 still fails twice at the frozen pin. Keep the fork separate.
 
 # M0 handoff
 
