@@ -88,6 +88,15 @@ def browser_run(engine,out,pool,rows, *, focused=False):
                 raise RuntimeError(str(loaded)[:200])
         init()
         parity={}
+        if focused and engine == 'phase' and list(rows) == ['replacement17']:
+            req = rows['replacement17']['request']
+            with (out/'phase-prefixes.jsonl').open('w') as log:
+                for n in range(len(req['steps']) + 1):
+                    res = call(dict(req, steps=req['steps'][:n]))
+                    print(json.dumps([n, {k: res.get(k) for k in
+                          ('status', 'error', 'stack', 'bytes')}]), file=log, flush=True)
+                    page.evaluate('w.terminate()')
+                    init()
         for key,row in rows.items():
             res=call(row['request'])
             parity[key]=same_trace(native[key],res)
