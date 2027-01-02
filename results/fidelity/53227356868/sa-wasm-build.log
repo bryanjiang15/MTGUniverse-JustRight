@@ -1,0 +1,24 @@
+ Downloading crates ...
+  Downloaded bumpalo v3.20.4
+  Downloaded cfg-if v1.0.5
+  Downloaded syn v2.0.119
+  Downloaded futures-task v0.3.34
+  Downloaded rustversion v1.0.23
+  Downloaded futures-core v0.3.34
+  Downloaded pin-project-lite v0.2.19
+  Downloaded futures-util v0.3.34
+   Compiling sa-probe v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/sa)
+warning: method `may_play` is never used
+   --> /home/runner/work/Universe-Within/Universe-Within/vendor/sa/crates/mtg-engine/src/keywords/statics.rs:213:19
+    |
+  7 | impl Game {
+    | --------- method in this implementation
+...
+213 |     pub(crate) fn may_play(&self, player: PlayerId, card: ObjectId) -> Option<bool> {
+    |                   ^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mtg-engine` (lib) generated 1 warning
+   Compiling common v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/common)
+    Finished `release` profile [optimized] target(s) in 33.40s

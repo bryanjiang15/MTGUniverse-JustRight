@@ -1,0 +1,237 @@
+{
+  "red": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Eidolon of the Great Revel",
+      "Goblin Guide",
+      "Lava Spike",
+      "Lightning Bolt",
+      "Lightning Strike",
+      "Monastery Swiftspear",
+      "Mountain",
+      "Rift Bolt",
+      "Searing Blaze",
+      "Skullcrack",
+      "Soul-Scar Mage"
+    ]
+  },
+  "green": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Aspect of Hydra",
+      "Avatar of the Resolute",
+      "Collected Company",
+      "Elvish Mystic",
+      "Experiment One",
+      "Forest",
+      "Leatherback Baloth",
+      "Llanowar Elves",
+      "Old-Growth Troll",
+      "Rancor",
+      "Steel Leaf Champion"
+    ]
+  },
+  "uw": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Counterspell",
+      "Flooded Strand",
+      "Glacial Fortress",
+      "Hallowed Fountain",
+      "Island",
+      "Mana Leak",
+      "Memory Deluge",
+      "Opt",
+      "Plains",
+      "Snapcaster Mage",
+      "Supreme Verdict",
+      "Swords to Plowshares",
+      "Teferi, Hero of Dominaria",
+      "The Wandering Emperor"
+    ]
+  },
+  "discard": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Fatal Push",
+      "Hymn to Tourach",
+      "Inquisition of Kozilek",
+      "Liliana of the Veil",
+      "Mishra's Factory",
+      "Raven's Crime",
+      "Shrieking Affliction",
+      "Smallpox",
+      "Swamp",
+      "The Rack",
+      "Thoughtseize"
+    ]
+  },
+  "reanimator": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Animate Dead",
+      "Archon of Cruelty",
+      "Badlands",
+      "Bloodstained Mire",
+      "Dark Ritual",
+      "Entomb",
+      "Exhume",
+      "Faithless Looting",
+      "Griselbrand",
+      "Lotus Petal",
+      "Reanimate",
+      "Swamp",
+      "Thoughtseize",
+      "Unmask"
+    ]
+  },
+  "sacrifice": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Blood Artist",
+      "Carrion Feeder",
+      "Cruel Celebrant",
+      "Doomed Traveler",
+      "Godless Shrine",
+      "Hunted Witness",
+      "Isolated Chapel",
+      "Lingering Souls",
+      "Plains",
+      "Reassembling Skeleton",
+      "Swamp",
+      "Village Rites",
+      "Viscera Seer",
+      "Zulaport Cutthroat"
+    ]
+  },
+  "tokens": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Doubling Season",
+      "Forest",
+      "Gather the Townsfolk",
+      "Intangible Virtue",
+      "Llanowar Elves",
+      "March of the Multitudes",
+      "Parallel Lives",
+      "Plains",
+      "Raise the Alarm",
+      "Scute Swarm",
+      "Secure the Wastes",
+      "Selesnya Charm",
+      "Sunpetal Grove",
+      "Temple Garden"
+    ]
+  },
+  "artifacts": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Arcbound Ravager",
+      "Cranial Plating",
+      "Darksteel Citadel",
+      "Frogmite",
+      "Galvanic Blast",
+      "Great Furnace",
+      "Memnite",
+      "Mox Opal",
+      "Myr Enforcer",
+      "Ornithopter",
+      "Seat of the Synod",
+      "Signal Pest",
+      "Spire of Industry",
+      "Springleaf Drum",
+      "Thoughtcast"
+    ]
+  },
+  "enchantments": {
+    "admitted": false,
+    "missing": [
+      "Gryff's Boon"
+    ],
+    "unverified": [
+      "All That Glitters",
+      "Daybreak Coronet",
+      "Ethereal Armor",
+      "Forest",
+      "Gladecover Scout",
+      "Hyena Umbra",
+      "Kor Spiritdancer",
+      "Plains",
+      "Rancor",
+      "Slippery Bogle",
+      "Spider Umbra",
+      "Temple Garden"
+    ]
+  },
+  "combo": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Counterspell",
+      "Deceiver Exarch",
+      "Island",
+      "Lightning Bolt",
+      "Mountain",
+      "Opt",
+      "Pestermite",
+      "Remand",
+      "Scalding Tarn",
+      "Serum Visions",
+      "Snapcaster Mage",
+      "Spell Pierce",
+      "Splinter Twin",
+      "Steam Vents",
+      "Sulfur Falls"
+    ]
+  },
+  "graveyard": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Blood Crypt",
+      "Bloodghast",
+      "Bloodstained Mire",
+      "Cathartic Reunion",
+      "Conflagrate",
+      "Creeping Chill",
+      "Faithless Looting",
+      "Golgari Thug",
+      "Life from the Loam",
+      "Mountain",
+      "Narcomoeba",
+      "Prized Amalgam",
+      "Stinkweed Imp",
+      "Stomping Ground",
+      "Swamp",
+      "Wooded Foothills"
+    ]
+  },
+  "counters": {
+    "admitted": false,
+    "missing": [],
+    "unverified": [
+      "Avatar of the Resolute",
+      "Conclave Mentor",
+      "Dromoka's Command",
+      "Experiment One",
+      "Forest",
+      "Hangarback Walker",
+      "Hardened Scales",
+      "Luminarch Aspirant",
+      "Pelt Collector",
+      "Plains",
+      "Sunpetal Grove",
+      "Temple Garden",
+      "The Ozolith",
+      "Walking Ballista"
+    ]
+  }
+}

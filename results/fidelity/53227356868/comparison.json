@@ -1,0 +1,2124 @@
+{
+  "phase": {
+    "triggers01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement01": {
+      "status": "INCONCLUSIVE",
+      "error": "step 3 order a a2: replacement order not offered",
+      "diff": {
+        "4.aCount": [
+          "12",
+          null
+        ]
+      }
+    },
+    "replacement02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement19": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "3.lifeA": [
+          "22",
+          20
+        ]
+      }
+    },
+    "replacement20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers03": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "1.aCount": [
+          "2",
+          1
+        ]
+      }
+    },
+    "layers04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers16": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "2.a2.power": [
+          "3",
+          2
+        ]
+      }
+    },
+    "layers17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers21": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers22": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers23": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers24": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers25": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy14": {
+      "status": "INCONCLUSIVE",
+      "error": "step 1 cast ah b: target binding differs: [Player(PlayerId(1)), Object(ObjectId(2))]",
+      "diff": {
+        "1.b.power": [
+          "2",
+          null
+        ],
+        "2.b.zone": [
+          "a",
+          null
+        ],
+        "2.b.power": [
+          "3",
+          null
+        ],
+        "2.b.toughness": [
+          "3",
+          null
+        ]
+      }
+    },
+    "copy15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops01": {
+      "status": "INCONCLUSIVE",
+      "error": "step 2 resolve: STALLED_DECISION: advance cap",
+      "diff": {
+        "2.end": [
+          "draw",
+          null
+        ]
+      }
+    },
+    "loops02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops11": {
+      "status": "UNSUPPORTED_CARD",
+      "error": "UNSUPPORTED_CARD: Bala Ged Recovery // Bala Ged Sanctuary",
+      "diff": {
+        "0.ahCount": [
+          "1",
+          null
+        ],
+        "1.aCount": [
+          "1",
+          null
+        ],
+        "1.ah.tapped": [
+          "true",
+          null
+        ],
+        "1.stack": [
+          "0",
+          null
+        ]
+      }
+    },
+    "loops12": {
+      "status": "UNSUPPORTED_CARD",
+      "error": "UNSUPPORTED_CARD: Delver of Secrets // Insectile Aberration",
+      "diff": {
+        "1.bhCount": [
+          "1",
+          null
+        ],
+        "4.a.power": [
+          "3",
+          null
+        ],
+        "4.a.toughness": [
+          "2",
+          null
+        ],
+        "4.a.incarnation": [
+          "0",
+          null
+        ]
+      }
+    },
+    "loops13": {
+      "status": "UNSUPPORTED_CARD",
+      "error": "UNSUPPORTED_CARD: Bonecrusher Giant // Stomp",
+      "diff": {
+        "2.lifeB": [
+          "18",
+          null
+        ],
+        "2.aeCount": [
+          "1",
+          null
+        ],
+        "4.aCount": [
+          "6",
+          null
+        ]
+      }
+    },
+    "loops14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat21": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat22": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat23": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat24": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat25": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    }
+  },
+  "sa": {
+    "triggers01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "triggers20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement18": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "2.agCount": [
+          "2",
+          1
+        ],
+        "2.aCount": [
+          "2",
+          3
+        ]
+      }
+    },
+    "replacement19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "replacement20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers14": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "2.a.power": [
+          "0",
+          4
+        ]
+      }
+    },
+    "layers15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers21": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers22": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers23": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers24": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "layers25": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "zones20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "copy15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "sba15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "hidden10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops01": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "2.end": [
+          "draw",
+          "none"
+        ]
+      }
+    },
+    "loops02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "loops15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat02": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "3.bgCount": [
+          "1",
+          0
+        ]
+      }
+    },
+    "combat03": {
+      "status": "INCONCLUSIVE",
+      "error": "",
+      "diff": {
+        "3.bgCount": [
+          "1",
+          0
+        ]
+      }
+    },
+    "combat04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat21": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat22": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat23": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat24": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "combat25": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack16": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack17": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack18": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack19": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "stack20": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs01": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs02": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs03": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs04": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs05": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs06": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs07": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs08": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs09": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs10": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs11": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs12": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs13": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs14": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    },
+    "costs15": {
+      "status": "MATCH",
+      "error": "",
+      "diff": {}
+    }
+  }
+}
