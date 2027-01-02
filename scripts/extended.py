@@ -104,6 +104,8 @@ def browser_run(engine,out,pool,rows, *, focused=False):
             if res.get('status'):
                 init()
         (out/f'{engine}-parity.json').write_text(json.dumps(parity,indent=2))
+        if engine == 'phase' and 'replacement17' in parity and parity['replacement17'] != 'MATCH':
+            raise RuntimeError('Phase replacement17 browser replay failed. See phase-browser.jsonl.gz')
         if focused:
             return
         for key,request in workload():
