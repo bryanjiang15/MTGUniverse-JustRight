@@ -1,0 +1,1202 @@
+{
+  "triggers01": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers02": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers03": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers04": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers05": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers06": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers07": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers08": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers09": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers10": {
+    "offers": 18,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers11": {
+    "offers": 20,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers12": {
+    "offers": 17,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers13": {
+    "offers": 9,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers14": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers15": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers16": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers17": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers18": {
+    "offers": 21,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers19": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "triggers20": {
+    "offers": 13,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement01": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement02": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement03": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement04": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement05": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement06": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement07": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement08": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement09": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement10": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement11": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement12": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement13": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement14": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement15": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement16": {
+    "offers": 22,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement17": {
+    "offers": 44,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement18": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement19": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "replacement20": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers01": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers02": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers03": {
+    "offers": 2,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers04": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers05": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers06": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers07": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers08": {
+    "offers": 17,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers09": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers10": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers11": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers12": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers13": {
+    "offers": 39,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers14": {
+    "offers": 21,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers15": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers16": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers17": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers18": {
+    "offers": 2,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers19": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers20": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers21": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers22": {
+    "offers": 13,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers23": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers24": {
+    "offers": 9,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "layers25": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones01": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones02": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones03": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones04": {
+    "offers": 24,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones05": {
+    "offers": 39,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones06": {
+    "offers": 35,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones07": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones08": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones09": {
+    "offers": 25,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones10": {
+    "offers": 24,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones11": {
+    "offers": 21,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones12": {
+    "offers": 19,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones13": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones14": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones15": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones16": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones17": {
+    "offers": 27,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones18": {
+    "offers": 19,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones19": {
+    "offers": 13,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "zones20": {
+    "offers": 58,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy01": {
+    "offers": 26,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy02": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy03": {
+    "offers": 27,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy04": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy05": {
+    "offers": 31,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy06": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy07": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy08": {
+    "offers": 45,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy09": {
+    "offers": 29,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy10": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy11": {
+    "offers": 18,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy12": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy13": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy14": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "copy15": {
+    "offers": 24,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba01": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba02": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba03": {
+    "offers": 37,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba04": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba05": {
+    "offers": 22,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba06": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba07": {
+    "offers": 23,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba08": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba09": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba10": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba11": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba12": {
+    "offers": 23,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba13": {
+    "offers": 19,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba14": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "sba15": {
+    "offers": 19,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden01": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden02": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden03": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden04": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden05": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden06": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden07": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden08": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden09": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "hidden10": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops01": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops02": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops03": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops04": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops05": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops06": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops07": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops08": {
+    "offers": 25,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops09": {
+    "offers": 18,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops10": {
+    "offers": 9,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops11": {
+    "offers": 2,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops12": {
+    "offers": 36,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops13": {
+    "offers": 21,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops14": {
+    "offers": 4,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "loops15": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat01": {
+    "offers": 18,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat02": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat03": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat04": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat05": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat06": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat07": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat08": {
+    "offers": 20,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat09": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat10": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat11": {
+    "offers": 29,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat12": {
+    "offers": 30,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat13": {
+    "offers": 17,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat14": {
+    "offers": 29,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat15": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat16": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat17": {
+    "offers": 17,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat18": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat19": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat20": {
+    "offers": 17,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat21": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat22": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat23": {
+    "offers": 22,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat24": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "combat25": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack01": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack02": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack03": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack04": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack05": {
+    "offers": 13,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack06": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack07": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack08": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack09": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack10": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack11": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack12": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack13": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack14": {
+    "offers": 14,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack15": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack16": {
+    "offers": 18,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack17": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack18": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack19": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "stack20": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs01": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs02": {
+    "offers": 12,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs03": {
+    "offers": 3,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs04": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs05": {
+    "offers": 7,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs06": {
+    "offers": 8,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs07": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs08": {
+    "offers": 0,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs09": {
+    "offers": 11,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs10": {
+    "offers": 15,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs11": {
+    "offers": 9,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs12": {
+    "offers": 10,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs13": {
+    "offers": 5,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs14": {
+    "offers": 16,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  },
+  "costs15": {
+    "offers": 6,
+    "rejected": 0,
+    "mutation": false,
+    "divergence": false
+  }
+}

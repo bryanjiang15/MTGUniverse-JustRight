@@ -1,0 +1,6 @@
+PASS Ash Needle Wither touch=true indestructible=false blocker=graveyard
+PASS Ash Needle Wither touch=false indestructible=false blocker=battlefield counters=1 marked=0
+PASS Ash Needle Wither touch=true indestructible=true blocker=battlefield counters=1 marked=0
+PASS Blight Needle Infect touch=true indestructible=false blocker=graveyard
+PASS Blight Needle Infect touch=false indestructible=false blocker=battlefield counters=1 marked=0
+PASS Blight Needle Infect touch=true indestructible=true blocker=battlefield counters=1 marked=0

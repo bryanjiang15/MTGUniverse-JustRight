@@ -25,6 +25,27 @@ def review(folder, engine):
     native = dict(records(path('.jsonl.gz')))
     if results.keys() != rows.keys() or native.keys() != rows.keys():
         raise ValueError('Incomplete native matrix')
+    for key, row in rows.items():
+        states = native[key].get('states', [])
+        matches = not native[key].get('error')
+        for field, expected_value in row['expected'].items():
+            step, name = field.split('.', 1)
+            if int(step) >= len(states) or name not in states[int(step)]:
+                matches = False
+                break
+            value = states[int(step)][name]
+            actual = value if isinstance(value, str) else json.dumps(value, separators=(',', ':'))
+            matches &= actual == expected_value
+        if matches != (results[key]['status'] == 'MATCH'):
+            raise ValueError(f'Inconsistent predicate result for {key}')
+    for key in ('combat20', 'hidden03', 'hidden05', 'hidden06', 'hidden07'):
+        if results[key]['status'] != 'MATCH':
+            raise ValueError(f'{engine} regression in {key}')
+    if engine == 'sa':
+        sizes = sorted(len(action['blocks']) for step in native['combat20']['trace']
+                       for action in step['menu'] if action.get('kind') == 'declareBlockers')
+        if sizes != [0, 2]:
+            raise ValueError(f'Invalid menace menu {sizes}')
     print(engine, Counter(r['status'] for r in results.values()))
     trace = [t for r in native.values() for t in r.get('trace', [])]
     print('offers', sum(t['offers'] for t in trace), 'rejections',

@@ -148,3 +148,34 @@ measurements remain the baseline. See [test output](../results/sa-fix-tests.txt)
 |50|9.82|11.40|51.52/52.74/64.26|9.22/9.37/9.88|
 
 Phase clone savings did not offset other decision work here. No depth crossover established. First repeat at 1,000 fresh M0 game states reached 1,880,564 versus 155,432 KiB RSS. At 10,000 retained clones of the 10-permanent position, 1,873,616 versus 275,104 KiB. Allocator reuse after dropping games confounds branch attribution. Safety checks at 3 GiB process RSS or under 4 GiB available. No CPU or isolated complex browser figures. Trigger storms, large stacks, layer recalculation and pending decisions remain unbenchmarked.
+
+## Full run 53227157355
+
+[Raw data](../results/fidelity/53227157355/) from one runner at 30d060b.
+Each board uses 3 × 30 samples. The seven other workloads use 3 × 12.
+The table shows nearest-rank decision p95 in milliseconds after warmup.
+Browser measurements use a dedicated Chromium worker. The workloads start
+at different prompts across engines, so these numbers describe observed
+costs and do not establish equivalent search work.
+
+| Position | Phase native | SA native | Phase browser | SA browser |
+|---|---:|---:|---:|---:|
+| 10 permanents | 7.12 | 1.43 | — | — |
+| 25 permanents | 17.44 | 2.99 | — | — |
+| 50 permanents | 40.65 | 6.43 | — | — |
+| Trigger order | 0.010 | empty menu | 0.020 | empty menu |
+| Layers | 3.07 | 1.72 | 5.03 | 2.61 |
+| Payments | 14.80 | 2.85 | 25.35 | 4.09 |
+| Blocks | 3.61 | 0.14 | 5.67 | 0.14 |
+| Pending choice | 2.53 | empty menu | 4.20 | empty menu |
+| Hidden world | 4.87 | 0.86 | 6.46 | 1.16 |
+| Stack | 0.022 | 0.026 | 0.020 | 0.045 |
+
+SA produced no menu for the trigger and choice benchmarks in all three
+repeats on both targets. Those failures have no latency estimate. Very
+short timings can include forced choices and clock quantization.
+
+First-repeat RSS reached 1,883,336 KiB for Phase and 155,316 KiB for SA
+at 1,000 fresh games. After releasing them, retaining 10,000 forks gave
+1,876,328 and 274,988 KiB respectively. These are process totals with
+allocator reuse. The trial did not play 1,000 games to completion.
