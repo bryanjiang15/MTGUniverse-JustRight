@@ -1,5 +1,7 @@
 # Milestone 0 engine evaluation
 
+> Historical evaluation plan. The [final owner decision](decisions/engine-selection.md) closed M0.5 and selected Phase only.
+
 [Implementation plan](implementation-plan.md) · [Tactical fixtures](strategic-planning.md) · [Evaluation protocol](learning-and-evaluation.md)
 
 **Decision to make** — Which engine can support the first two decks and remain practical as we add new AI players, cards and a large persistent population? Keep the choice open through the trials. Finish with a written recommendation to the project owner.

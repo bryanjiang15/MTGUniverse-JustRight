@@ -1,6 +1,6 @@
 # Phase evaluation adapter
 
-Native quick checks passed. Browser verification remains open. Build steps are in [Testing](../docs/TESTING.md).
+Phase is the sole engine. See [browser verification](../docs/phase-browser-memory.md). Build steps are in [Testing](../docs/TESTING.md).
 The standalone crate points at the pinned upstream engine and parser. No bundled
 AI, renderer or shipped client is linked. It uses test-support for scenario construction.
 The engine source is dual MIT/Apache-2.0. Review the upstream NOTICE before redistribution.

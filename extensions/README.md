@@ -25,18 +25,13 @@ independent of the *marked* damage threshold in 704.5g.
 After the normal locked native builds in a clean target, run from the repository root.
 
 ```sh
-extensions/run.sh sa
-extensions/run.sh sa patched
 extensions/run.sh phase
 ```
 
 An incorrect result exits 1 after all six cases. Other errors (including an unbuilt
 native library) also fail, so inspect the output. The harness links to the existing
 native adapter dependencies. Set `TARGET_RELEASE` to a different release directory
-if needed. The patched run builds one unoptimized SA library in a new temporary
-directory under `out/` from a pinned Git archive. It checks that the patch applied,
-leaves the upstream checkout untouched and reuses the locked dependency artifacts.
-No patch enters normal benchmarks. These are correctness checks only.
+if needed. Historical SA findings below refer to the archived comparison revision.
 
 ## Source findings
 
@@ -44,7 +39,7 @@ No patch enters normal benchmarks. These are correctness checks only.
   places counters and records the deathtouch flag.
   [SA state-based actions](https://github.com/smallchao/SA-engine/blob/367e63b561c61f12df84745c693f7209cba7f8ff/crates/mtg-engine/src/sba.rs#L54-L59)
   additionally require positive marked damage, hence the hypothesized failure.
-  [nonmarked.patch](nonmarked.patch) removes just that extra condition. The existing
+  [nonmarked.patch](https://github.com/bryanjiang15/Universe-Within/blob/b582b12/extensions/nonmarked.patch) removes just that extra condition. The existing
   zero-toughness, indestructible and flag-expiration paths remain intact. This would
   require one upstream change or a maintained fork with native and WASM rebuilds.
   One lookup in `effects/objects/exec.rs::lethally_damaged` also assumes positive marks.

@@ -7,11 +7,11 @@ A planned browser-based Magic: The Gathering research environment for two-player
 1. When does a language model improve on a conventional search player, and how much time and money does each improvement cost?
 2. Can an agent learn from its mistakes, apply a lesson to another deck and recognize when that lesson no longer holds?
 
-**Status** — [Milestone 0 evidence](docs/decisions/engine-selection.md) is available. Selection is pending. [Reproduce the tests](docs/TESTING.md) or read the [handoff](docs/HANDOFF.md). Milestone 0 compares Phase and SA-engine on rules correctness, custom AI integration, adding cards and running many matches with persistent players. There is no playable build yet.
+**M0.5 closed.** [Phase is the sole engine](docs/decisions/engine-selection.md) for browser play and native simulation. [Run the tests](docs/TESTING.md) or read the [handoff](docs/HANDOFF.md). There is no playable build yet.
 
 **Long-term goal** — [Simulate a persistent population of AI players](docs/implementation-plan.md#persistent-population-of-ai-players). Each player builds decks from a personal card collection and develops a distinct play style through experience across matches.
 
-[Run MTG Engine Evaluation](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/workflows/engine-evaluation.yml) · [Workflow guide](docs/WORKFLOW.md)
+[Run MTG Engine Evaluation](https://github.com/bryanjiang15/Universe-Within/actions/workflows/engine-evaluation.yml) · [Workflow guide](docs/WORKFLOW.md)
 
 ## Project documents
 

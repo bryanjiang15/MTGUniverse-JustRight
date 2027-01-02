@@ -1,8 +1,8 @@
 # MTG Engine Evaluation
 
-Open [Actions → MTG Engine Evaluation](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/workflows/engine-evaluation.yml).
-Select **Run workflow**, use main, select a mode and candidate, then confirm the run.
-Choose **both** for a same-machine comparison. The workflow also starts a quick run
+Open [Actions → MTG Engine Evaluation](https://github.com/bryanjiang15/Universe-Within/actions/workflows/engine-evaluation.yml).
+Select **Run workflow**, use main, select a mode, then confirm the run.
+Phase is the only engine. The workflow also starts a quick run
 when its own YAML changes on main. It does not run on ordinary source pushes.
 
 | Mode | Work |
@@ -23,23 +23,25 @@ Open the run summary for elapsed time and sampled peak RSS. Download
 **engine-evaluation-…** under Artifacts within 14 days and open report.html
 or report.md. host.txt records the VM measurements. Logs, raw JSON and gzip
 archives are per run. Treat audits as private match reconstructions. Only
-synthetic matches belong in this public workflow. If a build fails the next
-candidate can still run. Setup failure or a hard timeout can prevent a report.
+synthetic matches belong in this public workflow. Setup failure or a hard timeout can prevent a report.
 Failures, missed arena targets and trace differences require review.
 Full mode allows 1,800 seconds per cell and 5,400 for sustained play, a deliberate
 extension of the local smoke budgets. The whole job stops at 350 minutes.
-Run candidates separately for diagnosis if necessary, then recheck comparability.
 
 For local use follow [Testing](TESTING.md) through dependency installation and
 scripts/setup.sh. With the virtual environment active, run
-`python3 scripts/evaluate.py standard both` in a checkout with a fresh
+`python3 scripts/evaluate.py standard phase` in a checkout with a fresh
 out/evaluation directory. The local driver does not add swap or impose the
 hosted memory gate. Keep the original results folder for the pinned baseline.
-The report is diagnostic. The [selection gates](milestone-0.md) still apply.
+The report is diagnostic. See [Phase testing](TESTING.md) for the rules workflow.
+
+## Historical comparison runs
+
+The sections below predate Phase selection and describe archived tooling.
 
 ## First hosted run
 
-[Quick run 53061011188](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/runs/53061011188)
+[Quick run 53061011188](https://github.com/bryanjiang15/Universe-Within/actions/runs/53061011188)
 at 00ba624 measured 15.33 GiB effective RAM and about 11 GiB configured swap.
 The [report](../results/github-53061011188/report.md) recorded sampled native
 build peaks of 10,240 MiB for Phase and 2,058 MiB for SA. Both completed and
@@ -59,8 +61,8 @@ Both quick runs at 6c104ac passed. Fresh runners used the same pinned engine rev
 
 | GitHub run | Phase build | SA build | Entire workflow | Phase | SA |
 |---|---:|---:|---:|---:|---:|
-| [Cold](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/runs/53066419621) | 2,612.8 s | 280.9 s | 49m25s | 23/23 | 14/14 |
-| [Restored](https://github.com/bryanjiang15/MTGUniverse-JustRight/actions/runs/53072072240) | 38.3 s | 28.5 s | 2m16s | 23/23 | 14/14 |
+| [Cold](https://github.com/bryanjiang15/Universe-Within/actions/runs/53066419621) | 2,612.8 s | 280.9 s | 49m25s | 23/23 | 14/14 |
+| [Restored](https://github.com/bryanjiang15/Universe-Within/actions/runs/53072072240) | 38.3 s | 28.5 s | 2m16s | 23/23 | 14/14 |
 
 [Cold report](../results/github-53066419621/report.md) and
 [restored report](../results/github-53072072240/report.md). The

@@ -1,4 +1,6 @@
-# M0.5 decision report
+# Historical M0.5 comparison
+
+**Superseded by the [final Phase decision](engine-selection.md).** The recommendations below predate owner review.
 
 **Recommendation — neither pin for release or autonomous training.** Investigate Phase 07a94ce first for correctness and maintain SA 367e63b as the simulation baseline. No weighted ranking applies under the [frozen decision rule](../milestone-0.5.md). No Milestone 1 work or final selection before owner review.
 
@@ -27,7 +29,7 @@ Parity compares states, errors, actions, actors, menus, rejected proposals and r
 
 [Repeat 53227356868](../../results/fidelity/53227356868/) reproduced the comparison byte for byte, all parity classifications and all 24 control traces and outcomes per engine. [Cache verification](../WORKFLOW.md#m05-cache-verification) confirmed both exact hits. The two Full workflows failed because the unmodified SA X1 executable returns 1 on the two confirmed failures. Preserve this signal.
 
-[Focused Phase 53228018679](../../results/fidelity/53228018679/) at 603a724 reproduced the Chromium out-of-bounds memory trap with no earlier scenario in the worker. Native passed. The focused job completed successfully because it records browser exceptions as data. Reproduce with `gh workflow run rules.yml -f mode=standard -f engine=phase -f focus=replacement17`. Inspect phase-browser.jsonl.gz and phase-parity.json. Next, run successively longer prefixes of the Test of Faith and two Shocks sequence in fresh workers to isolate the first failing action. The underlying cause remains unknown.
+[Focused Phase 53228018679](../../results/fidelity/53228018679/) at 603a724 reproduced the Chromium out-of-bounds memory trap with no earlier scenario in the worker. Native passed. The focused job completed successfully because it records browser exceptions as data. Reproduce with `gh workflow run rules.yml -f mode=standard -f focus=replacement17`. Inspect phase-browser.jsonl.gz and phase-parity.json. Next, run successively longer prefixes of the Test of Faith and two Shocks sequence in fresh workers to isolate the first failing action. The underlying cause remains unknown.
 
 For Phase, require this browser replay and legal prompt coverage before reconsideration. For SA, require the deathtouch correction on a separately tested revision, both empty prompts resolved and the complete control suite rerun. Both still need reviewed expansion behavior, complete action and knowledge checks and sustained performance evidence. The measurements support continued investigation only.
 

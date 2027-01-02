@@ -1,4 +1,4 @@
-# M0 reproduction
+# Phase setup and verification
 
 Use a clean Linux checkout with Git, rustup, a C linker, Python 3.12, and Chromium on PATH.
 Recorded versions are Rust 1.101.0, Chromium 156.0.8078.79 and the locked manifests in each crate.
@@ -16,11 +16,6 @@ scripts/setup.sh
 python3 fixtures/oracle.py | diff - results/reference.jsonl
 cargo test --manifest-path common/Cargo.toml --locked
 python3 scripts/test_infra.py
-scripts/build.sh sa native
-cargo test --release --locked --manifest-path sa/Cargo.toml --lib -- --nocapture
-scripts/build.sh sa web
-extensions/run.sh sa
-extensions/run.sh sa patched
 scripts/build.sh phase native
 scripts/build.sh phase web
 extensions/run.sh phase
@@ -34,10 +29,10 @@ RUSTC_BOOTSTRAP=1 for Phase only. To diagnose memory kills, try
 `scripts/phase-low.sh --lib --target wasm32-unknown-unknown --target-dir phase/target/web`.
 These override only phase-engine to opt 0 and 256 units. Never compare that speed to opt 2.
 
-## Run per built candidate
+## Run Phase
 
 ```bash
-engine=sa  # repeat with phase
+engine=phase
 printf 'fixtures 1 0\nmicro 1 0\naudit 2 1\n' | "$engine/target/release/$engine-probe"
 python3 scripts/probe.py "$engine" native
 python3 scripts/probe.py "$engine" web
@@ -62,39 +57,13 @@ compare a fresh game. The timeout and stale submission checks inject rejection f
 wrong ID before mutation. They do not measure a real remote planner racing the clock.
 The driver times out on 30 seconds without a worker response. Per-game stop is 2048 prompts.
 
-Read [the independent cases](ORACLE.md), [SA prompt boundaries](../sa/README.md)
+Read [the independent cases](ORACLE.md), [Phase adapter](../phase/README.md)
 and [the extension experiment](../extensions/README.md). Optional live metadata refresh
 `python3 fixtures/oracle.py --online` uses Scryfall. No upstream benchmark is an input.
 
-### Actual short arena rerun
-
-The full targets above remain outstanding. The archived matched subsets used
-
-```bash
-python3 scripts/arena.py sa --count 20
-python3 scripts/arena.py sa --count 200 --limit 180 --sustained --repeats 1
-python3 scripts/summarize.py sa > results/sa-summary.md
-```
-
-For the original failure, build the two SA artifacts at e51710d. Use the latest scripts with those binaries. The seed 198 correction
-first appears in 96e2263. To regenerate the paired comparison, keep the original
-results directory intact and use the fixed binaries with these commands.
-
-```bash
-echo 'audit 198 1' | sa/target/release/sa-probe | gzip -n > results/sa-198-after.json.gz
-python3 scripts/arena.py sa --count 200 --limit 180 --sustained --repeats 1 --dest results/retest
-python3 scripts/retest.py
-```
-
-The paired checker compares decisions, outcomes and digests, ignoring elapsed time.
-To reproduce the Phase diagnostic after a failing native low-memory build, run
-`scripts/phase-metadata.sh` if Cargo left engine metadata in target/release/build.
-It checks the adapter against the emitted types without linking or running a game.
-
-
 ## M0.5
 
-Use [MTG Rules Fidelity Evaluation](https://github.com/bryanjiang15/Universe-Within/actions/workflows/rules.yml). Quick runs native, Standard adds M0 browser and new native timings, Full adds retention. Focus accepts one ID or category. On Linux after M0 setup use the workflow build steps including the pinned Oracle download and successful build markers in out/evaluation. Run python scripts/cases.py, python scripts/pool.py then python scripts/fidelity.py quick both combat02. Inspect the compressed traces alongside [the specification](../fidelity/protocol.md). A green process does not certify predicates. Review the ordered choices and prohibited outcomes manually.
+Use [MTG Rules Fidelity Evaluation](https://github.com/bryanjiang15/Universe-Within/actions/workflows/rules.yml). Quick runs native, Standard adds browser replay and native timings, Full adds retention. Focus accepts one ID or category. On Linux after M0 setup use the workflow build steps including the pinned Oracle download and successful build markers in out/evaluation. Run python scripts/cases.py, python scripts/pool.py then python scripts/fidelity.py quick phase combat02. Inspect the compressed traces alongside [the specification](../fidelity/protocol.md). A green process does not certify predicates. Review the ordered choices and prohibited outcomes manually.
 
 For an unfocused Full run, unpack the rules artifact into one directory. Run
 `python3 scripts/review_fidelity.py DIRECTORY` from the repository root. This
@@ -104,7 +73,7 @@ credit. A p95 requires three complete 12-sample repeats. Inspect errors in
 the compressed rows if a timing is missing. Run `python3 scripts/test_infra.py`
 with the workflow requirements installed to exercise the sampler regression.
 
-Run `gh workflow run rules.yml -f mode=full -f engine=both` twice on the
+Run `gh workflow run rules.yml -f mode=full` twice on the
 same revision to test reuse. Read cache.tsv for engine, match type, requested
 key and restored key. Quick uses native and both other modes use web.
 A fallback can supply native libraries on a cold web build. Inspect both

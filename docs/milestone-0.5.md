@@ -1,5 +1,7 @@
 # Milestone 0.5 • Rules fidelity, compatibility and engine maturity
 
+> Historical evaluation plan. The [final owner decision](decisions/engine-selection.md) closed M0.5 and selected Phase only.
+
 Owner review is required before selection or Milestone 1. Keep [M0](milestone-0.md) as the control at ece81ca. Use its exact engine and toolchain pins, first unmodified. Two players only. No paid services. Store synthetic private traces outside player inputs.
 
 ## Acceptance by dependency

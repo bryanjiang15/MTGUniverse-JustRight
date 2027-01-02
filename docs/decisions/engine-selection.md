@@ -1,6 +1,23 @@
-**M0.5 update** — [Hosted results and provisional recommendation](rules-fidelity-comparison.md). Neither candidate qualified. X1 is now verified on Phase. The M0 text below is historical.
+# Final M0.5 decision — Phase
 
-# M0 engine decision • pending
+The owner selected [Phase at 07a94ce](https://github.com/phase-rs/phase/tree/07a94ce93d303ccb5b3f0de4c3c8cdb9cfb46cfb)
+for native simulation and browser play. M0.5 is closed. Maintaining two
+adapters, test suites and build paths costs too much for this project.
+SA-engine is retired, including as a fallback and simulation baseline.
+
+Phase passed all six extension checks. After the [browser stack correction](../phase-browser-memory.md),
+194 of 200 browser traces matched native execution. Phase matched the
+numbered expectations in 191 native scenarios. These measures answer
+different questions. The owner accepted the remaining uncertainty when
+selecting the engine. Release and training still require verified behavior
+for the interactions they use. The twelve expansion decks remain unapproved.
+
+The [comparison](rules-fidelity-comparison.md) and the M0 record below
+preserve the earlier findings, including SA's throughput and memory
+advantages. Historical dual-engine tooling is available at
+[the last comparison revision](https://github.com/bryanjiang15/Universe-Within/tree/b582b12).
+
+## Historical M0 assessment
 
 **Do not adopt an engine yet.** SA-engine is the first candidate to retest. It has a working
 external player, original card path and native/browser trace evidence. Phase could still
@@ -11,14 +28,14 @@ No Milestone 1 work is authorized.
 
 | Gate | [Phase 07a94ce](https://github.com/phase-rs/phase/tree/07a94ce93d303ccb5b3f0de4c3c8cdb9cfb46cfb) | [SA-engine 367e63b](https://github.com/smallchao/SA-engine/tree/367e63b561c61f12df84745c693f7209cba7f8ff) |
 |---|---|---|
-| Scope | [Adapter](../../phase/README.md) and scripted positions written. Native release built on GitHub after four local compiler memory kills. [Hosted results](../WORKFLOW.md#native-cache-verification-and-fixture-corrections). | [Adapter](../../sa/README.md) loads all 22 deck names, starts seeded games with two 60-card lists, plays through engine-issued results. Successful games alone cannot certify every card. |
+| Scope | [Adapter](../../phase/README.md) and scripted positions written. Native release built on GitHub after four local compiler memory kills. [Hosted results](../WORKFLOW.md#native-cache-verification-and-fixture-corrections). | [Adapter](https://github.com/bryanjiang15/Universe-Within/blob/b582b12/sa/README.md) loads all 22 deck names, starts seeded games with two 60-card lists, plays through engine-issued results. Successful games alone cannot certify every card. |
 | Rules | 23/23 native checks passed twice after project-side corrections. | 14 grouped native and browser fixtures matched. Mulligan redraw and bottoming, colored costs, target restrictions, opposing response, consecutive passes, combat, damage, private draw, lethal and deck-out. 4,096 offers applied to copies along three simple trajectories. |
 | Custom player | Source path through legal_actions and apply, explicit view and sampled worlds. No dependency on phase-ai. | External policies replace the bot. Seed 2 decision 7 changes from Raging Goblin to Lava Spike under red search, then back on restoration. [Native override](../../results/sa-swap.jsonl) with [matching browser evidence](../../results/sa-web-swap.jsonl) is a behavioral check, not a strength claim. Seed 1 has no override. |
 | Hidden state | Native hidden fixture passed. Inspect staged menus, IDs and both libraries. | Swapping the opposing hand and both draw orders broke invariance in the upstream sampler. Sorting the unknown pools before sampling and resetting search RNG passed the fixture. The common policy receives no true state. This result is scoped to the tested open lists. |
 | Fork, cancellation and replay | Native and browser replay and worker restart passed on the tested seed. | Broker accept/decline on separate forks and repeated scripted traces. Rejection checks and independent sibling checks at a non-forced menu. Browser worker restart tested separately from the ID and timeout guards. |
 | Planning | Sweeper and all tax variants passed after playing the setup land. | Scripted engine branches match the five-world tax totals 4:5, 5:5 and 4:3. Holding protection preserves two attackers against Verdict. Explicit source selection tested keeping UU after Revitalize, then countering Shock. No claim the shallow search finds these plans. |
 | Card additions | AtomicCard input → parsed face → export bytes → database. Test-support for setup. | Scout payments, attack, block, 3/2 revision and restoration. Arc damage and bounce in response. Broker optional discard/draw, privacy and empty hand. Cloudweave failed before play. Scripts compile via CardDb. |
-| New mechanic | Source handles deathtouch separately from marked damage. Untested. | **Two failures outside the frozen lists.** Wither or infect plus deathtouch left a 3/3 alive. [Isolated rule patch](../../extensions/nonmarked.patch) passed both and four controls. [Baseline](../../results/combat.txt) and [patched](../../results/combat-patched.txt) probes. No patched engine in timings. |
+| New mechanic | Source handles deathtouch separately from marked damage. Untested. | **Two failures outside the frozen lists.** Wither or infect plus deathtouch left a 3/3 alive. [Isolated rule patch](https://github.com/bryanjiang15/Universe-Within/blob/b582b12/extensions/nonmarked.patch) passed both and four controls. [Baseline](../../results/combat.txt) and [patched](../../results/combat-patched.txt) probes. No patched engine in timings. |
 | Speed and scale | 10,024 logged search games/h on two workers in Standard. | [Measured repeats](../BENCHMARKS.md) include profile count, logging, worker count and recovery. Registry size is independent of concurrency. |
 | Rights | MIT OR Apache-2.0 code. Upstream NOTICE references MTGJSON. This probe uses limited Scryfall fields. | MIT code and independently authored scripts per upstream NOTICE. Preserve the license and verify provenance separately. |
 

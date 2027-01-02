@@ -10,35 +10,21 @@ Build a web environment where a human can play against an agent, two agents can 
 | --- | --- |
 | Two-player constructed with two curated 60-card decks | Confirmed first release |
 | Browser play, headless experiments, multi-turn reasoning and learning from logged decisions | Core requirements |
-| Existing Rust engine with WebAssembly support | Preferred approach, pending a compatibility test |
-| Phase vs SA-engine | Open. Evaluate Phase first and test SA-engine on the same positions. |
+| Existing Rust engine with WebAssembly support | Confirmed |
+| Rules engine | Phase only. |
 | Red pressure vs blue–white control, best of one, 20 starting life | Proposed starting matchup. Exact lists still need selection. |
 | Model provider, model size, spend cap and training cadence | Experimental settings, recorded per run |
 
 Defer multiplayer formats, ranked play, accounts, drafting, sideboards and open-ended deck imports. Version each deck, card definition, rules reference and test fixture. Publish a supported-interactions matrix. Reject unsupported decks before starting a game.
 
-## Milestone 0 — Decide which engine to adopt
+## Milestones 0 and 0.5 — complete
 
-Pin dependency revisions and record the license, build steps, required assets and toolchain for each candidate. Review the terms for code, card data and artwork separately before distribution. Use original fixtures and authorized content. The [official rules reference](https://magic.wizards.com/en/rules) is the basis for expected results. Record the revision used for each fixture.
-
-| Candidate | Why evaluate it | What to verify |
-| --- | --- | --- |
-| [Phase](https://github.com/phase-rs/phase) | Rust rules, WASM bindings, browser client and an existing [search opponent](https://github.com/phase-rs/phase/tree/main/crates/phase-ai) | Can the player be swapped independently? Inspect the [search settings](https://github.com/phase-rs/phase/blob/main/crates/phase-ai/src/config.rs) and [hidden-card sampler](https://github.com/phase-rs/phase/blob/main/crates/phase-ai/src/determinize.rs). Test decisions after changing the opponent's hand and the agent's unknown future draws. |
-| [SA-engine](https://github.com/smallchao/SA-engine) | Standalone Rust state machine, decision prompts, per-seat views and a [WASM demo bridge](https://github.com/smallchao/SA-engine/tree/main/wasm) | Can search fork at every pending choice, including mid-resolution? Measure copy cost, action completeness and browser throughput with real decks. Estimate the UI and AI work required. |
-
-Phase's [evaluation training script](https://github.com/phase-rs/phase/blob/main/scripts/train_eval_weights.py) uses replay data from Draft. Benchmark its existing weights separately from anything trained on this constructed matchup. Treat upstream coverage and speed claims as hypotheses.
-
-### First work items
-
-- [ ] Freeze two deck manifests with stable card IDs, quantities, deck version and a list of interactions to verify. A proposed red list has 22 lands, 24 creatures and 14 spells. A proposed blue–white list has 26 lands, 12 creatures and 22 spells. Include competing colored mana payments.
-- [ ] Write a reference trace for the [tax-counter test](strategic-planning.md#pay-for-the-counter) and the [sweeper test](strategic-planning.md#preserve-the-clock). Keep synthetic cases separate from the deck manifests. A minimal test harness can represent an effect if the engine lacks custom fixture support. Mark such results as harness-only.
-- [ ] Build the smallest native and browser probes that load a position, enumerate choices, fork, apply one action, return the next decision and replay the trace. Run the same legal deck interactions on both engines.
-- [ ] Test casts, costs, legal targets on resolution, stack responses, repeated priority passes, combat, triggered abilities, hidden zones and terminal states. Include rejected inputs, interaction-specific edge cases and browser cancellation.
-- [ ] Record cold load, memory, clones and resolved decisions per second, p50/p95 latency, correctness failures, missing cards and integration effort. Use the same hardware, build mode, scenarios and work budgets. Separate native from browser timings.
-- [ ] Run the [three hands-on engine trials](milestone-0.md) on both candidates. Swap external AI players, add cards and exercise a persistent population in parallel headless matches. Measure first-time integration and repeated changes separately.
-- [ ] Publish a [decision report](milestone-0.md#decision-and-report) after implementation and testing. Present the recommendation, evidence, remaining gaps and implications for later milestones to the project owner before starting Milestone 1.
-
-**Selection rule.** Both decks must play legally end to end, simulations must leave live state untouched, replay must reproduce decisions, and hidden-information tests must pass. Verify an external AI can control decisions and new cards can be added and tested. Compare sustained throughput, memory and maintenance effort for the intended population. If neither qualifies, isolate the smallest missing interactions and re-test before committing to a rewrite. Maintain one production adapter initially.
+The [final engine decision](decisions/engine-selection.md) establishes one
+Phase integration for native and browser targets. Preserve pinned builds,
+independent rules expectations and private replay isolation. Validate deck
+interactions, legal decisions, hidden information, branch safety and
+performance before relying on them. Review licenses for engine code, data
+and artwork separately before distribution.
 
 ## System boundaries
 
@@ -74,7 +60,7 @@ Each milestone ends with a reproducible demonstration. Check in the scenario, ex
 
 | Milestone | Deliverable | Exit condition |
 | --- | --- | --- |
-| 1 · Browser decision | Implement the chosen adapter, worker protocol, an interactive position, stack viewer and branch replay. | Native and WASM replay the same accepted actions. The human can inspect costs, pass priority, respond and restore the position. |
+| 1 · Browser decision | Implement the Phase adapter, worker protocol, an interactive position, stack viewer and branch replay. | Native and WASM replay the same accepted actions. The human can inspect costs, pass priority, respond and restore the position. |
 | 2 · Full matches | Opening hands, mulligans, deck validation, both decks, a legal greedy opponent, local saves and headless play. | Human versus bot and bot versus bot finish from shuffle to result. Rejected inputs, stuck prompts and no-progress loops have regression tests. |
 | 3 · Search baseline | Add payment, combat and lethal solvers, hidden-world sampling, opponent replies, time limits and a fixed baseline policy. | Exact small trees match hand-checked traces. Swapping unknown cards with fixed observation and search seed leaves choices and exposed tool results unchanged. |
 | 4 · Strategic planning | Add a persistent typed LLM planner to the search baseline. Keep tactical tools available to search and the planner. Record plan acceptance, candidate changes, cost and the final action. | Replay the same positions with the planner enabled (D) and disabled (A) under equal search budgets. Generic, invalid, timed-out and stale proposals fall back safely. |

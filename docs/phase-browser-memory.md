@@ -13,7 +13,7 @@ to the Phase WASM library. Initial linear memory rose from 9,568,256 to
 * [Corrected stack](../results/fidelity/53229803772/phase-prefixes.jsonl) at 5665d9d. All seven prefixes succeeded. Both implementations recorded two counters and no damage after Shock one, then three counters and one damage after Shock two.
 * [Standard Phase](../results/fidelity/53229865919/) at a5fc3d7. Native results unchanged. Complete browser parity rose from 193 to 194 of 200. Three partial and three unsupported cases were unchanged. The workflow now fails on a replacement17 parity regression.
 
-Run `gh workflow run rules.yml -f mode=standard -f engine=phase -f focus=replacement17` for fresh-worker traces or omit focus for the matrix.
+Run `gh workflow run rules.yml -f mode=standard -f focus=replacement17` for fresh-worker traces or omit focus for the matrix.
 
 ## Why fresh native games are large
 
