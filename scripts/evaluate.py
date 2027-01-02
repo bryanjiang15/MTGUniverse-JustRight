@@ -38,7 +38,7 @@ def run(label, *cmd, output=None):
 
 
 def report():
-    lines = ['# MTG Engine Evaluation', '', f'Run mode **{args.mode}**. Selection pending.',
+    lines = ['# MTG Engine Evaluation', '', f'Run mode **{args.mode}**. Phase only.',
              '', '| Stage | Result | Seconds | Sampled process tree peak MiB |',
              '|---|---|---:|---:|']
     for label, ok, seconds, mib in metrics:
@@ -93,12 +93,11 @@ def evaluate(engine):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('mode', choices=['quick','standard','full'])
-    parser.add_argument('engine', choices=['phase','sa','both'])
+    parser.add_argument('engine', choices=['phase'])
     args = parser.parse_args()
     OUT.mkdir(exist_ok=True, parents=True)
     if any(p.name != 'host.txt' for p in OUT.iterdir()):
         sys.exit('Use a fresh out/evaluation directory for each run')
     metrics = []
-    for name in (['phase','sa'] if args.engine == 'both' else [args.engine]):
-        evaluate(name)
+    evaluate(args.engine)
     sys.exit(int(any(not m[1] for m in metrics)))

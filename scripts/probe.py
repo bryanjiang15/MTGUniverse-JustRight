@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class Native:
     def __init__(self, engine):
+        if engine != 'phase': raise ValueError('Only Phase is supported')
         self.exe = ROOT / engine / 'target/release' / (engine + '-probe')
         self.proc = None
 
@@ -47,6 +48,7 @@ class Native:
 
 @contextmanager
 def browser(engine):
+    if engine != 'phase': raise ValueError('Only Phase is supported')
     from playwright.sync_api import sync_playwright
     files = ROOT / 'out' / engine
     with sync_playwright() as pw:
@@ -156,7 +158,7 @@ def probe(engine, web, repeat, dest):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('engine', choices=['phase', 'sa'])
+    parser.add_argument('engine', choices=['phase'])
     parser.add_argument('target', choices=['native', 'web'])
     parser.add_argument('--dest', type=Path, default=ROOT / 'results')
     args = parser.parse_args()

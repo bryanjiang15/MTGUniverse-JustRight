@@ -76,14 +76,11 @@ def browser_run(engine,out,pool,rows, *, focused=False):
     with browser(engine) as page, gzip.open(out/f'{engine}-browser.jsonl.gz','wt') as raw:
         def call(req):
             return page.evaluate('a=>call(a)', ['fidelity',json.dumps(req),0])
-        tokens={}
-        if engine=='sa':
-            tokens={f.stem:f.read_text(encoding='utf8') for f in Path('vendor/sa/cards/tokenscripts').glob('*.txt')}
         def init():
             status=page.evaluate('call(null)')
             if 'status' in status:
                 raise RuntimeError(status)
-            loaded=call(dict(op='load',cards=pool,tokens=tokens))
+            loaded=call(dict(op='load',cards=pool))
             if 'cards' not in loaded:
                 raise RuntimeError(str(loaded)[:200])
         init()

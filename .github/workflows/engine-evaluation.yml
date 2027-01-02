@@ -7,11 +7,6 @@ on:
         type: choice
         options: [quick, standard, full]
         default: quick
-      engine:
-        description: Candidate
-        type: choice
-        options: [both, phase, sa]
-        default: both
   push:
     branches: [main]
     paths: ['.github/workflows/engine-evaluation.yml']
@@ -27,7 +22,6 @@ jobs:
       CARGO_BUILD_JOBS: '1'
       RUSTUP_TOOLCHAIN: '1.101.0'
       MODE: ${{ inputs.mode || 'quick' }}
-      ENGINE: ${{ inputs.engine || 'both' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,10 +55,8 @@ jobs:
           out/env/bin/python scripts/test_infra.py
           out/env/bin/python fixtures/oracle.py | diff - results/reference.jsonl
           # Prevent fresh checkout timestamps invalidating pinned Cargo dependencies.
-          for dir in vendor/phase vendor/sa; do
-            stamp=$(git -C "$dir" log -1 --format=%ct)
-            find "$dir" -name .git -prune -o -type f -exec touch -d "@$stamp" {} +
-          done
+          stamp=$(git -C vendor/phase log -1 --format=%ct)
+          find vendor/phase -name .git -prune -o -type f -exec touch -d "@$stamp" {} +
       - name: Identify locked compiler and dependencies
         id: rust
         run: |
@@ -72,26 +64,19 @@ jobs:
           echo "scope=$([[ "$MODE" == quick ]] && echo native || echo web)" >> "$GITHUB_OUTPUT"
       - name: Restore phase build cache
         id: phase
-        if: env.ENGINE == 'both' || env.ENGINE == 'phase'
         uses: actions/cache/restore@v4
         with:
           path: phase/target
           key: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
-          restore-keys: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
-      - name: Restore sa build cache
-        id: sa
-        if: env.ENGINE == 'both' || env.ENGINE == 'sa'
-        uses: actions/cache/restore@v4
-        with:
-          path: sa/target
-          key: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
-          restore-keys: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
+          restore-keys: |
+            m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
+            m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-001550bf126a794b96e6005167987876c0de35265d1eddfd881ad715e858eb8d-${{ steps.rust.outputs.scope }}
       - name: Evaluate on one machine
         env:
           CARGO_LOG: cargo::core::compiler::fingerprint=info
         run: |
           source out/env/bin/activate
-          python scripts/evaluate.py "$MODE" "$ENGINE"
+          python scripts/evaluate.py "$MODE" phase
       - name: Save phase build even if a fixture failed
         if: >-
           !cancelled() && steps.phase.outputs.cache-hit != 'true' &&
@@ -102,16 +87,6 @@ jobs:
         with:
           path: phase/target
           key: ${{ steps.phase.outputs.cache-primary-key }}
-      - name: Save sa build even if a fixture failed
-        if: >-
-          !cancelled() && steps.sa.outputs.cache-hit != 'true' &&
-          steps.sa.outputs.cache-primary-key != '' &&
-          hashFiles('sa/target/release/sa-probe') != '' &&
-          (env.MODE == 'quick' || hashFiles('out/sa/probe_bg.wasm') != '')
-        uses: actions/cache/save@v4
-        with:
-          path: sa/target
-          key: ${{ steps.sa.outputs.cache-primary-key }}
       - name: Publish job summary
         if: always()
         run: |

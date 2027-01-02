@@ -7,11 +7,6 @@ on:
         type: choice
         options: [quick, standard, full]
         default: quick
-      engine:
-        description: Candidate
-        type: choice
-        options: [both, phase, sa]
-        default: both
       focus:
         description: Optional scenario ID or category
         type: string
@@ -29,7 +24,6 @@ jobs:
       CARGO_BUILD_JOBS: '1'
       RUSTUP_TOOLCHAIN: '1.101.0'
       MODE: ${{ inputs.mode || 'quick' }}
-      ENGINE: ${{ inputs.engine || 'both' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,10 +57,8 @@ jobs:
           out/env/bin/python scripts/test_infra.py
           out/env/bin/python fixtures/oracle.py | diff - results/reference.jsonl
           # Prevent fresh checkout timestamps invalidating pinned Cargo dependencies.
-          for dir in vendor/phase vendor/sa; do
-            stamp=$(git -C "$dir" log -1 --format=%ct)
-            find "$dir" -name .git -prune -o -type f -exec touch -d "@$stamp" {} +
-          done
+          stamp=$(git -C vendor/phase log -1 --format=%ct)
+          find vendor/phase -name .git -prune -o -type f -exec touch -d "@$stamp" {} +
       - name: Identify locked compiler and dependencies
         id: rust
         run: |
@@ -74,26 +66,17 @@ jobs:
           echo "scope=$([[ "$MODE" == quick ]] && echo native || echo web)" >> "$GITHUB_OUTPUT"
       - name: Restore phase build cache
         id: phase
-        if: env.ENGINE == 'both' || env.ENGINE == 'phase'
         uses: actions/cache/restore@v4
         with:
           path: phase/target
           key: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
-          restore-keys: m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
-      - name: Restore sa build cache
-        id: sa
-        if: env.ENGINE == 'both' || env.ENGINE == 'sa'
-        uses: actions/cache/restore@v4
-        with:
-          path: sa/target
-          key: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
-          restore-keys: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
+          restore-keys: |
+            m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('phase/Cargo.toml', 'phase/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
+            m0-v2-${{ github.repository }}-phase-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-001550bf126a794b96e6005167987876c0de35265d1eddfd881ad715e858eb8d-${{ steps.rust.outputs.scope }}
       - name: Record Cargo cache resolution
         env:
           PHASE_KEY: ${{ steps.phase.outputs.cache-primary-key }}
           PHASE_MATCH: ${{ steps.phase.outputs.cache-matched-key }}
-          SA_KEY: ${{ steps.sa.outputs.cache-primary-key }}
-          SA_MATCH: ${{ steps.sa.outputs.cache-matched-key }}
         run: |
           record_cache() {
             local engine=$1 key=$2 match=$3 status=miss
@@ -105,7 +88,6 @@ jobs:
             printf '%s\t%s\t%s\t%s\n' "$engine" "$status" "$key" "$match" >> out/evaluation/cache.tsv
           }
           record_cache phase "$PHASE_KEY" "$PHASE_MATCH"
-          record_cache sa "$SA_KEY" "$SA_MATCH"
       - name: Evaluate on one machine
         env:
           CARGO_LOG: cargo::core::compiler::fingerprint=info
@@ -115,29 +97,26 @@ jobs:
           curl -fsSL --retry 3 -A MTGUJR/0.5 https://data.scryfall.io/oracle-cards/oracle-cards-20270101100201.jsonl.gz -o out/oracle.gz
           python scripts/cases.py
           fail=0
-          for e in phase sa; do
-            [[ "$ENGINE" == both || "$ENGINE" == "$e" ]] || continue
-            if [[ "$e" == phase ]]; then export RUSTC_BOOTSTRAP=1; else unset RUSTC_BOOTSTRAP; fi
-            start=$SECONDS
-            if cargo build --release --locked --manifest-path "$e/Cargo.toml" --bins --message-format=json-render-diagnostics > "out/$e.jsonl" 2> "out/evaluation/$e-build.log"; then
-              echo "* $e native build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
-              export ACTIVE_ARTIFACTS="$PWD/out/$e.jsonl"
-              touch "out/evaluation/$e.built"
-              if [[ "$e" == phase && "$MODE" != quick ]]; then
-                phase/target/release/phase-memory > out/evaluation/phase-memory.txt
-              fi
-              python scripts/smoke.py "$e" > "out/evaluation/$e-smoke.log" || fail=1
-              bash extensions/run.sh "$e" > "out/evaluation/$e-x1.log" 2>&1 || fail=1
-              if [[ "$MODE" != quick ]]; then
-                start=$SECONDS
-                if scripts/build.sh "$e" web 2>&1 | tee "out/evaluation/$e-wasm-build.log"; then
-                  echo "* $e WASM build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
-                  python scripts/probe.py "$e" web --dest out/evaluation || fail=1
-                else fail=1; fi
-              fi
-            else fail=1; fi
-          done
-          python scripts/fidelity.py "$MODE" "$ENGINE" "$FOCUS"
+          export RUSTC_BOOTSTRAP=1
+          start=$SECONDS
+          if cargo build --release --locked --manifest-path "phase/Cargo.toml" --bins --message-format=json-render-diagnostics > "out/phase.jsonl" 2> "out/evaluation/phase-build.log"; then
+            echo "* phase native build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
+            export ACTIVE_ARTIFACTS="$PWD/out/phase.jsonl"
+            touch "out/evaluation/phase.built"
+            if [[ "$MODE" != quick ]]; then
+              phase/target/release/phase-memory > out/evaluation/phase-memory.txt
+            fi
+            python scripts/smoke.py "phase" > "out/evaluation/phase-smoke.log" || fail=1
+            bash extensions/run.sh "phase" > "out/evaluation/phase-x1.log" 2>&1 || fail=1
+            if [[ "$MODE" != quick ]]; then
+              start=$SECONDS
+              if scripts/build.sh "phase" web 2>&1 | tee "out/evaluation/phase-wasm-build.log"; then
+                echo "* phase WASM build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
+                python scripts/probe.py "phase" web --dest out/evaluation || fail=1
+              else fail=1; fi
+            fi
+          else fail=1; fi
+          python scripts/fidelity.py "$MODE" phase "$FOCUS"
           exit "$fail"
       - name: Save phase build even if a fixture failed
         if: >-
@@ -149,16 +128,6 @@ jobs:
         with:
           path: phase/target
           key: ${{ steps.phase.outputs.cache-primary-key }}
-      - name: Save sa build even if a fixture failed
-        if: >-
-          !cancelled() && steps.sa.outputs.cache-hit != 'true' &&
-          steps.sa.outputs.cache-primary-key != '' &&
-          hashFiles('sa/target/release/sa-probe') != '' &&
-          (env.MODE == 'quick' || hashFiles('out/sa/probe_bg.wasm') != '')
-        uses: actions/cache/save@v4
-        with:
-          path: sa/target
-          key: ${{ steps.sa.outputs.cache-primary-key }}
       - name: Publish job summary
         if: always()
         run: |

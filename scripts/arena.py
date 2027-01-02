@@ -253,7 +253,7 @@ def gzip_open(path):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('engine', choices=['phase', 'sa'])
+    parser.add_argument('engine', choices=['phase'])
     parser.add_argument('--dest', type=Path, default=ROOT / 'results')
     parser.add_argument('--count', type=int, default=1000)
     parser.add_argument('--repeats', type=int, default=3)

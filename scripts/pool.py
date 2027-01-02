@@ -3,7 +3,6 @@ import gzip
 import hashlib
 import json
 from pathlib import Path
-import re
 import sys
 from cases import cases, BASIC, DATA, ROOT
 
@@ -45,12 +44,6 @@ def atomic(card):
                 identifiers={'scryfallOracleId':card['oracle_id']})
 
 
-def script(name):
-    front = name.split(' // ')[0]
-    stem = re.sub('_+', '_', re.sub(r'[^\w -]', '', front.lower()).replace(' ', '_').replace('-', '_')).strip('_')
-    path = ROOT / 'vendor/sa/cards/cardsfolder' / stem[0] / (stem + '.txt')
-    return path.read_text(encoding='utf8') if path.is_file() else None
-
 
 def selection(path, freeze=False):
     source = json.loads((DATA/'reference.json').read_text())['oracle']
@@ -84,7 +77,7 @@ def selection(path, freeze=False):
     for n in sorted(pool):
         c = db[n]
         manifest += '\t'.join((n,c['oracle_id'],c['id'],c['released_at']))+'\n'
-        rows.append(dict(name=n,atomic=atomic(c),script=script(n)))
+        rows.append(dict(name=n,atomic=atomic(c)))
     if freeze:
         LOCK.write_text(manifest,encoding='utf8')
     if manifest != LOCK.read_text(encoding='utf8'):
@@ -94,4 +87,4 @@ def selection(path, freeze=False):
 
 if __name__ == '__main__':
     records = selection(Path('out/oracle.gz'), '--freeze' in sys.argv)
-    print(len(records), 'identities,', len(decks()), 'decks,', sum(bool(r['script']) for r in records), 'local script paths')
+    print(len(records), "identities,", len(decks()), "decks")

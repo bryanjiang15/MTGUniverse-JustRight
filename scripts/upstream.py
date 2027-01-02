@@ -1,7 +1,7 @@
 """Sample public mainline activity, excluding marked GitHub bots."""
 import subprocess,json,collections
 from pathlib import Path
-for repo in ['phase-rs/phase','smallchao/SA-engine']:
+for repo in ['phase-rs/phase']:
     def get(endpoint):
         return json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/'+endpoint]))
     commits=get('commits?per_page=100&until=2027-01-01T00:00:00Z&since=2026-10-03T00:00:00Z')

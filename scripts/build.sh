@@ -3,7 +3,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 case "$1" in
   phase) export RUSTC_BOOTSTRAP=1 ;; # upstream workspace uses cargo-features codegen-backend
-  sa) ;;
   *) exit 2 ;;
 esac
 manifest="$1/Cargo.toml"

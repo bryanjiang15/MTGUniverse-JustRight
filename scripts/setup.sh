@@ -15,4 +15,3 @@ fetch() {
   }
 }
 fetch phase phase-rs/phase 07a94ce93d303ccb5b3f0de4c3c8cdb9cfb46cfb
-fetch sa smallchao/SA-engine 367e63b561c61f12df84745c693f7209cba7f8ff

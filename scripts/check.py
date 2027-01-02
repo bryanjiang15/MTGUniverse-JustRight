@@ -82,7 +82,7 @@ def failures(dest, engine):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
-    p.add_argument('engine', choices=['sa', 'phase'])
+    p.add_argument('engine', choices=['phase'])
     p.add_argument('--dest', type=Path, default=ROOT/'results')
     args = p.parse_args()
     issues = list(failures(args.dest, args.engine))
