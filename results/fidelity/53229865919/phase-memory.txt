@@ -1,0 +1,21 @@
+games=64 objects_per_game=120 object_bytes=5808 state_bytes=17216
+empty_bytes_per_game=131387
+loaded_bytes_per_game=1558235
+started_bytes_per_game=1750214
+fork_bytes_per_game=27251
+back_face bytes=920 populated=0
+double_faced_token_alternative bytes=920 populated=0
+specialize_faces bytes=48 populated=0
+cleave_variant bytes=96 populated=0
+bestow_form bytes=24 populated=0
+prototype_form bytes=64 populated=0
+mutate_form bytes=1 populated=0
+cleave_form bytes=104 populated=0
+cast_cost_paid_object bytes=432 populated=0
+additional_cost bytes=168 populated=0
+prepared bytes=1 populated=0
+copied_room_halves bytes=112 populated=0
+cast_occurrence bytes=12 populated=0
+spell_announcement bytes=16 populated=0
+exile_from_stack_rider bytes=72 populated=0
+modal bytes=304 populated=0

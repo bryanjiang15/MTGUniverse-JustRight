@@ -1,0 +1,5 @@
+games=64 objects_per_game=120 object_bytes=5808 state_bytes=17216
+empty_bytes_per_game=131387
+loaded_bytes_per_game=1558235
+started_bytes_per_game=1750296
+fork_bytes_per_game=27251

@@ -6,7 +6,7 @@ and corrected runs. No engine selection or M1 before owner review.
 
 * 04 remains blocked on independent behavior evidence. Begin with red.
 * 05–06 require the remaining discrepancy reductions, negative checks,
-  menu completeness, hidden permutations and browser trap resolution.
+  menu completeness, hidden permutations and continued [browser regression coverage](phase-browser-memory.md).
 * 08 has retention data. Resolve the two SA empty menus and run sustained
   trials only for viable candidates. Keep all failures in the denominator.
 * 09 has reproducible hosted results. Retest any fixes on both targets.

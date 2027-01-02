@@ -1,0 +1,26 @@
+warning: `package.homepage` is redundant with `package.repository`
+ --> /home/runner/work/Universe-Within/Universe-Within/vendor/phase/crates/engine/Cargo.toml:8:12
+  |
+7 | repository = "https://github.com/phase-rs/phase"
+  |              -----------------------------------
+8 | homepage = "https://github.com/phase-rs/phase"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `phase-engine` (manifest) generated 1 warning
+ Downloading crates ...
+  Downloaded wasm-bindgen-macro v0.2.121
+  Downloaded futures-util v0.3.32
+  Downloaded futures-core v0.3.32
+  Downloaded wasm-bindgen-macro-support v0.2.121
+  Downloaded rustversion v1.0.22
+  Downloaded js-sys v0.3.98
+  Downloaded slab v0.4.12
+  Downloaded wasm-bindgen-shared v0.2.121
+  Downloaded futures-task v0.3.32
+  Downloaded bumpalo v3.20.2
+  Downloaded wasm-bindgen v0.2.121
+   Compiling phase-probe v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/phase)
+   Compiling common v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/common)
+    Finished `release` profile [optimized] target(s) in 57.20s

@@ -2,6 +2,8 @@
 
 **Recommendation — neither pin for release or autonomous training.** Investigate Phase 07a94ce first for correctness and maintain SA 367e63b as the simulation baseline. No weighted ranking applies under the [frozen decision rule](../milestone-0.5.md). No Milestone 1 work or final selection before owner review.
 
+**Browser update** — [Phase crash fixed and native memory measured](../phase-browser-memory.md). The runs below predate the fix. Phase now matches 194 of 200 browser traces.
+
 ## Hosted retest
 
 [Full 53227157355](https://github.com/bryanjiang15/Universe-Within/actions/runs/53227157355) at 30d060b reran both unmodified pins after correcting the CPU sampler in [53211000714](../../results/fidelity/53211000714/). The latter had passed a Process object as a PID and stopped before browser replay. [Raw results](../../results/fidelity/53227157355/) and [measurements](../BENCHMARKS.md#full-run-53227157355) include the failed X1 controls. Reproduce with [these commands](../TESTING.md#m05).
