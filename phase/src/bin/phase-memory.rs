@@ -12,7 +12,10 @@ use engine::{
 };
 use std::{
     alloc::{GlobalAlloc, Layout, System},
-    sync::{atomic::{AtomicUsize, Ordering::Relaxed}, Arc},
+    sync::{
+        atomic::{AtomicUsize, Ordering::Relaxed},
+        Arc,
+    },
 };
 
 struct Count;
@@ -71,5 +74,20 @@ fn main() {
         println!("{stage}_bytes_per_game={}", inline + (live - base) / N);
     }
     println!("fork_bytes_per_game={}", inline + (cloned - started) / N);
+    // Option<T> occupies inline space even when no card uses this mechanic.
+    let card = state.objects.values().next().unwrap();
+    macro_rules! fields {
+        ($($field:ident),+) => {
+            $(
+                println!("{} bytes={} populated={}", stringify!($field),
+                    std::mem::size_of_val(&card.$field),
+                    state.objects.values().filter(|o| o.$field.is_some()).count());
+            )+
+        };
+    }
+    fields!(back_face, double_faced_token_alternative, specialize_faces,
+        cleave_variant, bestow_form, prototype_form, mutate_form, cleave_form,
+        cast_cost_paid_object, additional_cost, prepared, copied_room_halves,
+        cast_occurrence, spell_announcement, exile_from_stack_rider, modal);
     std::hint::black_box((&games, &forks));
 }

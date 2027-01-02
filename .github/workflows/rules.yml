@@ -123,7 +123,7 @@ jobs:
               echo "* $e native build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
               export ACTIVE_ARTIFACTS="$PWD/out/$e.jsonl"
               touch "out/evaluation/$e.built"
-              if [[ "$e" == phase && "$FOCUS" == replacement17 ]]; then
+              if [[ "$e" == phase && "$MODE" != quick ]]; then
                 phase/target/release/phase-memory > out/evaluation/phase-memory.txt
               fi
               python scripts/smoke.py "$e" > "out/evaluation/$e-smoke.log" || fail=1
