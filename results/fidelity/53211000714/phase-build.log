@@ -1,0 +1,78 @@
+warning: `package.homepage` is redundant with `package.repository`
+ --> /home/runner/work/Universe-Within/Universe-Within/vendor/phase/crates/engine/Cargo.toml:8:12
+  |
+7 | repository = "https://github.com/phase-rs/phase"
+  |              -----------------------------------
+8 | homepage = "https://github.com/phase-rs/phase"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `phase-engine` (manifest) generated 1 warning
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded crc32fast v1.5.0
+  Downloaded rand_core v0.6.4
+  Downloaded equivalent v1.0.2
+  Downloaded rustc-hash v2.1.2
+  Downloaded memchr v2.8.0
+  Downloaded serde_core v1.0.228
+  Downloaded sha2 v0.10.9
+  Downloaded rand_chacha v0.9.0
+  Downloaded block-buffer v0.10.4
+  Downloaded once_cell v1.21.4
+  Downloaded proc-macro2 v1.0.106
+  Downloaded quote v1.0.45
+  Downloaded pin-project-lite v0.2.17
+  Downloaded version_check v0.9.5
+  Downloaded crypto-common v0.1.7
+  Downloaded cfg-if v1.0.4
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded heck v0.5.0
+  Downloaded cpufeatures v0.2.17
+  Downloaded serde_ignored v0.1.14
+  Downloaded toml_write v0.1.2
+  Downloaded strum_macros v0.27.2
+  Downloaded generic-array v0.14.7
+  Downloaded bitmaps v2.1.0
+  Downloaded smallvec v1.15.1
+  Downloaded im v15.1.0
+  Downloaded indexmap v2.14.0
+  Downloaded fixedbitset v0.4.2
+  Downloaded rand_core v0.9.5
+  Downloaded serde_derive v1.0.228
+  Downloaded rand_xoshiro v0.6.0
+  Downloaded adler2 v2.0.1
+  Downloaded serde_json v1.0.149
+  Downloaded nom v8.0.0
+  Downloaded strum v0.27.2
+  Downloaded thiserror-impl v2.0.18
+  Downloaded toml_edit v0.22.27
+  Downloaded rand v0.9.4
+  Downloaded simd-adler32 v0.3.10
+  Downloaded thiserror v2.0.18
+  Downloaded digest v0.10.7
+  Downloaded serde v1.0.228
+  Downloaded unicode-ident v1.0.24
+  Downloaded toml v0.8.23
+  Downloaded getrandom v0.3.4
+  Downloaded tracing-core v0.1.36
+  Downloaded typenum v1.20.0
+  Downloaded miniz_oxide v0.8.9
+  Downloaded itoa v1.0.18
+  Downloaded tracing-attributes v0.1.31
+  Downloaded flate2 v1.1.9
+  Downloaded zmij v1.0.21
+  Downloaded hashbrown v0.17.1
+  Downloaded winnow v0.7.15
+  Downloaded tracing v0.1.44
+  Downloaded petgraph v0.6.5
+  Downloaded toml_datetime v0.6.11
+  Downloaded libc v0.2.186
+  Downloaded zerocopy v0.8.48
+  Downloaded serde_spanned v0.6.9
+  Downloaded syn v2.0.117
+  Downloaded sized-chunks v0.6.5
+   Compiling common v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/common)
+   Compiling phase-probe v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/phase)
+    Finished `release` profile [optimized] target(s) in 1m 01s

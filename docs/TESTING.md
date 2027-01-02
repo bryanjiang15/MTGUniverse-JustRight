@@ -95,3 +95,19 @@ It checks the adapter against the emitted types without linking or running a gam
 ## M0.5
 
 Use [MTG Rules Fidelity Evaluation](https://github.com/bryanjiang15/Universe-Within/actions/workflows/rules.yml). Quick runs native, Standard adds M0 browser and new native timings, Full adds retention. Focus accepts one ID or category. On Linux after M0 setup use the workflow build steps including the pinned Oracle download and successful build markers in out/evaluation. Run python scripts/cases.py, python scripts/pool.py then python scripts/fidelity.py quick both combat02. Inspect the compressed traces alongside [the specification](../fidelity/protocol.md). A green process does not certify predicates. Review the ordered choices and prohibited outcomes manually.
+
+For an unfocused Full run, unpack the rules artifact into one directory. Run
+`python3 scripts/review_fidelity.py DIRECTORY` from the repository root. This
+recomputes parity from the paired traces and checks coverage of both control
+starts and all random seeds. An unavailable or partial trace earns no parity
+credit. A p95 requires three complete 12-sample repeats. Inspect errors in
+the compressed rows if a timing is missing. Run `python3 scripts/test_infra.py`
+with the workflow requirements installed to exercise the sampler regression.
+
+Run `gh workflow run rules.yml -f mode=full -f engine=both` twice on the
+same revision to test reuse. Read cache.tsv for engine, match type, requested
+key and restored key. Quick uses native and both other modes use web.
+A fallback can supply native libraries on a cold web build. Inspect both
+build logs for the Compiling lines and elapsed times. Changes to the local
+adapter and common sources can cause relinking even on exact cache hits.
+The workflow still verifies the Oracle snapshot and reruns every scenario.

@@ -71,7 +71,7 @@ def same_trace(a,b):
     return 'PARTIAL' if a.get('error') else 'MATCH'
 
 
-def browser_run(engine,out,pool,rows):
+def browser_run(engine,out,pool,rows, *, focused=False):
     native=dict(map(json.loads,gzip.open(out/f'{engine}.jsonl.gz')))
     with browser(engine) as page, gzip.open(out/f'{engine}-browser.jsonl.gz','wt') as raw:
         def call(req):
@@ -95,6 +95,8 @@ def browser_run(engine,out,pool,rows):
             if res.get('status'):
                 init()
         (out/f'{engine}-parity.json').write_text(json.dumps(parity,indent=2))
+        if focused:
+            return
         for key,request in workload():
             for i in range(3):
                 result=call(request)
@@ -140,6 +142,8 @@ def analyze(engine,out,rows,load):
 def extended(engine,out,rows,load,pool,send,mode,focus):
     analyze(engine,out,rows,load)
     if focus:
+        if mode != 'quick' and (out.parent/engine/'probe_bg.wasm').exists():
+            browser_run(engine,out,pool,rows,focused=True)
         return
     controls(engine,out)
     with gzip.open(out/f'{engine}-random.jsonl.gz','wt') as raw:

@@ -1,0 +1,22 @@
+ Downloading crates ...
+  Downloaded unicode-ident v1.0.27
+  Downloaded proc-macro2 v1.0.113
+  Downloaded serde v1.0.230
+  Downloaded syn v3.0.14
+  Downloaded serde_derive v1.0.230
+  Downloaded quote v1.0.47
+   Compiling sa-probe v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/sa)
+warning: method `may_play` is never used
+   --> /home/runner/work/Universe-Within/Universe-Within/vendor/sa/crates/mtg-engine/src/keywords/statics.rs:213:19
+    |
+  7 | impl Game {
+    | --------- method in this implementation
+...
+213 |     pub(crate) fn may_play(&self, player: PlayerId, card: ObjectId) -> Option<bool> {
+    |                   ^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mtg-engine` (lib) generated 1 warning
+   Compiling common v0.1.0 (/home/runner/work/Universe-Within/Universe-Within/common)
+    Finished `release` profile [optimized] target(s) in 41.24s
