@@ -88,10 +88,29 @@ jobs:
           path: sa/target
           key: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-${{ steps.rust.outputs.scope }}
           restore-keys: m0-v2-${{ github.repository }}-sa-${{ runner.os }}-${{ runner.arch }}-${{ steps.rust.outputs.compiler }}-${{ hashFiles('sa/Cargo.toml', 'sa/Cargo.lock', 'common/Cargo.toml', 'scripts/setup.sh', 'scripts/build.sh') }}-
+      - name: Record Cargo cache resolution
+        env:
+          PHASE_KEY: ${{ steps.phase.outputs.cache-primary-key }}
+          PHASE_MATCH: ${{ steps.phase.outputs.cache-matched-key }}
+          SA_KEY: ${{ steps.sa.outputs.cache-primary-key }}
+          SA_MATCH: ${{ steps.sa.outputs.cache-matched-key }}
+        run: |
+          record_cache() {
+            local engine=$1 key=$2 match=$3 status=miss
+            [[ -n "$key" ]] || return 0
+            if [[ "$key" == "$match" ]]; then status=exact
+            elif [[ -n "$match" ]]; then status=fallback
+            fi
+            echo "* $engine Cargo cache $status" >> "$GITHUB_STEP_SUMMARY"
+            printf '%s\t%s\t%s\t%s\n' "$engine" "$status" "$key" "$match" >> out/evaluation/cache.tsv
+          }
+          record_cache phase "$PHASE_KEY" "$PHASE_MATCH"
+          record_cache sa "$SA_KEY" "$SA_MATCH"
       - name: Evaluate on one machine
         env:
           CARGO_LOG: cargo::core::compiler::fingerprint=info
         run: |
+          set -o pipefail
           source out/env/bin/activate
           curl -fsSL --retry 3 -A MTGUJR/0.5 https://data.scryfall.io/oracle-cards/oracle-cards-20270101100201.jsonl.gz -o out/oracle.gz
           python scripts/cases.py
@@ -108,7 +127,7 @@ jobs:
               bash extensions/run.sh "$e" > "out/evaluation/$e-x1.log" 2>&1 || fail=1
               if [[ "$MODE" != quick ]]; then
                 start=$SECONDS
-                if scripts/build.sh "$e" web; then
+                if scripts/build.sh "$e" web 2>&1 | tee "out/evaluation/$e-wasm-build.log"; then
                   echo "* $e WASM build took $((SECONDS-start)) seconds" >> "$GITHUB_STEP_SUMMARY"
                   python scripts/probe.py "$e" web --dest out/evaluation || fail=1
                 else fail=1; fi

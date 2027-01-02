@@ -6,6 +6,38 @@ from pathlib import Path
 from arena import create, manifest, snapshot, validate, persist, connect
 
 
+class FidelityTests(unittest.TestCase):
+    def test_complex_measurements(self):
+        import gzip
+        import json
+        from unittest.mock import patch
+        import extended
+        import psutil
+
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(extended, 'analyze'), patch.object(extended, 'controls'), \
+                patch.object(extended, 'random_cases', return_value=[]), \
+                patch.object(psutil.Process, 'children', return_value=[psutil.Process()]):
+            out = Path(tmp)
+            extended.extended('test', out, {}, {}, [], lambda req: {'id': req['id']},
+                              'full', '')
+            with gzip.open(out/'test-complex.jsonl.gz') as data:
+                rows = list(map(json.loads, data))
+            self.assertEqual([(k, i) for k, i, *_ in rows],
+                             [(k, i) for k, _ in extended.workload() for i in range(3)])
+            for key, _, elapsed, cpu, response in rows:
+                self.assertGreaterEqual(min(elapsed, cpu), 0)
+                self.assertEqual(response['id'], 'bench-' + key)
+
+    def test_trace_failures(self):
+        from extended import same_trace
+        trace = dict(states=[{}], trace=[dict(action='pass')])
+        self.assertEqual(same_trace(trace, {}), 'UNAVAILABLE')
+        partial = dict(trace, error='stalled')
+        self.assertEqual(same_trace(partial, partial), 'PARTIAL')
+        self.assertEqual(same_trace(trace, dict(trace, trace=[])), 'DIFFERENT_action')
+
+
 class RegistryTests(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
